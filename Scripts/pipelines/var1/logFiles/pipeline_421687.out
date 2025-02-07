@@ -1,0 +1,3506 @@
+Fri Feb  7 12:45:38 2025       
++---------------------------------------------------------------------------------------+
+| NVIDIA-SMI 535.216.03             Driver Version: 535.216.03   CUDA Version: 12.2     |
+|-----------------------------------------+----------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |         Memory-Usage | GPU-Util  Compute M. |
+|                                         |                      |               MIG M. |
+|=========================================+======================+======================|
+|   0  NVIDIA A100-SXM4-40GB          Off | 00000000:B7:00.0 Off |                    0 |
+| N/A   40C    P0              55W / 400W |      0MiB / 40960MiB |      0%      Default |
+|                                         |                      |             Disabled |
++-----------------------------------------+----------------------+----------------------+
+                                                                                         
++---------------------------------------------------------------------------------------+
+| Processes:                                                                            |
+|  GPU   GI   CI        PID   Type   Process name                            GPU Memory |
+|        ID   ID                                                             Usage      |
+|=======================================================================================|
+|  No running processes found                                                           |
++---------------------------------------------------------------------------------------+
+Starting Control-Based Normalization...
+Input Directory: ../../../Analysis/normalized_libsize
+Labels File: ../../../Data/data_labels_with_controls.csv
+Output Directory: ../../../Analysis/normalized_control
+Column Name: sampleID, Control 1: assigned_control1, Control 2: assigned_control2
+Output Suffix: (None - Keeping original names)
+Labels file read in 0.00 seconds.
+Processing column: UNT_H4K12ac_Rings_BR2_S15_L001
+Subtracted UNT_IgG_Rings_BR2_S11_L001 from UNT_H4K12ac_Rings_BR2_S15_L001.
+Control-normalized file saved for UNT_H4K12ac_Rings_BR2_S15_L001 at ../../../Analysis/normalized_control/UNT_H4K12ac_Rings_BR2_S15_L001.parquet in 7.83 seconds.
+Processing column: UNT_H3K4me3_Rings_BR1_S2_L001
+Subtracted UNT_IgG_Rings_BR1_S1_L001 from UNT_H3K4me3_Rings_BR1_S2_L001.
+Control-normalized file saved for UNT_H3K4me3_Rings_BR1_S2_L001 at ../../../Analysis/normalized_control/UNT_H3K4me3_Rings_BR1_S2_L001.parquet in 0.26 seconds.
+Processing column: UNT_H4K12ac_Trophs_BR2_S15_L001
+Subtracted UNT_IgG_Trophs_BR2_S11_L001 from UNT_H4K12ac_Trophs_BR2_S15_L001.
+Control-normalized file saved for UNT_H4K12ac_Trophs_BR2_S15_L001 at ../../../Analysis/normalized_control/UNT_H4K12ac_Trophs_BR2_S15_L001.parquet in 0.69 seconds.
+Processing column: UNT_H4K12ac_Trophs_BR1_S5_L001
+Subtracted UNT_IgG_Trophs_BR1_S1_L001 from UNT_H4K12ac_Trophs_BR1_S5_L001.
+Control-normalized file saved for UNT_H4K12ac_Trophs_BR1_S5_L001 at ../../../Analysis/normalized_control/UNT_H4K12ac_Trophs_BR1_S5_L001.parquet in 0.65 seconds.
+Processing column: UNT_H4K12la_Trophs_BR2_S14_L001
+Subtracted UNT_IgG_Trophs_BR2_S11_L001 from UNT_H4K12la_Trophs_BR2_S14_L001.
+Control-normalized file saved for UNT_H4K12la_Trophs_BR2_S14_L001 at ../../../Analysis/normalized_control/UNT_H4K12la_Trophs_BR2_S14_L001.parquet in 0.68 seconds.
+Processing column: UNT_Kla_Schizont_BR2_S13_L001
+Subtracted UNT_IgG_Schizont_BR2_S11_L001 from UNT_Kla_Schizont_BR2_S13_L001.
+Control-normalized file saved for UNT_Kla_Schizont_BR2_S13_L001 at ../../../Analysis/normalized_control/UNT_Kla_Schizont_BR2_S13_L001.parquet in 0.28 seconds.
+Processing column: UNT_H3K4me3_Schizont_BR1_S2_L001
+Subtracted UNT_IgG_Schizont_BR1_S1_L001 from UNT_H3K4me3_Schizont_BR1_S2_L001.
+Control-normalized file saved for UNT_H3K4me3_Schizont_BR1_S2_L001 at ../../../Analysis/normalized_control/UNT_H3K4me3_Schizont_BR1_S2_L001.parquet in 0.24 seconds.
+Processing column: UNT_Kla_Trophs_BR2_S13_L001
+Subtracted UNT_IgG_Trophs_BR2_S11_L001 from UNT_Kla_Trophs_BR2_S13_L001.
+Control-normalized file saved for UNT_Kla_Trophs_BR2_S13_L001 at ../../../Analysis/normalized_control/UNT_Kla_Trophs_BR2_S13_L001.parquet in 0.29 seconds.
+Processing column: UNT_H4K12la_Rings_BR1_S4_L001
+Subtracted UNT_IgG_Rings_BR1_S1_L001 from UNT_H4K12la_Rings_BR1_S4_L001.
+Control-normalized file saved for UNT_H4K12la_Rings_BR1_S4_L001 at ../../../Analysis/normalized_control/UNT_H4K12la_Rings_BR1_S4_L001.parquet in 0.51 seconds.
+Processing column: UNT_H4K12ac_Rings_BR1_S5_L001
+Subtracted UNT_IgG_Rings_BR1_S1_L001 from UNT_H4K12ac_Rings_BR1_S5_L001.
+Control-normalized file saved for UNT_H4K12ac_Rings_BR1_S5_L001 at ../../../Analysis/normalized_control/UNT_H4K12ac_Rings_BR1_S5_L001.parquet in 0.22 seconds.
+Processing column: UNT_H4K12ac_Schizont_BR2_S15_L001
+Subtracted UNT_IgG_Schizont_BR2_S11_L001 from UNT_H4K12ac_Schizont_BR2_S15_L001.
+Control-normalized file saved for UNT_H4K12ac_Schizont_BR2_S15_L001 at ../../../Analysis/normalized_control/UNT_H4K12ac_Schizont_BR2_S15_L001.parquet in 0.30 seconds.
+Processing column: UNT_H3K4me3_Rings_BR2_S12_L001
+Subtracted UNT_IgG_Rings_BR2_S11_L001 from UNT_H3K4me3_Rings_BR2_S12_L001.
+Control-normalized file saved for UNT_H3K4me3_Rings_BR2_S12_L001 at ../../../Analysis/normalized_control/UNT_H3K4me3_Rings_BR2_S12_L001.parquet in 0.16 seconds.
+Processing column: UNT_H3K4me3_Schizont_BR2_S12_L001
+Subtracted UNT_IgG_Schizont_BR2_S11_L001 from UNT_H3K4me3_Schizont_BR2_S12_L001.
+Control-normalized file saved for UNT_H3K4me3_Schizont_BR2_S12_L001 at ../../../Analysis/normalized_control/UNT_H3K4me3_Schizont_BR2_S12_L001.parquet in 0.29 seconds.
+Processing column: UNT_Kla_Trophs_BR1_S3_L001
+Subtracted UNT_IgG_Trophs_BR1_S1_L001 from UNT_Kla_Trophs_BR1_S3_L001.
+Control-normalized file saved for UNT_Kla_Trophs_BR1_S3_L001 at ../../../Analysis/normalized_control/UNT_Kla_Trophs_BR1_S3_L001.parquet in 0.25 seconds.
+Processing column: UNT_H4K12la_Trophs_BR1_S4_L001
+Subtracted UNT_IgG_Trophs_BR1_S1_L001 from UNT_H4K12la_Trophs_BR1_S4_L001.
+Control-normalized file saved for UNT_H4K12la_Trophs_BR1_S4_L001 at ../../../Analysis/normalized_control/UNT_H4K12la_Trophs_BR1_S4_L001.parquet in 0.28 seconds.
+Processing column: UNT_H3K4me3_Trophs_BR1_S2_L001
+Subtracted UNT_IgG_Trophs_BR1_S1_L001 from UNT_H3K4me3_Trophs_BR1_S2_L001.
+Control-normalized file saved for UNT_H3K4me3_Trophs_BR1_S2_L001 at ../../../Analysis/normalized_control/UNT_H3K4me3_Trophs_BR1_S2_L001.parquet in 0.30 seconds.
+Processing column: UNT_Kla_Schizont_BR1_S3_L001
+Subtracted UNT_IgG_Schizont_BR1_S1_L001 from UNT_Kla_Schizont_BR1_S3_L001.
+Control-normalized file saved for UNT_Kla_Schizont_BR1_S3_L001 at ../../../Analysis/normalized_control/UNT_Kla_Schizont_BR1_S3_L001.parquet in 0.23 seconds.
+Processing column: UNT_H4K12ac_Schizont_BR1_S5_L001
+Subtracted UNT_IgG_Schizont_BR1_S1_L001 from UNT_H4K12ac_Schizont_BR1_S5_L001.
+Control-normalized file saved for UNT_H4K12ac_Schizont_BR1_S5_L001 at ../../../Analysis/normalized_control/UNT_H4K12ac_Schizont_BR1_S5_L001.parquet in 0.29 seconds.
+Processing column: UNT_H4K12la_Schizont_BR2_S14_L001
+Subtracted UNT_IgG_Schizont_BR2_S11_L001 from UNT_H4K12la_Schizont_BR2_S14_L001.
+Control-normalized file saved for UNT_H4K12la_Schizont_BR2_S14_L001 at ../../../Analysis/normalized_control/UNT_H4K12la_Schizont_BR2_S14_L001.parquet in 0.29 seconds.
+Processing column: UNT_Kla_Rings_BR1_S3_L001
+Subtracted UNT_IgG_Rings_BR1_S1_L001 from UNT_Kla_Rings_BR1_S3_L001.
+Control-normalized file saved for UNT_Kla_Rings_BR1_S3_L001 at ../../../Analysis/normalized_control/UNT_Kla_Rings_BR1_S3_L001.parquet in 0.24 seconds.
+Processing column: UNT_Kla_Rings_BR2_S13_L001
+Subtracted UNT_IgG_Rings_BR2_S11_L001 from UNT_Kla_Rings_BR2_S13_L001.
+Control-normalized file saved for UNT_Kla_Rings_BR2_S13_L001 at ../../../Analysis/normalized_control/UNT_Kla_Rings_BR2_S13_L001.parquet in 0.19 seconds.
+Processing column: UNT_H3K4me3_Trophs_BR2_S12_L001
+Subtracted UNT_IgG_Trophs_BR2_S11_L001 from UNT_H3K4me3_Trophs_BR2_S12_L001.
+Control-normalized file saved for UNT_H3K4me3_Trophs_BR2_S12_L001 at ../../../Analysis/normalized_control/UNT_H3K4me3_Trophs_BR2_S12_L001.parquet in 0.22 seconds.
+Processing column: UNT_H4K12la_Rings_BR2_S14_L001
+Subtracted UNT_IgG_Rings_BR2_S11_L001 from UNT_H4K12la_Rings_BR2_S14_L001.
+Control-normalized file saved for UNT_H4K12la_Rings_BR2_S14_L001 at ../../../Analysis/normalized_control/UNT_H4K12la_Rings_BR2_S14_L001.parquet in 0.27 seconds.
+Processing column: UNT_H4K12la_Schizont_BR1_S4_L001
+Subtracted UNT_IgG_Schizont_BR1_S1_L001 from UNT_H4K12la_Schizont_BR1_S4_L001.
+Control-normalized file saved for UNT_H4K12la_Schizont_BR1_S4_L001 at ../../../Analysis/normalized_control/UNT_H4K12la_Schizont_BR1_S4_L001.parquet in 0.27 seconds.
+Processing column: 8mM_IgG_Rings_BR2_S16_L001
+No controls for 8mM_IgG_Rings_BR2_S16_L001. Saving as is.
+Column 8mM_IgG_Rings_BR2_S16_L001 saved as is in 0.10 seconds.
+Processing column: 8mM_IgG_Schizont_BR2_S16_L001
+No controls for 8mM_IgG_Schizont_BR2_S16_L001. Saving as is.
+Column 8mM_IgG_Schizont_BR2_S16_L001 saved as is in 0.18 seconds.
+Processing column: 8mM_IgG_Trophs_BR1_S6_L001
+No controls for 8mM_IgG_Trophs_BR1_S6_L001. Saving as is.
+Column 8mM_IgG_Trophs_BR1_S6_L001 saved as is in 0.18 seconds.
+Processing column: 8mM_IgG_Schizont_BR1_S6_L001
+No controls for 8mM_IgG_Schizont_BR1_S6_L001. Saving as is.
+Column 8mM_IgG_Schizont_BR1_S6_L001 saved as is in 0.20 seconds.
+Processing column: 8mM_IgG_Rings_BR1_S6_L001
+No controls for 8mM_IgG_Rings_BR1_S6_L001. Saving as is.
+Column 8mM_IgG_Rings_BR1_S6_L001 saved as is in 0.51 seconds.
+Processing column: 8mM_IgG_Trophs_BR2_S16_L001
+No controls for 8mM_IgG_Trophs_BR2_S16_L001. Saving as is.
+Column 8mM_IgG_Trophs_BR2_S16_L001 saved as is in 0.13 seconds.
+Processing column: 8mM_H3K4me3_Trophs_BR1_S7_L001
+Subtracted 8mM_IgG_Trophs_BR1_S6_L001 from 8mM_H3K4me3_Trophs_BR1_S7_L001.
+Control-normalized file saved for 8mM_H3K4me3_Trophs_BR1_S7_L001 at ../../../Analysis/normalized_control/8mM_H3K4me3_Trophs_BR1_S7_L001.parquet in 0.66 seconds.
+Processing column: 8mM_H4K12la_Trophs_BR2_S19_L001
+Subtracted 8mM_IgG_Trophs_BR2_S16_L001 from 8mM_H4K12la_Trophs_BR2_S19_L001.
+Control-normalized file saved for 8mM_H4K12la_Trophs_BR2_S19_L001 at ../../../Analysis/normalized_control/8mM_H4K12la_Trophs_BR2_S19_L001.parquet in 0.63 seconds.
+Processing column: 8mM_Kla_Trophs_BR1_S8_L001
+Subtracted 8mM_IgG_Trophs_BR1_S6_L001 from 8mM_Kla_Trophs_BR1_S8_L001.
+Control-normalized file saved for 8mM_Kla_Trophs_BR1_S8_L001 at ../../../Analysis/normalized_control/8mM_Kla_Trophs_BR1_S8_L001.parquet in 0.64 seconds.
+Processing column: 8mM_H4K12la_Schizont_BR2_S19_L001
+Subtracted 8mM_IgG_Schizont_BR2_S16_L001 from 8mM_H4K12la_Schizont_BR2_S19_L001.
+Control-normalized file saved for 8mM_H4K12la_Schizont_BR2_S19_L001 at ../../../Analysis/normalized_control/8mM_H4K12la_Schizont_BR2_S19_L001.parquet in 0.31 seconds.
+Processing column: 8mM_H4K12la_Schizont_BR1_S9_L001
+Subtracted 8mM_IgG_Schizont_BR1_S6_L001 from 8mM_H4K12la_Schizont_BR1_S9_L001.
+Control-normalized file saved for 8mM_H4K12la_Schizont_BR1_S9_L001 at ../../../Analysis/normalized_control/8mM_H4K12la_Schizont_BR1_S9_L001.parquet in 0.66 seconds.
+Processing column: 8mM_H3K4me3_Rings_BR1_S7_L001
+Subtracted 8mM_IgG_Rings_BR1_S6_L001 from 8mM_H3K4me3_Rings_BR1_S7_L001.
+Control-normalized file saved for 8mM_H3K4me3_Rings_BR1_S7_L001 at ../../../Analysis/normalized_control/8mM_H3K4me3_Rings_BR1_S7_L001.parquet in 0.18 seconds.
+Processing column: 8mM_Kla_Schizont_BR2_S18_L001
+Subtracted 8mM_IgG_Schizont_BR2_S16_L001 from 8mM_Kla_Schizont_BR2_S18_L001.
+Control-normalized file saved for 8mM_Kla_Schizont_BR2_S18_L001 at ../../../Analysis/normalized_control/8mM_Kla_Schizont_BR2_S18_L001.parquet in 0.29 seconds.
+Processing column: 8mM_H3K4me3_Trophs_BR2_S17_L001
+Subtracted 8mM_IgG_Trophs_BR2_S16_L001 from 8mM_H3K4me3_Trophs_BR2_S17_L001.
+Control-normalized file saved for 8mM_H3K4me3_Trophs_BR2_S17_L001 at ../../../Analysis/normalized_control/8mM_H3K4me3_Trophs_BR2_S17_L001.parquet in 0.30 seconds.
+Processing column: 8mM_H4K12la_Rings_BR1_S9_L001
+Subtracted 8mM_IgG_Rings_BR1_S6_L001 from 8mM_H4K12la_Rings_BR1_S9_L001.
+Control-normalized file saved for 8mM_H4K12la_Rings_BR1_S9_L001 at ../../../Analysis/normalized_control/8mM_H4K12la_Rings_BR1_S9_L001.parquet in 0.28 seconds.
+Processing column: 8mM_H3K4me3_Schizont_BR1_S7_L001
+Subtracted 8mM_IgG_Schizont_BR1_S6_L001 from 8mM_H3K4me3_Schizont_BR1_S7_L001.
+Control-normalized file saved for 8mM_H3K4me3_Schizont_BR1_S7_L001 at ../../../Analysis/normalized_control/8mM_H3K4me3_Schizont_BR1_S7_L001.parquet in 0.25 seconds.
+Processing column: 8mM_Kla_Trophs_BR2_S18_L001
+Subtracted 8mM_IgG_Trophs_BR2_S16_L001 from 8mM_Kla_Trophs_BR2_S18_L001.
+Control-normalized file saved for 8mM_Kla_Trophs_BR2_S18_L001 at ../../../Analysis/normalized_control/8mM_Kla_Trophs_BR2_S18_L001.parquet in 0.26 seconds.
+Processing column: 8mM_H3K4me3_Rings_BR2_S17_L001
+Subtracted 8mM_IgG_Rings_BR2_S16_L001 from 8mM_H3K4me3_Rings_BR2_S17_L001.
+Control-normalized file saved for 8mM_H3K4me3_Rings_BR2_S17_L001 at ../../../Analysis/normalized_control/8mM_H3K4me3_Rings_BR2_S17_L001.parquet in 0.47 seconds.
+Processing column: 8mM_Kla_Rings_BR2_S18_L001
+Subtracted 8mM_IgG_Rings_BR2_S16_L001 from 8mM_Kla_Rings_BR2_S18_L001.
+Control-normalized file saved for 8mM_Kla_Rings_BR2_S18_L001 at ../../../Analysis/normalized_control/8mM_Kla_Rings_BR2_S18_L001.parquet in 0.25 seconds.
+Processing column: 8mM_Kla_Rings_BR1_S8_L001
+Subtracted 8mM_IgG_Rings_BR1_S6_L001 from 8mM_Kla_Rings_BR1_S8_L001.
+Control-normalized file saved for 8mM_Kla_Rings_BR1_S8_L001 at ../../../Analysis/normalized_control/8mM_Kla_Rings_BR1_S8_L001.parquet in 0.21 seconds.
+Processing column: 8mM_H4K12ac_Rings_BR1_S10_L001
+Subtracted 8mM_IgG_Rings_BR1_S6_L001 from 8mM_H4K12ac_Rings_BR1_S10_L001.
+Control-normalized file saved for 8mM_H4K12ac_Rings_BR1_S10_L001 at ../../../Analysis/normalized_control/8mM_H4K12ac_Rings_BR1_S10_L001.parquet in 0.23 seconds.
+Processing column: 8mM_H3K4me3_Schizont_BR2_S17_L001
+Subtracted 8mM_IgG_Schizont_BR2_S16_L001 from 8mM_H3K4me3_Schizont_BR2_S17_L001.
+Control-normalized file saved for 8mM_H3K4me3_Schizont_BR2_S17_L001 at ../../../Analysis/normalized_control/8mM_H3K4me3_Schizont_BR2_S17_L001.parquet in 0.28 seconds.
+Processing column: 8mM_H4K12la_Trophs_BR1_S9_L001
+Subtracted 8mM_IgG_Trophs_BR1_S6_L001 from 8mM_H4K12la_Trophs_BR1_S9_L001.
+Control-normalized file saved for 8mM_H4K12la_Trophs_BR1_S9_L001 at ../../../Analysis/normalized_control/8mM_H4K12la_Trophs_BR1_S9_L001.parquet in 0.27 seconds.
+Processing column: 8mM_H4K12ac_Trophs_BR2_S20_L001
+Subtracted 8mM_IgG_Trophs_BR2_S16_L001 from 8mM_H4K12ac_Trophs_BR2_S20_L001.
+Control-normalized file saved for 8mM_H4K12ac_Trophs_BR2_S20_L001 at ../../../Analysis/normalized_control/8mM_H4K12ac_Trophs_BR2_S20_L001.parquet in 0.26 seconds.
+Processing column: 8mM_H4K12ac_Schizont_BR2_S20_L001
+Subtracted 8mM_IgG_Schizont_BR2_S16_L001 from 8mM_H4K12ac_Schizont_BR2_S20_L001.
+Control-normalized file saved for 8mM_H4K12ac_Schizont_BR2_S20_L001 at ../../../Analysis/normalized_control/8mM_H4K12ac_Schizont_BR2_S20_L001.parquet in 0.22 seconds.
+Processing column: 8mM_H4K12ac_Trophs_BR1_S10_L001
+Subtracted 8mM_IgG_Trophs_BR1_S6_L001 from 8mM_H4K12ac_Trophs_BR1_S10_L001.
+Control-normalized file saved for 8mM_H4K12ac_Trophs_BR1_S10_L001 at ../../../Analysis/normalized_control/8mM_H4K12ac_Trophs_BR1_S10_L001.parquet in 0.24 seconds.
+Processing column: 8mM_H4K12la_Rings_BR2_S19_L001
+Subtracted 8mM_IgG_Rings_BR2_S16_L001 from 8mM_H4K12la_Rings_BR2_S19_L001.
+Control-normalized file saved for 8mM_H4K12la_Rings_BR2_S19_L001 at ../../../Analysis/normalized_control/8mM_H4K12la_Rings_BR2_S19_L001.parquet in 0.30 seconds.
+Processing column: 8mM_H4K12ac_Schizont_BR1_S10_L001
+Subtracted 8mM_IgG_Schizont_BR1_S6_L001 from 8mM_H4K12ac_Schizont_BR1_S10_L001.
+Control-normalized file saved for 8mM_H4K12ac_Schizont_BR1_S10_L001 at ../../../Analysis/normalized_control/8mM_H4K12ac_Schizont_BR1_S10_L001.parquet in 0.20 seconds.
+Processing column: 8mM_H4K12ac_Rings_BR2_S20_L001
+Subtracted 8mM_IgG_Rings_BR2_S16_L001 from 8mM_H4K12ac_Rings_BR2_S20_L001.
+Control-normalized file saved for 8mM_H4K12ac_Rings_BR2_S20_L001 at ../../../Analysis/normalized_control/8mM_H4K12ac_Rings_BR2_S20_L001.parquet in 0.22 seconds.
+Processing column: 8mM_Kla_Schizont_BR1_S8_L001
+Subtracted 8mM_IgG_Schizont_BR1_S6_L001 from 8mM_Kla_Schizont_BR1_S8_L001.
+Control-normalized file saved for 8mM_Kla_Schizont_BR1_S8_L001 at ../../../Analysis/normalized_control/8mM_Kla_Schizont_BR1_S8_L001.parquet in 0.23 seconds.
+Processing column: UNT_IgG_Schizont_BR2_S11_L001
+No controls for UNT_IgG_Schizont_BR2_S11_L001. Saving as is.
+Column UNT_IgG_Schizont_BR2_S11_L001 saved as is in 0.14 seconds.
+Processing column: UNT_IgG_Trophs_BR2_S11_L001
+No controls for UNT_IgG_Trophs_BR2_S11_L001. Saving as is.
+Column UNT_IgG_Trophs_BR2_S11_L001 saved as is in 0.12 seconds.
+Processing column: UNT_IgG_Schizont_BR1_S1_L001
+No controls for UNT_IgG_Schizont_BR1_S1_L001. Saving as is.
+Column UNT_IgG_Schizont_BR1_S1_L001 saved as is in 0.10 seconds.
+Processing column: UNT_IgG_Trophs_BR1_S1_L001
+No controls for UNT_IgG_Trophs_BR1_S1_L001. Saving as is.
+Column UNT_IgG_Trophs_BR1_S1_L001 saved as is in 0.14 seconds.
+Processing column: UNT_IgG_Rings_BR1_S1_L001
+No controls for UNT_IgG_Rings_BR1_S1_L001. Saving as is.
+Column UNT_IgG_Rings_BR1_S1_L001 saved as is in 0.19 seconds.
+Processing column: UNT_IgG_Rings_BR2_S11_L001
+No controls for UNT_IgG_Rings_BR2_S11_L001. Saving as is.
+Column UNT_IgG_Rings_BR2_S11_L001 saved as is in 0.12 seconds.
+Processing column: ERR11867487
+No controls for ERR11867487. Saving as is.
+Column ERR11867487 saved as is in 0.58 seconds.
+Processing column: ERR11867486
+No controls for ERR11867486. Saving as is.
+Column ERR11867486 saved as is in 0.24 seconds.
+Processing column: ERR11867810
+No controls for ERR11867810. Saving as is.
+Column ERR11867810 saved as is in 0.40 seconds.
+Processing column: ERR11867505
+No controls for ERR11867505. Saving as is.
+Column ERR11867505 saved as is in 0.74 seconds.
+Processing column: ERR11867567
+No controls for ERR11867567. Saving as is.
+Column ERR11867567 saved as is in 0.70 seconds.
+Processing column: SRR26273113
+No controls for SRR26273113. Saving as is.
+Column SRR26273113 saved as is in 0.24 seconds.
+Processing column: SRR26273112
+No controls for SRR26273112. Saving as is.
+Column SRR26273112 saved as is in 0.37 seconds.
+Processing column: SRR26273111
+No controls for SRR26273111. Saving as is.
+Column SRR26273111 saved as is in 0.28 seconds.
+Processing column: SRR26273110
+No controls for SRR26273110. Saving as is.
+Column SRR26273110 saved as is in 0.41 seconds.
+Processing column: SRR26273109
+No controls for SRR26273109. Saving as is.
+Column SRR26273109 saved as is in 0.23 seconds.
+Processing column: SRR26273108
+No controls for SRR26273108. Saving as is.
+Column SRR26273108 saved as is in 0.26 seconds.
+Processing column: SRR26273107
+No controls for SRR26273107. Saving as is.
+Column SRR26273107 saved as is in 0.27 seconds.
+Processing column: SRR26273106
+No controls for SRR26273106. Saving as is.
+Column SRR26273106 saved as is in 0.23 seconds.
+Processing column: SRR26273105
+No controls for SRR26273105. Saving as is.
+Column SRR26273105 saved as is in 0.25 seconds.
+Processing column: SRR26273104
+No controls for SRR26273104. Saving as is.
+Column SRR26273104 saved as is in 0.67 seconds.
+Processing column: SRR26273103
+No controls for SRR26273103. Saving as is.
+Column SRR26273103 saved as is in 0.23 seconds.
+Processing column: SRR26273102
+No controls for SRR26273102. Saving as is.
+Column SRR26273102 saved as is in 0.92 seconds.
+Processing column: SRR26273101
+No controls for SRR26273101. Saving as is.
+Column SRR26273101 saved as is in 0.21 seconds.
+Processing column: SRR26273100
+No controls for SRR26273100. Saving as is.
+Column SRR26273100 saved as is in 0.32 seconds.
+Processing column: SRR26273099
+No controls for SRR26273099. Saving as is.
+Column SRR26273099 saved as is in 0.67 seconds.
+Processing column: SRR26273098
+No controls for SRR26273098. Saving as is.
+Column SRR26273098 saved as is in 0.72 seconds.
+Processing column: SRR26273097
+No controls for SRR26273097. Saving as is.
+Column SRR26273097 saved as is in 0.27 seconds.
+Processing column: SRR26273096
+No controls for SRR26273096. Saving as is.
+Column SRR26273096 saved as is in 0.26 seconds.
+Processing column: SRR26273095
+No controls for SRR26273095. Saving as is.
+Column SRR26273095 saved as is in 0.35 seconds.
+Processing column: SRR26273094
+No controls for SRR26273094. Saving as is.
+Column SRR26273094 saved as is in 0.30 seconds.
+Processing column: SRR26273093
+No controls for SRR26273093. Saving as is.
+Column SRR26273093 saved as is in 0.38 seconds.
+Processing column: SRR26273092
+No controls for SRR26273092. Saving as is.
+Column SRR26273092 saved as is in 0.31 seconds.
+Processing column: SRR26273091
+No controls for SRR26273091. Saving as is.
+Column SRR26273091 saved as is in 0.45 seconds.
+Processing column: SRR26273090
+No controls for SRR26273090. Saving as is.
+Column SRR26273090 saved as is in 0.55 seconds.
+Processing column: SRR26273089
+No controls for SRR26273089. Saving as is.
+Column SRR26273089 saved as is in 0.73 seconds.
+Processing column: SRR26273088
+No controls for SRR26273088. Saving as is.
+Column SRR26273088 saved as is in 0.73 seconds.
+Processing column: SRR26273087
+No controls for SRR26273087. Saving as is.
+Column SRR26273087 saved as is in 0.30 seconds.
+Processing column: SRR26273086
+No controls for SRR26273086. Saving as is.
+Column SRR26273086 saved as is in 0.41 seconds.
+Processing column: SRR26273085
+No controls for SRR26273085. Saving as is.
+Column SRR26273085 saved as is in 0.44 seconds.
+Processing column: SRR26273084
+No controls for SRR26273084. Saving as is.
+Column SRR26273084 saved as is in 0.31 seconds.
+Processing column: SRR26273083
+No controls for SRR26273083. Saving as is.
+Column SRR26273083 saved as is in 0.27 seconds.
+Processing column: SRR26273082
+No controls for SRR26273082. Saving as is.
+Column SRR26273082 saved as is in 0.27 seconds.
+Processing column: SRR26273081
+No controls for SRR26273081. Saving as is.
+Column SRR26273081 saved as is in 0.28 seconds.
+Processing column: SRR26273080
+No controls for SRR26273080. Saving as is.
+Column SRR26273080 saved as is in 0.31 seconds.
+Processing column: SRR26273079
+No controls for SRR26273079. Saving as is.
+Column SRR26273079 saved as is in 0.19 seconds.
+Processing column: SRR26273078
+No controls for SRR26273078. Saving as is.
+Column SRR26273078 saved as is in 0.60 seconds.
+Processing column: SRR26273077
+No controls for SRR26273077. Saving as is.
+Column SRR26273077 saved as is in 0.33 seconds.
+Processing column: SRR26273076
+No controls for SRR26273076. Saving as is.
+Column SRR26273076 saved as is in 0.29 seconds.
+Processing column: SRR26273075
+No controls for SRR26273075. Saving as is.
+Column SRR26273075 saved as is in 0.32 seconds.
+Processing column: SRR26273074
+No controls for SRR26273074. Saving as is.
+Column SRR26273074 saved as is in 0.28 seconds.
+Processing column: SRR26273073
+No controls for SRR26273073. Saving as is.
+Column SRR26273073 saved as is in 0.69 seconds.
+Processing column: SRR26273072
+No controls for SRR26273072. Saving as is.
+Column SRR26273072 saved as is in 0.69 seconds.
+Processing column: SRR26273071
+No controls for SRR26273071. Saving as is.
+Column SRR26273071 saved as is in 0.67 seconds.
+Processing column: SRR26273070
+No controls for SRR26273070. Saving as is.
+Column SRR26273070 saved as is in 0.65 seconds.
+Processing column: SRR26273069
+No controls for SRR26273069. Saving as is.
+Column SRR26273069 saved as is in 0.33 seconds.
+Processing column: SRR26273068
+No controls for SRR26273068. Saving as is.
+Column SRR26273068 saved as is in 0.25 seconds.
+Processing column: SRR26273059
+No controls for SRR26273059. Saving as is.
+Column SRR26273059 saved as is in 0.24 seconds.
+Processing column: SRR26273058
+No controls for SRR26273058. Saving as is.
+Column SRR26273058 saved as is in 0.61 seconds.
+Processing column: SRR26273057
+No controls for SRR26273057. Saving as is.
+Column SRR26273057 saved as is in 0.27 seconds.
+Processing column: SRR26273056
+No controls for SRR26273056. Saving as is.
+Column SRR26273056 saved as is in 0.15 seconds.
+Processing column: SRR26909736
+No controls for SRR26909736. Saving as is.
+Column SRR26909736 saved as is in 0.51 seconds.
+Processing column: SRR26909735
+No controls for SRR26909735. Saving as is.
+Column SRR26909735 saved as is in 0.64 seconds.
+Processing column: SRR26909712
+No controls for SRR26909712. Saving as is.
+Column SRR26909712 saved as is in 0.38 seconds.
+Processing column: SRR26909709
+No controls for SRR26909709. Saving as is.
+Column SRR26909709 saved as is in 0.25 seconds.
+Processing column: SRR26909711
+No controls for SRR26909711. Saving as is.
+Column SRR26909711 saved as is in 0.24 seconds.
+Processing column: SRR26909706
+No controls for SRR26909706. Saving as is.
+Column SRR26909706 saved as is in 0.27 seconds.
+Processing column: SRR26909703
+No controls for SRR26909703. Saving as is.
+Column SRR26909703 saved as is in 0.24 seconds.
+Processing column: SRR26909705
+No controls for SRR26909705. Saving as is.
+Column SRR26909705 saved as is in 0.23 seconds.
+Processing column: SRR26909701
+No controls for SRR26909701. Saving as is.
+Column SRR26909701 saved as is in 0.19 seconds.
+Processing column: SRR26909708
+No controls for SRR26909708. Saving as is.
+Column SRR26909708 saved as is in 0.26 seconds.
+Processing column: SRR27748154
+No controls for SRR27748154. Saving as is.
+Column SRR27748154 saved as is in 0.31 seconds.
+Processing column: SRR27748155
+No controls for SRR27748155. Saving as is.
+Column SRR27748155 saved as is in 0.29 seconds.
+Processing column: SRR27748144
+No controls for SRR27748144. Saving as is.
+Column SRR27748144 saved as is in 0.15 seconds.
+Processing column: SRR27748145
+No controls for SRR27748145. Saving as is.
+Column SRR27748145 saved as is in 0.50 seconds.
+Processing column: SRR27748146
+No controls for SRR27748146. Saving as is.
+Column SRR27748146 saved as is in 0.23 seconds.
+Processing column: SRR27748150
+No controls for SRR27748150. Saving as is.
+Column SRR27748150 saved as is in 0.25 seconds.
+Processing column: SRR27748142
+No controls for SRR27748142. Saving as is.
+Column SRR27748142 saved as is in 1.00 seconds.
+Processing column: SRR27748143
+No controls for SRR27748143. Saving as is.
+Column SRR27748143 saved as is in 0.26 seconds.
+Processing column: SRR28799936
+No controls for SRR28799936. Saving as is.
+Column SRR28799936 saved as is in 0.12 seconds.
+Processing column: SRR28799935
+No controls for SRR28799935. Saving as is.
+Column SRR28799935 saved as is in 0.22 seconds.
+Processing column: SRR28799934
+No controls for SRR28799934. Saving as is.
+Column SRR28799934 saved as is in 0.13 seconds.
+Processing column: SRR28799933
+No controls for SRR28799933. Saving as is.
+Column SRR28799933 saved as is in 0.23 seconds.
+Processing column: SRR28799928
+No controls for SRR28799928. Saving as is.
+Column SRR28799928 saved as is in 0.21 seconds.
+Processing column: SRR527826
+No controls for SRR527826. Saving as is.
+Column SRR527826 saved as is in 0.29 seconds.
+Processing column: SRR527827
+No controls for SRR527827. Saving as is.
+Column SRR527827 saved as is in 0.38 seconds.
+Processing column: SRR527828
+No controls for SRR527828. Saving as is.
+Column SRR527828 saved as is in 0.31 seconds.
+Processing column: SRR851651
+No controls for SRR851651. Saving as is.
+Column SRR851651 saved as is in 0.27 seconds.
+Processing column: SRR851652
+No controls for SRR851652. Saving as is.
+Column SRR851652 saved as is in 0.64 seconds.
+Processing column: SRR851658
+No controls for SRR851658. Saving as is.
+Column SRR851658 saved as is in 0.22 seconds.
+Processing column: SRR851659
+No controls for SRR851659. Saving as is.
+Column SRR851659 saved as is in 0.45 seconds.
+Processing column: SRR851660
+No controls for SRR851660. Saving as is.
+Column SRR851660 saved as is in 0.28 seconds.
+Processing column: SRR851661
+No controls for SRR851661. Saving as is.
+Column SRR851661 saved as is in 0.25 seconds.
+Processing column: SRR851662
+No controls for SRR851662. Saving as is.
+Column SRR851662 saved as is in 0.22 seconds.
+Processing column: SRR851663
+No controls for SRR851663. Saving as is.
+Column SRR851663 saved as is in 0.25 seconds.
+Processing column: SRR851664
+No controls for SRR851664. Saving as is.
+Column SRR851664 saved as is in 0.32 seconds.
+Processing column: SRR851665
+No controls for SRR851665. Saving as is.
+Column SRR851665 saved as is in 0.29 seconds.
+Processing column: SRR851666
+No controls for SRR851666. Saving as is.
+Column SRR851666 saved as is in 0.30 seconds.
+Processing column: SRR851667
+No controls for SRR851667. Saving as is.
+Column SRR851667 saved as is in 0.17 seconds.
+Processing column: SRR851668
+No controls for SRR851668. Saving as is.
+Column SRR851668 saved as is in 0.27 seconds.
+Processing column: SRR851669
+No controls for SRR851669. Saving as is.
+Column SRR851669 saved as is in 0.31 seconds.
+Processing column: SRR851670
+No controls for SRR851670. Saving as is.
+Column SRR851670 saved as is in 0.27 seconds.
+Processing column: SRR851671
+No controls for SRR851671. Saving as is.
+Column SRR851671 saved as is in 0.26 seconds.
+Processing column: SRR851672
+No controls for SRR851672. Saving as is.
+Column SRR851672 saved as is in 0.22 seconds.
+Processing column: SRR851674
+No controls for SRR851674. Saving as is.
+Column SRR851674 saved as is in 0.24 seconds.
+Processing column: SRR851675
+No controls for SRR851675. Saving as is.
+Column SRR851675 saved as is in 0.29 seconds.
+Processing column: SRR851676
+No controls for SRR851676. Saving as is.
+Column SRR851676 saved as is in 0.25 seconds.
+Processing column: SRR923437
+No controls for SRR923437. Saving as is.
+Column SRR923437 saved as is in 0.23 seconds.
+Processing column: SRR923438
+No controls for SRR923438. Saving as is.
+Column SRR923438 saved as is in 0.26 seconds.
+Processing column: SRR923439
+No controls for SRR923439. Saving as is.
+Column SRR923439 saved as is in 0.53 seconds.
+Processing column: SRR923440
+No controls for SRR923440. Saving as is.
+Column SRR923440 saved as is in 0.25 seconds.
+Processing column: SRR923449
+No controls for SRR923449. Saving as is.
+Column SRR923449 saved as is in 0.16 seconds.
+Processing column: SRR923450
+No controls for SRR923450. Saving as is.
+Column SRR923450 saved as is in 0.29 seconds.
+Processing column: SRR1654666
+No controls for SRR1654666. Saving as is.
+Column SRR1654666 saved as is in 0.15 seconds.
+Processing column: SRR1654667
+No controls for SRR1654667. Saving as is.
+Column SRR1654667 saved as is in 0.27 seconds.
+Processing column: SRR1654668
+No controls for SRR1654668. Saving as is.
+Column SRR1654668 saved as is in 0.17 seconds.
+Processing column: SRR1654669
+No controls for SRR1654669. Saving as is.
+Column SRR1654669 saved as is in 0.21 seconds.
+Processing column: SRR1654670
+No controls for SRR1654670. Saving as is.
+Column SRR1654670 saved as is in 0.18 seconds.
+Processing column: SRR1654671
+No controls for SRR1654671. Saving as is.
+Column SRR1654671 saved as is in 0.21 seconds.
+Processing column: SRR1654672
+No controls for SRR1654672. Saving as is.
+Column SRR1654672 saved as is in 0.17 seconds.
+Processing column: SRR1654673
+No controls for SRR1654673. Saving as is.
+Column SRR1654673 saved as is in 0.22 seconds.
+Processing column: SRR1654684
+No controls for SRR1654684. Saving as is.
+Column SRR1654684 saved as is in 0.25 seconds.
+Processing column: SRR1654685
+No controls for SRR1654685. Saving as is.
+Column SRR1654685 saved as is in 0.25 seconds.
+Processing column: SRR1654674
+No controls for SRR1654674. Saving as is.
+Column SRR1654674 saved as is in 0.26 seconds.
+Processing column: SRR1654675
+No controls for SRR1654675. Saving as is.
+Column SRR1654675 saved as is in 0.22 seconds.
+Processing column: SRR1654676
+No controls for SRR1654676. Saving as is.
+Column SRR1654676 saved as is in 0.55 seconds.
+Processing column: SRR1654677
+No controls for SRR1654677. Saving as is.
+Column SRR1654677 saved as is in 0.26 seconds.
+Processing column: SRR1654678
+No controls for SRR1654678. Saving as is.
+Column SRR1654678 saved as is in 0.22 seconds.
+Processing column: SRR1654679
+No controls for SRR1654679. Saving as is.
+Column SRR1654679 saved as is in 0.80 seconds.
+Processing column: SRR1654680
+No controls for SRR1654680. Saving as is.
+Column SRR1654680 saved as is in 0.23 seconds.
+Processing column: SRR1654681
+No controls for SRR1654681. Saving as is.
+Column SRR1654681 saved as is in 0.24 seconds.
+Processing column: SRR1654682
+No controls for SRR1654682. Saving as is.
+Column SRR1654682 saved as is in 0.25 seconds.
+Processing column: SRR1654683
+No controls for SRR1654683. Saving as is.
+Column SRR1654683 saved as is in 0.21 seconds.
+Processing column: SRR1654686
+No controls for SRR1654686. Saving as is.
+Column SRR1654686 saved as is in 0.34 seconds.
+Processing column: SRR1654687
+No controls for SRR1654687. Saving as is.
+Column SRR1654687 saved as is in 0.25 seconds.
+Processing column: SRR1654688
+No controls for SRR1654688. Saving as is.
+Column SRR1654688 saved as is in 0.19 seconds.
+Processing column: SRR1654689
+No controls for SRR1654689. Saving as is.
+Column SRR1654689 saved as is in 0.16 seconds.
+Processing column: SRR1654690
+No controls for SRR1654690. Saving as is.
+Column SRR1654690 saved as is in 0.19 seconds.
+Processing column: SRR1654691
+No controls for SRR1654691. Saving as is.
+Column SRR1654691 saved as is in 0.18 seconds.
+Processing column: SRR1654692
+No controls for SRR1654692. Saving as is.
+Column SRR1654692 saved as is in 0.13 seconds.
+Processing column: SRR1654693
+No controls for SRR1654693. Saving as is.
+Column SRR1654693 saved as is in 0.20 seconds.
+Processing column: SRR1654694
+No controls for SRR1654694. Saving as is.
+Column SRR1654694 saved as is in 0.18 seconds.
+Processing column: SRR1654695
+No controls for SRR1654695. Saving as is.
+Column SRR1654695 saved as is in 0.19 seconds.
+Processing column: SRR1654696
+No controls for SRR1654696. Saving as is.
+Column SRR1654696 saved as is in 0.21 seconds.
+Processing column: SRR1654697
+No controls for SRR1654697. Saving as is.
+Column SRR1654697 saved as is in 0.18 seconds.
+Processing column: SRR1654698
+No controls for SRR1654698. Saving as is.
+Column SRR1654698 saved as is in 0.18 seconds.
+Processing column: SRR1654699
+No controls for SRR1654699. Saving as is.
+Column SRR1654699 saved as is in 0.59 seconds.
+Processing column: SRR1654700
+No controls for SRR1654700. Saving as is.
+Column SRR1654700 saved as is in 0.26 seconds.
+Processing column: SRR1654701
+No controls for SRR1654701. Saving as is.
+Column SRR1654701 saved as is in 0.22 seconds.
+Processing column: SRR1654702
+No controls for SRR1654702. Saving as is.
+Column SRR1654702 saved as is in 0.52 seconds.
+Processing column: SRR1654703
+No controls for SRR1654703. Saving as is.
+Column SRR1654703 saved as is in 0.20 seconds.
+Processing column: SRR1654704
+No controls for SRR1654704. Saving as is.
+Column SRR1654704 saved as is in 0.59 seconds.
+Processing column: ERR976717
+No controls for ERR976717. Saving as is.
+Column ERR976717 saved as is in 0.24 seconds.
+Processing column: ERR976720
+No controls for ERR976720. Saving as is.
+Column ERR976720 saved as is in 0.29 seconds.
+Processing column: ERR976718
+No controls for ERR976718. Saving as is.
+Column ERR976718 saved as is in 0.26 seconds.
+Processing column: ERR976719
+No controls for ERR976719. Saving as is.
+Column ERR976719 saved as is in 0.22 seconds.
+Processing column: ERR976730
+No controls for ERR976730. Saving as is.
+Column ERR976730 saved as is in 0.28 seconds.
+Processing column: ERR976728
+No controls for ERR976728. Saving as is.
+Column ERR976728 saved as is in 0.23 seconds.
+Processing column: ERR976723
+No controls for ERR976723. Saving as is.
+Column ERR976723 saved as is in 0.28 seconds.
+Processing column: ERR976729
+No controls for ERR976729. Saving as is.
+Column ERR976729 saved as is in 0.36 seconds.
+Processing column: ERR976721
+No controls for ERR976721. Saving as is.
+Column ERR976721 saved as is in 0.34 seconds.
+Processing column: ERR976722
+No controls for ERR976722. Saving as is.
+Column ERR976722 saved as is in 0.25 seconds.
+Processing column: ERR976724
+No controls for ERR976724. Saving as is.
+Column ERR976724 saved as is in 0.23 seconds.
+Processing column: ERR976725
+No controls for ERR976725. Saving as is.
+Column ERR976725 saved as is in 0.25 seconds.
+Processing column: ERR976727
+No controls for ERR976727. Saving as is.
+Column ERR976727 saved as is in 0.20 seconds.
+Processing column: ERR976726
+No controls for ERR976726. Saving as is.
+Column ERR976726 saved as is in 0.30 seconds.
+Processing column: ERR976731
+No controls for ERR976731. Saving as is.
+Column ERR976731 saved as is in 0.44 seconds.
+Processing column: ERR976733
+No controls for ERR976733. Saving as is.
+Column ERR976733 saved as is in 0.39 seconds.
+Processing column: ERR976734
+No controls for ERR976734. Saving as is.
+Column ERR976734 saved as is in 0.32 seconds.
+Processing column: ERR976737
+No controls for ERR976737. Saving as is.
+Column ERR976737 saved as is in 0.31 seconds.
+Processing column: ERR976739
+No controls for ERR976739. Saving as is.
+Column ERR976739 saved as is in 0.42 seconds.
+Processing column: ERR976740
+No controls for ERR976740. Saving as is.
+Column ERR976740 saved as is in 0.62 seconds.
+Processing column: ERR976732
+No controls for ERR976732. Saving as is.
+Column ERR976732 saved as is in 0.24 seconds.
+Processing column: ERR976735
+No controls for ERR976735. Saving as is.
+Column ERR976735 saved as is in 0.36 seconds.
+Processing column: ERR976738
+No controls for ERR976738. Saving as is.
+Column ERR976738 saved as is in 0.28 seconds.
+Processing column: ERR976736
+No controls for ERR976736. Saving as is.
+Column ERR976736 saved as is in 0.26 seconds.
+Processing column: ERR976745
+No controls for ERR976745. Saving as is.
+Column ERR976745 saved as is in 0.27 seconds.
+Processing column: ERR976741
+No controls for ERR976741. Saving as is.
+Column ERR976741 saved as is in 0.29 seconds.
+Processing column: ERR976742
+No controls for ERR976742. Saving as is.
+Column ERR976742 saved as is in 0.33 seconds.
+Processing column: ERR976744
+No controls for ERR976744. Saving as is.
+Column ERR976744 saved as is in 0.61 seconds.
+Processing column: ERR976747
+No controls for ERR976747. Saving as is.
+Column ERR976747 saved as is in 0.59 seconds.
+Processing column: ERR976748
+No controls for ERR976748. Saving as is.
+Column ERR976748 saved as is in 0.69 seconds.
+Processing column: ERR976743
+No controls for ERR976743. Saving as is.
+Column ERR976743 saved as is in 0.66 seconds.
+Processing column: ERR976746
+No controls for ERR976746. Saving as is.
+Column ERR976746 saved as is in 0.28 seconds.
+Processing column: ERR976749
+No controls for ERR976749. Saving as is.
+Column ERR976749 saved as is in 0.26 seconds.
+Processing column: ERR976750
+No controls for ERR976750. Saving as is.
+Column ERR976750 saved as is in 0.19 seconds.
+Processing column: ERR976752
+No controls for ERR976752. Saving as is.
+Column ERR976752 saved as is in 0.19 seconds.
+Processing column: ERR976753
+No controls for ERR976753. Saving as is.
+Column ERR976753 saved as is in 0.30 seconds.
+Processing column: ERR976755
+No controls for ERR976755. Saving as is.
+Column ERR976755 saved as is in 0.64 seconds.
+Processing column: ERR976751
+No controls for ERR976751. Saving as is.
+Column ERR976751 saved as is in 0.16 seconds.
+Processing column: ERR976754
+No controls for ERR976754. Saving as is.
+Column ERR976754 saved as is in 0.19 seconds.
+Processing column: SRR3055671
+No controls for SRR3055671. Saving as is.
+Column SRR3055671 saved as is in 0.18 seconds.
+Processing column: SRR3055672
+No controls for SRR3055672. Saving as is.
+Column SRR3055672 saved as is in 0.12 seconds.
+Processing column: SRR3055673
+No controls for SRR3055673. Saving as is.
+Column SRR3055673 saved as is in 0.16 seconds.
+Processing column: SRR3055674
+No controls for SRR3055674. Saving as is.
+Column SRR3055674 saved as is in 0.22 seconds.
+Processing column: SRR3055675
+No controls for SRR3055675. Saving as is.
+Column SRR3055675 saved as is in 0.13 seconds.
+Processing column: SRR3055676
+No controls for SRR3055676. Saving as is.
+Column SRR3055676 saved as is in 0.21 seconds.
+Processing column: SRR3055677
+No controls for SRR3055677. Saving as is.
+Column SRR3055677 saved as is in 0.40 seconds.
+Processing column: SRR3055678
+No controls for SRR3055678. Saving as is.
+Column SRR3055678 saved as is in 0.36 seconds.
+Processing column: SRR3055679
+No controls for SRR3055679. Saving as is.
+Column SRR3055679 saved as is in 0.48 seconds.
+Processing column: SRR3055680
+No controls for SRR3055680. Saving as is.
+Column SRR3055680 saved as is in 0.26 seconds.
+Processing column: SRR3085674
+No controls for SRR3085674. Saving as is.
+Column SRR3085674 saved as is in 1.01 seconds.
+Processing column: SRR3085675
+No controls for SRR3085675. Saving as is.
+Column SRR3085675 saved as is in 0.30 seconds.
+Processing column: SRR3085676
+No controls for SRR3085676. Saving as is.
+Column SRR3085676 saved as is in 0.59 seconds.
+Processing column: SRR3085677
+No controls for SRR3085677. Saving as is.
+Column SRR3085677 saved as is in 0.28 seconds.
+Processing column: SRR3274047
+No controls for SRR3274047. Saving as is.
+Column SRR3274047 saved as is in 0.17 seconds.
+Processing column: SRR3274048
+No controls for SRR3274048. Saving as is.
+Column SRR3274048 saved as is in 0.24 seconds.
+Processing column: SRR3274049
+No controls for SRR3274049. Saving as is.
+Column SRR3274049 saved as is in 0.15 seconds.
+Processing column: SRR3274050
+No controls for SRR3274050. Saving as is.
+Column SRR3274050 saved as is in 0.20 seconds.
+Processing column: SRR3274051
+No controls for SRR3274051. Saving as is.
+Column SRR3274051 saved as is in 0.24 seconds.
+Processing column: SRR3274052
+No controls for SRR3274052. Saving as is.
+Column SRR3274052 saved as is in 0.22 seconds.
+Processing column: SRR3274053
+No controls for SRR3274053. Saving as is.
+Column SRR3274053 saved as is in 0.25 seconds.
+Processing column: SRR3274054
+No controls for SRR3274054. Saving as is.
+Column SRR3274054 saved as is in 0.59 seconds.
+Processing column: SRR3274055
+No controls for SRR3274055. Saving as is.
+Column SRR3274055 saved as is in 0.35 seconds.
+Processing column: SRR3274056
+No controls for SRR3274056. Saving as is.
+Column SRR3274056 saved as is in 0.30 seconds.
+Processing column: SRR3274057
+No controls for SRR3274057. Saving as is.
+Column SRR3274057 saved as is in 0.25 seconds.
+Processing column: SRR3274058
+No controls for SRR3274058. Saving as is.
+Column SRR3274058 saved as is in 0.26 seconds.
+Processing column: SRR3274059
+No controls for SRR3274059. Saving as is.
+Column SRR3274059 saved as is in 0.20 seconds.
+Processing column: SRR3274060
+No controls for SRR3274060. Saving as is.
+Column SRR3274060 saved as is in 0.23 seconds.
+Processing column: SRR3274061
+No controls for SRR3274061. Saving as is.
+Column SRR3274061 saved as is in 0.28 seconds.
+Processing column: SRR3274062
+No controls for SRR3274062. Saving as is.
+Column SRR3274062 saved as is in 0.20 seconds.
+Processing column: SRR3405592
+No controls for SRR3405592. Saving as is.
+Column SRR3405592 saved as is in 0.67 seconds.
+Processing column: SRR3405593
+No controls for SRR3405593. Saving as is.
+Column SRR3405593 saved as is in 0.26 seconds.
+Processing column: SRR3405594
+No controls for SRR3405594. Saving as is.
+Column SRR3405594 saved as is in 0.67 seconds.
+Processing column: SRR3405595
+No controls for SRR3405595. Saving as is.
+Column SRR3405595 saved as is in 0.69 seconds.
+Processing column: SRR3405596
+No controls for SRR3405596. Saving as is.
+Column SRR3405596 saved as is in 0.87 seconds.
+Processing column: SRR3405597
+No controls for SRR3405597. Saving as is.
+Column SRR3405597 saved as is in 0.81 seconds.
+Processing column: SRR3405598
+No controls for SRR3405598. Saving as is.
+Column SRR3405598 saved as is in 0.60 seconds.
+Processing column: SRR3405599
+No controls for SRR3405599. Saving as is.
+Column SRR3405599 saved as is in 0.62 seconds.
+Processing column: SRR4019520
+Subtracted SRR4019521 from SRR4019520.
+Control-normalized file saved for SRR4019520 at ../../../Analysis/normalized_control/SRR4019520.parquet in 0.45 seconds.
+Processing column: SRR4019521
+No controls for SRR4019521. Saving as is.
+Column SRR4019521 saved as is in 0.21 seconds.
+Processing column: SRR4019522
+Subtracted SRR4019523 from SRR4019522.
+Control-normalized file saved for SRR4019522 at ../../../Analysis/normalized_control/SRR4019522.parquet in 0.39 seconds.
+Processing column: SRR4019523
+No controls for SRR4019523. Saving as is.
+Column SRR4019523 saved as is in 0.13 seconds.
+Processing column: SRR4019524
+Subtracted SRR4019525 from SRR4019524.
+Control-normalized file saved for SRR4019524 at ../../../Analysis/normalized_control/SRR4019524.parquet in 0.46 seconds.
+Processing column: SRR4019525
+No controls for SRR4019525. Saving as is.
+Column SRR4019525 saved as is in 0.16 seconds.
+Processing column: SRR4019526
+No controls for SRR4019526. Saving as is.
+Column SRR4019526 saved as is in 0.31 seconds.
+Processing column: SRR4302519
+No controls for SRR4302519. Saving as is.
+Column SRR4302519 saved as is in 0.13 seconds.
+Processing column: SRR4302520
+No controls for SRR4302520. Saving as is.
+Column SRR4302520 saved as is in 0.30 seconds.
+Processing column: SRR4302521
+No controls for SRR4302521. Saving as is.
+Column SRR4302521 saved as is in 0.12 seconds.
+Processing column: SRR4302522
+No controls for SRR4302522. Saving as is.
+Column SRR4302522 saved as is in 0.15 seconds.
+Processing column: SRR4302523
+Subtracted average of SRR4302519 and SRR4302521 from SRR4302523.
+Control-normalized file saved for SRR4302523 at ../../../Analysis/normalized_control/SRR4302523.parquet in 0.52 seconds.
+Processing column: SRR4302524
+Subtracted average of SRR4302520 and SRR4302522 from SRR4302524.
+Control-normalized file saved for SRR4302524 at ../../../Analysis/normalized_control/SRR4302524.parquet in 0.51 seconds.
+Processing column: SRR4302525
+Subtracted average of SRR4302519 and SRR4302521 from SRR4302525.
+Control-normalized file saved for SRR4302525 at ../../../Analysis/normalized_control/SRR4302525.parquet in 0.23 seconds.
+Processing column: SRR4302526
+Subtracted average of SRR4302520 and SRR4302522 from SRR4302526.
+Control-normalized file saved for SRR4302526 at ../../../Analysis/normalized_control/SRR4302526.parquet in 0.39 seconds.
+Processing column: SRR4302527
+Subtracted average of SRR4302519 and SRR4302521 from SRR4302527.
+Control-normalized file saved for SRR4302527 at ../../../Analysis/normalized_control/SRR4302527.parquet in 0.27 seconds.
+Processing column: SRR4302528
+Subtracted average of SRR4302520 and SRR4302522 from SRR4302528.
+Control-normalized file saved for SRR4302528 at ../../../Analysis/normalized_control/SRR4302528.parquet in 0.42 seconds.
+Processing column: SRR4302529
+Subtracted average of SRR4302519 and SRR4302521 from SRR4302529.
+Control-normalized file saved for SRR4302529 at ../../../Analysis/normalized_control/SRR4302529.parquet in 0.23 seconds.
+Processing column: SRR4302530
+Subtracted average of SRR4302520 and SRR4302522 from SRR4302530.
+Control-normalized file saved for SRR4302530 at ../../../Analysis/normalized_control/SRR4302530.parquet in 0.43 seconds.
+Processing column: SRR4343872
+No controls for SRR4343872. Saving as is.
+Column SRR4343872 saved as is in 0.15 seconds.
+Processing column: SRR4343873
+Subtracted average of SRR4343872 and SRR5146217 from SRR4343873.
+Control-normalized file saved for SRR4343873 at ../../../Analysis/normalized_control/SRR4343873.parquet in 0.29 seconds.
+Processing column: SRR4343875
+No controls for SRR4343875. Saving as is.
+Column SRR4343875 saved as is in 0.59 seconds.
+Processing column: SRR4343876
+Subtracted average of SRR4343875 and SRR4343878 from SRR4343876.
+Control-normalized file saved for SRR4343876 at ../../../Analysis/normalized_control/SRR4343876.parquet in 0.53 seconds.
+Processing column: SRR4444742
+Subtracted SRR4444741 from SRR4444742.
+Control-normalized file saved for SRR4444742 at ../../../Analysis/normalized_control/SRR4444742.parquet in 1.03 seconds.
+Processing column: SRR4444741
+No controls for SRR4444741. Saving as is.
+Column SRR4444741 saved as is in 0.28 seconds.
+Processing column: SRR4343877
+Subtracted average of SRR4343875 and SRR4343878 from SRR4343877.
+Control-normalized file saved for SRR4343877 at ../../../Analysis/normalized_control/SRR4343877.parquet in 0.48 seconds.
+Processing column: SRR4343878
+No controls for SRR4343878. Saving as is.
+Column SRR4343878 saved as is in 0.23 seconds.
+Processing column: SRR4343879
+Subtracted average of SRR4343878 and SRR4343875 from SRR4343879.
+Control-normalized file saved for SRR4343879 at ../../../Analysis/normalized_control/SRR4343879.parquet in 0.56 seconds.
+Processing column: SRR4343880
+Subtracted average of SRR4343878 and SRR4343875 from SRR4343880.
+Control-normalized file saved for SRR4343880 at ../../../Analysis/normalized_control/SRR4343880.parquet in 0.63 seconds.
+Processing column: SRR4444647
+Subtracted average of SRR4444639 and SRR5277781 from SRR4444647.
+Control-normalized file saved for SRR4444647 at ../../../Analysis/normalized_control/SRR4444647.parquet in 0.79 seconds.
+Processing column: SRR4444639
+No controls for SRR4444639. Saving as is.
+Column SRR4444639 saved as is in 0.23 seconds.
+Processing column: SRR5114665
+Subtracted average of SRR5114666 and SRR5114667 from SRR5114665.
+Control-normalized file saved for SRR5114665 at ../../../Analysis/normalized_control/SRR5114665.parquet in 0.82 seconds.
+Processing column: SRR5114666
+No controls for SRR5114666. Saving as is.
+Column SRR5114666 saved as is in 0.20 seconds.
+Processing column: SRR5114667
+No controls for SRR5114667. Saving as is.
+Column SRR5114667 saved as is in 0.30 seconds.
+Processing column: SRR5114668
+Subtracted average of SRR5114669 and SRR5114670 from SRR5114668.
+Control-normalized file saved for SRR5114668 at ../../../Analysis/normalized_control/SRR5114668.parquet in 1.17 seconds.
+Processing column: SRR5114669
+No controls for SRR5114669. Saving as is.
+Column SRR5114669 saved as is in 0.18 seconds.
+Processing column: SRR5114670
+No controls for SRR5114670. Saving as is.
+Column SRR5114670 saved as is in 0.18 seconds.
+Processing column: SRR5114671
+Subtracted average of SRR5114672 and SRR5114673 from SRR5114671.
+Control-normalized file saved for SRR5114671 at ../../../Analysis/normalized_control/SRR5114671.parquet in 0.92 seconds.
+Processing column: SRR5114672
+No controls for SRR5114672. Saving as is.
+Column SRR5114672 saved as is in 0.18 seconds.
+Processing column: SRR5114673
+No controls for SRR5114673. Saving as is.
+Column SRR5114673 saved as is in 0.17 seconds.
+Processing column: SRR5145152
+No controls for SRR5145152. Saving as is.
+Column SRR5145152 saved as is in 0.23 seconds.
+Processing column: SRR5145153
+No controls for SRR5145153. Saving as is.
+Column SRR5145153 saved as is in 0.21 seconds.
+Processing column: SRR5145154
+No controls for SRR5145154. Saving as is.
+Column SRR5145154 saved as is in 0.22 seconds.
+Processing column: SRR5145155
+No controls for SRR5145155. Saving as is.
+Column SRR5145155 saved as is in 0.25 seconds.
+Processing column: SRR5145156
+No controls for SRR5145156. Saving as is.
+Column SRR5145156 saved as is in 0.70 seconds.
+Processing column: SRR5145157
+No controls for SRR5145157. Saving as is.
+Column SRR5145157 saved as is in 0.35 seconds.
+Processing column: SRR5145158
+No controls for SRR5145158. Saving as is.
+Column SRR5145158 saved as is in 0.68 seconds.
+Processing column: SRR5145159
+No controls for SRR5145159. Saving as is.
+Column SRR5145159 saved as is in 0.31 seconds.
+Processing column: SRR5146153
+Subtracted SRR5146155 from SRR5146153.
+Control-normalized file saved for SRR5146153 at ../../../Analysis/normalized_control/SRR5146153.parquet in 0.72 seconds.
+Processing column: SRR5146154
+Subtracted SRR5146155 from SRR5146154.
+Control-normalized file saved for SRR5146154 at ../../../Analysis/normalized_control/SRR5146154.parquet in 0.24 seconds.
+Processing column: SRR5146155
+No controls for SRR5146155. Saving as is.
+Column SRR5146155 saved as is in 0.13 seconds.
+Processing column: SRR5146214
+No controls for SRR5146214. Saving as is.
+Column SRR5146214 saved as is in 0.27 seconds.
+Processing column: SRR5146215
+Subtracted average of SRR5146217 and SRR5146214 from SRR5146215.
+Control-normalized file saved for SRR5146215 at ../../../Analysis/normalized_control/SRR5146215.parquet in 0.47 seconds.
+Processing column: SRR5146216
+Subtracted average of SRR5146217 and SRR5146214 from SRR5146216.
+Control-normalized file saved for SRR5146216 at ../../../Analysis/normalized_control/SRR5146216.parquet in 0.92 seconds.
+Processing column: SRR5146217
+No controls for SRR5146217. Saving as is.
+Column SRR5146217 saved as is in 0.15 seconds.
+Processing column: SRR5146218
+Subtracted average of SRR5146217 and SRR5146214 from SRR5146218.
+Control-normalized file saved for SRR5146218 at ../../../Analysis/normalized_control/SRR5146218.parquet in 0.59 seconds.
+Processing column: ERR1742875
+No controls for ERR1742875. Saving as is.
+Column ERR1742875 saved as is in 0.16 seconds.
+Processing column: ERR1742876
+No controls for ERR1742876. Saving as is.
+Column ERR1742876 saved as is in 0.17 seconds.
+Processing column: ERR1742877
+No controls for ERR1742877. Saving as is.
+Column ERR1742877 saved as is in 0.31 seconds.
+Processing column: ERR1742878
+No controls for ERR1742878. Saving as is.
+Column ERR1742878 saved as is in 0.77 seconds.
+Processing column: ERR1742879
+No controls for ERR1742879. Saving as is.
+Column ERR1742879 saved as is in 0.10 seconds.
+Processing column: ERR1742880
+No controls for ERR1742880. Saving as is.
+Column ERR1742880 saved as is in 0.22 seconds.
+Processing column: ERR1743403
+No controls for ERR1743403. Saving as is.
+Column ERR1743403 saved as is in 0.63 seconds.
+Processing column: ERR1743404
+No controls for ERR1743404. Saving as is.
+Column ERR1743404 saved as is in 0.24 seconds.
+Processing column: ERR1743405
+No controls for ERR1743405. Saving as is.
+Column ERR1743405 saved as is in 0.15 seconds.
+Processing column: ERR1743406
+No controls for ERR1743406. Saving as is.
+Column ERR1743406 saved as is in 0.26 seconds.
+Processing column: ERR1743407
+No controls for ERR1743407. Saving as is.
+Column ERR1743407 saved as is in 0.68 seconds.
+Processing column: ERR1743408
+No controls for ERR1743408. Saving as is.
+Column ERR1743408 saved as is in 0.09 seconds.
+Processing column: ERR1743409
+No controls for ERR1743409. Saving as is.
+Column ERR1743409 saved as is in 0.10 seconds.
+Processing column: ERR1743410
+No controls for ERR1743410. Saving as is.
+Column ERR1743410 saved as is in 0.19 seconds.
+Processing column: ERR1743411
+No controls for ERR1743411. Saving as is.
+Column ERR1743411 saved as is in 0.23 seconds.
+Processing column: ERR1743412
+No controls for ERR1743412. Saving as is.
+Column ERR1743412 saved as is in 0.22 seconds.
+Processing column: ERR1743413
+No controls for ERR1743413. Saving as is.
+Column ERR1743413 saved as is in 0.27 seconds.
+Processing column: ERR1743414
+No controls for ERR1743414. Saving as is.
+Column ERR1743414 saved as is in 0.24 seconds.
+Processing column: ERR1743415
+No controls for ERR1743415. Saving as is.
+Column ERR1743415 saved as is in 0.62 seconds.
+Processing column: SRR5259127
+No controls for SRR5259127. Saving as is.
+Column SRR5259127 saved as is in 0.50 seconds.
+Processing column: SRR5259129
+No controls for SRR5259129. Saving as is.
+Column SRR5259129 saved as is in 0.28 seconds.
+Processing column: SRR5259131
+No controls for SRR5259131. Saving as is.
+Column SRR5259131 saved as is in 0.22 seconds.
+Processing column: SRR5259132
+No controls for SRR5259132. Saving as is.
+Column SRR5259132 saved as is in 0.62 seconds.
+Processing column: SRR5259134
+No controls for SRR5259134. Saving as is.
+Column SRR5259134 saved as is in 0.20 seconds.
+Processing column: SRR5259135
+No controls for SRR5259135. Saving as is.
+Column SRR5259135 saved as is in 0.18 seconds.
+Processing column: SRR5259137
+No controls for SRR5259137. Saving as is.
+Column SRR5259137 saved as is in 0.17 seconds.
+Processing column: SRR5259138
+No controls for SRR5259138. Saving as is.
+Column SRR5259138 saved as is in 0.22 seconds.
+Processing column: SRR5259140
+No controls for SRR5259140. Saving as is.
+Column SRR5259140 saved as is in 0.59 seconds.
+Processing column: SRR5259141
+No controls for SRR5259141. Saving as is.
+Column SRR5259141 saved as is in 0.29 seconds.
+Processing column: SRR5277780
+No controls for SRR5277780. Saving as is.
+Column SRR5277780 saved as is in 0.28 seconds.
+Processing column: SRR5277782
+Subtracted average of SRR5277781 and SRR4444639 from SRR5277782.
+Control-normalized file saved for SRR5277782 at ../../../Analysis/normalized_control/SRR5277782.parquet in 0.43 seconds.
+Processing column: SRR5277781
+No controls for SRR5277781. Saving as is.
+Column SRR5277781 saved as is in 0.12 seconds.
+Processing column: SRR5534315
+No controls for SRR5534315. Saving as is.
+Column SRR5534315 saved as is in 0.64 seconds.
+Processing column: SRR5534316
+No controls for SRR5534316. Saving as is.
+Column SRR5534316 saved as is in 0.18 seconds.
+Processing column: SRR5534317
+No controls for SRR5534317. Saving as is.
+Column SRR5534317 saved as is in 0.25 seconds.
+Processing column: SRR5534318
+No controls for SRR5534318. Saving as is.
+Column SRR5534318 saved as is in 0.80 seconds.
+Processing column: SRR5534319
+No controls for SRR5534319. Saving as is.
+Column SRR5534319 saved as is in 0.23 seconds.
+Processing column: SRR5534320
+No controls for SRR5534320. Saving as is.
+Column SRR5534320 saved as is in 0.74 seconds.
+Processing column: SRR5534321
+No controls for SRR5534321. Saving as is.
+Column SRR5534321 saved as is in 0.62 seconds.
+Processing column: SRR5534322
+No controls for SRR5534322. Saving as is.
+Column SRR5534322 saved as is in 0.21 seconds.
+Processing column: SRR5534323
+No controls for SRR5534323. Saving as is.
+Column SRR5534323 saved as is in 0.23 seconds.
+Processing column: SRR5534324
+No controls for SRR5534324. Saving as is.
+Column SRR5534324 saved as is in 0.26 seconds.
+Processing column: ERR1989064
+No controls for ERR1989064. Saving as is.
+Column ERR1989064 saved as is in 0.10 seconds.
+Processing column: ERR1989065
+No controls for ERR1989065. Saving as is.
+Column ERR1989065 saved as is in 0.13 seconds.
+Processing column: ERR1989066
+Subtracted average of ERR1989064 and ERR1989065 from ERR1989066.
+Control-normalized file saved for ERR1989066 at ../../../Analysis/normalized_control/ERR1989066.parquet in 0.29 seconds.
+Processing column: ERR1989067
+Subtracted average of ERR1989064 and ERR1989065 from ERR1989067.
+Control-normalized file saved for ERR1989067 at ../../../Analysis/normalized_control/ERR1989067.parquet in 0.29 seconds.
+Processing column: ERR1989068
+Subtracted average of ERR1989064 and ERR1989065 from ERR1989068.
+Control-normalized file saved for ERR1989068 at ../../../Analysis/normalized_control/ERR1989068.parquet in 0.24 seconds.
+Processing column: ERR1989069
+Subtracted average of ERR1989064 and ERR1989065 from ERR1989069.
+Control-normalized file saved for ERR1989069 at ../../../Analysis/normalized_control/ERR1989069.parquet in 0.40 seconds.
+Processing column: ERR1989070
+Subtracted average of ERR1989064 and ERR1989065 from ERR1989070.
+Control-normalized file saved for ERR1989070 at ../../../Analysis/normalized_control/ERR1989070.parquet in 0.21 seconds.
+Processing column: ERR1989071
+Subtracted average of ERR1989064 and ERR1989065 from ERR1989071.
+Control-normalized file saved for ERR1989071 at ../../../Analysis/normalized_control/ERR1989071.parquet in 0.36 seconds.
+Processing column: SRR5935713
+No controls for SRR5935713. Saving as is.
+Column SRR5935713 saved as is in 0.42 seconds.
+Processing column: SRR5935714
+No controls for SRR5935714. Saving as is.
+Column SRR5935714 saved as is in 0.19 seconds.
+Processing column: SRR5935715
+Subtracted SRR5935716 from SRR5935715.
+Control-normalized file saved for SRR5935715 at ../../../Analysis/normalized_control/SRR5935715.parquet in 0.41 seconds.
+Processing column: SRR5935716
+No controls for SRR5935716. Saving as is.
+Column SRR5935716 saved as is in 0.17 seconds.
+Processing column: SRR5935729
+Subtracted SRR5935730 from SRR5935729.
+Control-normalized file saved for SRR5935729 at ../../../Analysis/normalized_control/SRR5935729.parquet in 0.40 seconds.
+Processing column: SRR5935730
+No controls for SRR5935730. Saving as is.
+Column SRR5935730 saved as is in 0.17 seconds.
+Processing column: SRR5935731
+Subtracted SRR5935732 from SRR5935731.
+Control-normalized file saved for SRR5935731 at ../../../Analysis/normalized_control/SRR5935731.parquet in 0.38 seconds.
+Processing column: SRR5935732
+No controls for SRR5935732. Saving as is.
+Column SRR5935732 saved as is in 0.16 seconds.
+Processing column: SRR5935733
+Subtracted SRR5935734 from SRR5935733.
+Control-normalized file saved for SRR5935733 at ../../../Analysis/normalized_control/SRR5935733.parquet in 0.47 seconds.
+Processing column: SRR5935734
+No controls for SRR5935734. Saving as is.
+Column SRR5935734 saved as is in 0.25 seconds.
+Processing column: SRR5935735
+Subtracted SRR5935736 from SRR5935735.
+Control-normalized file saved for SRR5935735 at ../../../Analysis/normalized_control/SRR5935735.parquet in 0.35 seconds.
+Processing column: SRR5935736
+No controls for SRR5935736. Saving as is.
+Column SRR5935736 saved as is in 0.18 seconds.
+Processing column: SRR5935737
+Subtracted SRR5935738 from SRR5935737.
+Control-normalized file saved for SRR5935737 at ../../../Analysis/normalized_control/SRR5935737.parquet in 0.30 seconds.
+Processing column: SRR5935738
+No controls for SRR5935738. Saving as is.
+Column SRR5935738 saved as is in 0.17 seconds.
+Processing column: SRR6437407
+No controls for SRR6437407. Saving as is.
+Column SRR6437407 saved as is in 0.18 seconds.
+Processing column: SRR6437408
+No controls for SRR6437408. Saving as is.
+Column SRR6437408 saved as is in 0.29 seconds.
+Processing column: SRR6437409
+No controls for SRR6437409. Saving as is.
+Column SRR6437409 saved as is in 0.17 seconds.
+Processing column: SRR6437410
+No controls for SRR6437410. Saving as is.
+Column SRR6437410 saved as is in 0.28 seconds.
+Processing column: SRR6437411
+No controls for SRR6437411. Saving as is.
+Column SRR6437411 saved as is in 0.19 seconds.
+Processing column: SRR6437412
+No controls for SRR6437412. Saving as is.
+Column SRR6437412 saved as is in 0.57 seconds.
+Processing column: SRR6437413
+No controls for SRR6437413. Saving as is.
+Column SRR6437413 saved as is in 0.24 seconds.
+Processing column: SRR6437414
+No controls for SRR6437414. Saving as is.
+Column SRR6437414 saved as is in 0.20 seconds.
+Processing column: SRR6437415
+No controls for SRR6437415. Saving as is.
+Column SRR6437415 saved as is in 0.24 seconds.
+Processing column: SRR6437416
+No controls for SRR6437416. Saving as is.
+Column SRR6437416 saved as is in 0.26 seconds.
+Processing column: SRR6437417
+No controls for SRR6437417. Saving as is.
+Column SRR6437417 saved as is in 0.25 seconds.
+Processing column: SRR6437418
+No controls for SRR6437418. Saving as is.
+Column SRR6437418 saved as is in 0.64 seconds.
+Processing column: SRR6437419
+No controls for SRR6437419. Saving as is.
+Column SRR6437419 saved as is in 0.65 seconds.
+Processing column: SRR6437420
+No controls for SRR6437420. Saving as is.
+Column SRR6437420 saved as is in 0.27 seconds.
+Processing column: SRR6437421
+No controls for SRR6437421. Saving as is.
+Column SRR6437421 saved as is in 0.20 seconds.
+Processing column: SRR7239874
+No controls for SRR7239874. Saving as is.
+Column SRR7239874 saved as is in 0.23 seconds.
+Processing column: SRR7239876
+No controls for SRR7239876. Saving as is.
+Column SRR7239876 saved as is in 0.26 seconds.
+Processing column: SRR7747170
+No controls for SRR7747170. Saving as is.
+Column SRR7747170 saved as is in 0.71 seconds.
+Processing column: SRR7747171
+No controls for SRR7747171. Saving as is.
+Column SRR7747171 saved as is in 0.95 seconds.
+Processing column: SRR7747172
+No controls for SRR7747172. Saving as is.
+Column SRR7747172 saved as is in 0.95 seconds.
+Processing column: SRR7903646
+Subtracted average of SRR7903647 and SRR7903649 from SRR7903646.
+Control-normalized file saved for SRR7903646 at ../../../Analysis/normalized_control/SRR7903646.parquet in 0.77 seconds.
+Processing column: SRR7903647
+No controls for SRR7903647. Saving as is.
+Column SRR7903647 saved as is in 0.18 seconds.
+Processing column: SRR7903648
+Subtracted average of SRR7903649 and SRR7903647 from SRR7903648.
+Control-normalized file saved for SRR7903648 at ../../../Analysis/normalized_control/SRR7903648.parquet in 0.71 seconds.
+Processing column: SRR7903649
+No controls for SRR7903649. Saving as is.
+Column SRR7903649 saved as is in 0.19 seconds.
+Processing column: SRR7903617
+Subtracted average of SRR7903621 and SRR7903622 from SRR7903617.
+Control-normalized file saved for SRR7903617 at ../../../Analysis/normalized_control/SRR7903617.parquet in 2.40 seconds.
+Processing column: SRR7903618
+Subtracted average of SRR7903622 and SRR7903621 from SRR7903618.
+Control-normalized file saved for SRR7903618 at ../../../Analysis/normalized_control/SRR7903618.parquet in 1.07 seconds.
+Processing column: SRR7903619
+Subtracted average of SRR7903621 and SRR7903622 from SRR7903619.
+Control-normalized file saved for SRR7903619 at ../../../Analysis/normalized_control/SRR7903619.parquet in 0.70 seconds.
+Processing column: SRR7903620
+Subtracted average of SRR7903622 and SRR7903621 from SRR7903620.
+Control-normalized file saved for SRR7903620 at ../../../Analysis/normalized_control/SRR7903620.parquet in 0.65 seconds.
+Processing column: SRR7903621
+No controls for SRR7903621. Saving as is.
+Column SRR7903621 saved as is in 0.21 seconds.
+Processing column: SRR7903622
+No controls for SRR7903622. Saving as is.
+Column SRR7903622 saved as is in 0.18 seconds.
+Processing column: SRR7903650
+Subtracted average of SRR7903651 and SRR7903653 from SRR7903650.
+Control-normalized file saved for SRR7903650 at ../../../Analysis/normalized_control/SRR7903650.parquet in 1.40 seconds.
+Processing column: SRR7903651
+No controls for SRR7903651. Saving as is.
+Column SRR7903651 saved as is in 0.48 seconds.
+Processing column: SRR7903652
+Subtracted average of SRR7903653 and SRR7903651 from SRR7903652.
+Control-normalized file saved for SRR7903652 at ../../../Analysis/normalized_control/SRR7903652.parquet in 0.65 seconds.
+Processing column: SRR7903653
+No controls for SRR7903653. Saving as is.
+Column SRR7903653 saved as is in 0.19 seconds.
+Processing column: SRR7903654
+Subtracted average of SRR7903655 and SRR7903657 from SRR7903654.
+Control-normalized file saved for SRR7903654 at ../../../Analysis/normalized_control/SRR7903654.parquet in 0.75 seconds.
+Processing column: SRR7903655
+No controls for SRR7903655. Saving as is.
+Column SRR7903655 saved as is in 0.30 seconds.
+Processing column: SRR7903656
+Subtracted average of SRR7903657 and SRR7903655 from SRR7903656.
+Control-normalized file saved for SRR7903656 at ../../../Analysis/normalized_control/SRR7903656.parquet in 0.69 seconds.
+Processing column: SRR7903657
+No controls for SRR7903657. Saving as is.
+Column SRR7903657 saved as is in 0.22 seconds.
+Processing column: SRR8259091
+Subtracted average of SRR8259092 and SRR8259086 from SRR8259091.
+Control-normalized file saved for SRR8259091 at ../../../Analysis/normalized_control/SRR8259091.parquet in 2.26 seconds.
+Processing column: SRR8259092
+No controls for SRR8259092. Saving as is.
+Column SRR8259092 saved as is in 0.19 seconds.
+Processing column: SRR8259087
+Subtracted average of SRR8259088 and SRR8259090 from SRR8259087.
+Control-normalized file saved for SRR8259087 at ../../../Analysis/normalized_control/SRR8259087.parquet in 0.91 seconds.
+Processing column: SRR8259088
+No controls for SRR8259088. Saving as is.
+Column SRR8259088 saved as is in 0.23 seconds.
+Processing column: SRR8259093
+Subtracted average of SRR8259094 and SRR8259092 from SRR8259093.
+Control-normalized file saved for SRR8259093 at ../../../Analysis/normalized_control/SRR8259093.parquet in 1.26 seconds.
+Processing column: SRR8259094
+No controls for SRR8259094. Saving as is.
+Column SRR8259094 saved as is in 0.22 seconds.
+Processing column: SRR8259089
+Subtracted average of SRR8259090 and SRR8259088 from SRR8259089.
+Control-normalized file saved for SRR8259089 at ../../../Analysis/normalized_control/SRR8259089.parquet in 1.17 seconds.
+Processing column: SRR8259090
+No controls for SRR8259090. Saving as is.
+Column SRR8259090 saved as is in 0.47 seconds.
+Processing column: SRR8259085
+Subtracted average of SRR8259086 and SRR8259088 from SRR8259085.
+Control-normalized file saved for SRR8259085 at ../../../Analysis/normalized_control/SRR8259085.parquet in 1.19 seconds.
+Processing column: SRR8259086
+No controls for SRR8259086. Saving as is.
+Column SRR8259086 saved as is in 0.21 seconds.
+Processing column: SRR8294999
+Subtracted average of SRR8295000 and SRR8294979 from SRR8294999.
+Control-normalized file saved for SRR8294999 at ../../../Analysis/normalized_control/SRR8294999.parquet in 0.52 seconds.
+Processing column: SRR8295000
+No controls for SRR8295000. Saving as is.
+Column SRR8295000 saved as is in 0.18 seconds.
+Processing column: SRR8294997
+Subtracted average of SRR8294991 and SRR8294960 from SRR8294997.
+Control-normalized file saved for SRR8294997 at ../../../Analysis/normalized_control/SRR8294997.parquet in 0.69 seconds.
+Processing column: SRR8294998
+Subtracted average of SRR8294991 and SRR8294960 from SRR8294998.
+Control-normalized file saved for SRR8294998 at ../../../Analysis/normalized_control/SRR8294998.parquet in 0.60 seconds.
+Processing column: SRR8294991
+No controls for SRR8294991. Saving as is.
+Column SRR8294991 saved as is in 0.18 seconds.
+Processing column: SRR8294992
+Subtracted average of SRR8294973 and SRR8294976 from SRR8294992.
+Control-normalized file saved for SRR8294992 at ../../../Analysis/normalized_control/SRR8294992.parquet in 1.18 seconds.
+Processing column: SRR8294973
+No controls for SRR8294973. Saving as is.
+Column SRR8294973 saved as is in 0.40 seconds.
+Processing column: SRR8294974
+Subtracted average of SRR8294976 and SRR8294973 from SRR8294974.
+Control-normalized file saved for SRR8294974 at ../../../Analysis/normalized_control/SRR8294974.parquet in 0.63 seconds.
+Processing column: SRR8294976
+No controls for SRR8294976. Saving as is.
+Column SRR8294976 saved as is in 0.18 seconds.
+Processing column: SRR8294977
+No controls for SRR8294977. Saving as is.
+Column SRR8294977 saved as is in 0.20 seconds.
+Processing column: SRR8294975
+Subtracted average of SRR8294977 and SRR8294980 from SRR8294975.
+Control-normalized file saved for SRR8294975 at ../../../Analysis/normalized_control/SRR8294975.parquet in 0.66 seconds.
+Processing column: SRR8294978
+Subtracted average of SRR8294980 and SRR8294977 from SRR8294978.
+Control-normalized file saved for SRR8294978 at ../../../Analysis/normalized_control/SRR8294978.parquet in 0.59 seconds.
+Processing column: SRR8294980
+No controls for SRR8294980. Saving as is.
+Column SRR8294980 saved as is in 0.20 seconds.
+Processing column: SRR8294979
+No controls for SRR8294979. Saving as is.
+Column SRR8294979 saved as is in 0.10 seconds.
+Processing column: SRR8294971
+No controls for SRR8294971. Saving as is.
+Column SRR8294971 saved as is in 0.17 seconds.
+Processing column: SRR8294972
+No controls for SRR8294972. Saving as is.
+Column SRR8294972 saved as is in 0.10 seconds.
+Processing column: SRR8294959
+Subtracted average of SRR8294960 and SRR8294991 from SRR8294959.
+Control-normalized file saved for SRR8294959 at ../../../Analysis/normalized_control/SRR8294959.parquet in 0.50 seconds.
+Processing column: SRR8294960
+No controls for SRR8294960. Saving as is.
+Column SRR8294960 saved as is in 0.16 seconds.
+Processing column: SRR8294953
+No controls for SRR8294953. Saving as is.
+Column SRR8294953 saved as is in 0.19 seconds.
+Processing column: SRR8294954
+No controls for SRR8294954. Saving as is.
+Column SRR8294954 saved as is in 0.24 seconds.
+Processing column: SRR8294956
+No controls for SRR8294956. Saving as is.
+Column SRR8294956 saved as is in 0.26 seconds.
+Processing column: SRR8294957
+No controls for SRR8294957. Saving as is.
+Column SRR8294957 saved as is in 0.28 seconds.
+Processing column: SRR8294958
+No controls for SRR8294958. Saving as is.
+Column SRR8294958 saved as is in 0.23 seconds.
+Processing column: SRR8294955
+No controls for SRR8294955. Saving as is.
+Column SRR8294955 saved as is in 0.45 seconds.
+Processing column: SRR8294951
+Subtracted average of SRR8294952 and SRR8294977 from SRR8294951.
+Control-normalized file saved for SRR8294951 at ../../../Analysis/normalized_control/SRR8294951.parquet in 0.57 seconds.
+Processing column: SRR8294952
+No controls for SRR8294952. Saving as is.
+Column SRR8294952 saved as is in 0.18 seconds.
+Processing column: SRR8698813
+Subtracted average of SRR8698799 and SRR8698821 from SRR8698813.
+Control-normalized file saved for SRR8698813 at ../../../Analysis/normalized_control/SRR8698813.parquet in 1.19 seconds.
+Processing column: SRR8698812
+Subtracted average of SRR8698799 and SRR8698821 from SRR8698812.
+Control-normalized file saved for SRR8698812 at ../../../Analysis/normalized_control/SRR8698812.parquet in 0.59 seconds.
+Processing column: SRR8698799
+No controls for SRR8698799. Saving as is.
+Column SRR8698799 saved as is in 0.21 seconds.
+Processing column: SRR8698821
+No controls for SRR8698821. Saving as is.
+Column SRR8698821 saved as is in 0.23 seconds.
+Processing column: SRR8698798
+No controls for SRR8698798. Saving as is.
+Column SRR8698798 saved as is in 0.34 seconds.
+Processing column: SRR8698797
+No controls for SRR8698797. Saving as is.
+Column SRR8698797 saved as is in 0.28 seconds.
+Processing column: SRR8698796
+Subtracted average of SRR8698799 and SRR8698821 from SRR8698796.
+Control-normalized file saved for SRR8698796 at ../../../Analysis/normalized_control/SRR8698796.parquet in 0.63 seconds.
+Processing column: SRR8698795
+Subtracted average of SRR8698799 and SRR8698821 from SRR8698795.
+Control-normalized file saved for SRR8698795 at ../../../Analysis/normalized_control/SRR8698795.parquet in 0.72 seconds.
+Processing column: SRR8802088
+No controls for SRR8802088. Saving as is.
+Column SRR8802088 saved as is in 0.47 seconds.
+Processing column: SRR8802090
+No controls for SRR8802090. Saving as is.
+Column SRR8802090 saved as is in 0.26 seconds.
+Processing column: SRR8802084
+No controls for SRR8802084. Saving as is.
+Column SRR8802084 saved as is in 0.30 seconds.
+Processing column: SRR9098253
+No controls for SRR9098253. Saving as is.
+Column SRR9098253 saved as is in 0.16 seconds.
+Processing column: SRR9098254
+No controls for SRR9098254. Saving as is.
+Column SRR9098254 saved as is in 0.30 seconds.
+Processing column: SRR9098255
+No controls for SRR9098255. Saving as is.
+Column SRR9098255 saved as is in 0.26 seconds.
+Processing column: SRR9098256
+No controls for SRR9098256. Saving as is.
+Column SRR9098256 saved as is in 0.31 seconds.
+Processing column: SRR9098257
+No controls for SRR9098257. Saving as is.
+Column SRR9098257 saved as is in 0.25 seconds.
+Processing column: SRR9098258
+No controls for SRR9098258. Saving as is.
+Column SRR9098258 saved as is in 0.72 seconds.
+Processing column: SRR9098259
+No controls for SRR9098259. Saving as is.
+Column SRR9098259 saved as is in 0.26 seconds.
+Processing column: SRR9098260
+No controls for SRR9098260. Saving as is.
+Column SRR9098260 saved as is in 0.64 seconds.
+Processing column: SRR9592185
+Subtracted average of SRR9592189 and SRR9592187 from SRR9592185.
+Control-normalized file saved for SRR9592185 at ../../../Analysis/normalized_control/SRR9592185.parquet in 0.87 seconds.
+Processing column: SRR9592186
+Subtracted average of SRR9592189 and SRR9592187 from SRR9592186.
+Control-normalized file saved for SRR9592186 at ../../../Analysis/normalized_control/SRR9592186.parquet in 1.02 seconds.
+Processing column: SRR9592187
+No controls for SRR9592187. Saving as is.
+Column SRR9592187 saved as is in 0.20 seconds.
+Processing column: SRR9592188
+Subtracted average of SRR9592189 and SRR9592193 from SRR9592188.
+Control-normalized file saved for SRR9592188 at ../../../Analysis/normalized_control/SRR9592188.parquet in 1.12 seconds.
+Processing column: SRR9592189
+No controls for SRR9592189. Saving as is.
+Column SRR9592189 saved as is in 0.18 seconds.
+Processing column: SRR9592190
+Subtracted average of SRR9592193 and SRR9592189 from SRR9592190.
+Control-normalized file saved for SRR9592190 at ../../../Analysis/normalized_control/SRR9592190.parquet in 0.65 seconds.
+Processing column: SRR9592191
+Subtracted average of SRR9592193 and SRR9592189 from SRR9592191.
+Control-normalized file saved for SRR9592191 at ../../../Analysis/normalized_control/SRR9592191.parquet in 0.72 seconds.
+Processing column: SRR9592192
+Subtracted average of SRR9592193 and SRR9592189 from SRR9592192.
+Control-normalized file saved for SRR9592192 at ../../../Analysis/normalized_control/SRR9592192.parquet in 0.82 seconds.
+Processing column: SRR9592193
+No controls for SRR9592193. Saving as is.
+Column SRR9592193 saved as is in 0.24 seconds.
+Processing column: SRR9592194
+Subtracted average of SRR9592197 and SRR9592189 from SRR9592194.
+Control-normalized file saved for SRR9592194 at ../../../Analysis/normalized_control/SRR9592194.parquet in 0.79 seconds.
+Processing column: SRR9592195
+Subtracted average of SRR9592197 and SRR9592189 from SRR9592195.
+Control-normalized file saved for SRR9592195 at ../../../Analysis/normalized_control/SRR9592195.parquet in 0.88 seconds.
+Processing column: SRR9592196
+Subtracted average of SRR9592197 and SRR9592189 from SRR9592196.
+Control-normalized file saved for SRR9592196 at ../../../Analysis/normalized_control/SRR9592196.parquet in 1.43 seconds.
+Processing column: SRR9592197
+No controls for SRR9592197. Saving as is.
+Column SRR9592197 saved as is in 0.22 seconds.
+Processing column: SRR9592198
+Subtracted average of SRR9592199 and SRR9592189 from SRR9592198.
+Control-normalized file saved for SRR9592198 at ../../../Analysis/normalized_control/SRR9592198.parquet in 1.69 seconds.
+Processing column: SRR9592199
+No controls for SRR9592199. Saving as is.
+Column SRR9592199 saved as is in 0.54 seconds.
+Processing column: SRR9681871
+Subtracted average of SRR9681872 and SRR9681876 from SRR9681871.
+Control-normalized file saved for SRR9681871 at ../../../Analysis/normalized_control/SRR9681871.parquet in 0.60 seconds.
+Processing column: SRR9681872
+No controls for SRR9681872. Saving as is.
+Column SRR9681872 saved as is in 0.18 seconds.
+Processing column: SRR9681873
+Subtracted average of SRR9681874 and SRR9681878 from SRR9681873.
+Control-normalized file saved for SRR9681873 at ../../../Analysis/normalized_control/SRR9681873.parquet in 0.68 seconds.
+Processing column: SRR9681874
+No controls for SRR9681874. Saving as is.
+Column SRR9681874 saved as is in 0.17 seconds.
+Processing column: SRR9681875
+Subtracted average of SRR9681876 and SRR9681872 from SRR9681875.
+Control-normalized file saved for SRR9681875 at ../../../Analysis/normalized_control/SRR9681875.parquet in 0.57 seconds.
+Processing column: SRR9681876
+No controls for SRR9681876. Saving as is.
+Column SRR9681876 saved as is in 0.17 seconds.
+Processing column: SRR9681877
+Subtracted average of SRR9681878 and SRR9681874 from SRR9681877.
+Control-normalized file saved for SRR9681877 at ../../../Analysis/normalized_control/SRR9681877.parquet in 0.53 seconds.
+Processing column: SRR9681878
+No controls for SRR9681878. Saving as is.
+Column SRR9681878 saved as is in 0.15 seconds.
+Processing column: SRR9852273
+Subtracted average of SRR9852274 and SRR9852278 from SRR9852273.
+Control-normalized file saved for SRR9852273 at ../../../Analysis/normalized_control/SRR9852273.parquet in 1.08 seconds.
+Processing column: SRR9852274
+No controls for SRR9852274. Saving as is.
+Column SRR9852274 saved as is in 0.50 seconds.
+Processing column: SRR9852275
+Subtracted average of SRR9852276 and SRR9852280 from SRR9852275.
+Control-normalized file saved for SRR9852275 at ../../../Analysis/normalized_control/SRR9852275.parquet in 0.78 seconds.
+Processing column: SRR9852276
+No controls for SRR9852276. Saving as is.
+Column SRR9852276 saved as is in 0.19 seconds.
+Processing column: SRR9852277
+Subtracted average of SRR9852274 and SRR9852278 from SRR9852277.
+Control-normalized file saved for SRR9852277 at ../../../Analysis/normalized_control/SRR9852277.parquet in 0.64 seconds.
+Processing column: SRR9852278
+No controls for SRR9852278. Saving as is.
+Column SRR9852278 saved as is in 0.19 seconds.
+Processing column: SRR9852280
+No controls for SRR9852280. Saving as is.
+Column SRR9852280 saved as is in 0.19 seconds.
+Processing column: SRR9852279
+Subtracted average of SRR9852276 and SRR9852280 from SRR9852279.
+Control-normalized file saved for SRR9852279 at ../../../Analysis/normalized_control/SRR9852279.parquet in 0.59 seconds.
+Processing column: SRR9937157
+No controls for SRR9937157. Saving as is.
+Column SRR9937157 saved as is in 0.26 seconds.
+Processing column: SRR9937158
+No controls for SRR9937158. Saving as is.
+Column SRR9937158 saved as is in 0.23 seconds.
+Processing column: SRR9937161
+No controls for SRR9937161. Saving as is.
+Column SRR9937161 saved as is in 0.32 seconds.
+Processing column: SRR9937162
+No controls for SRR9937162. Saving as is.
+Column SRR9937162 saved as is in 0.21 seconds.
+Processing column: SRR9937163
+No controls for SRR9937163. Saving as is.
+Column SRR9937163 saved as is in 0.24 seconds.
+Processing column: SRR9974572
+Subtracted average of SRR9592199 and SRR9592189 from SRR9974572.
+Control-normalized file saved for SRR9974572 at ../../../Analysis/normalized_control/SRR9974572.parquet in 0.84 seconds.
+Processing column: SRR9974573
+Subtracted average of SRR9592199 and SRR9592189 from SRR9974573.
+Control-normalized file saved for SRR9974573 at ../../../Analysis/normalized_control/SRR9974573.parquet in 0.69 seconds.
+Processing column: SRR9974574
+Subtracted average of SRR9592199 and SRR9592189 from SRR9974574.
+Control-normalized file saved for SRR9974574 at ../../../Analysis/normalized_control/SRR9974574.parquet in 0.66 seconds.
+Processing column: SRR9974575
+Subtracted average of SRR9592199 and SRR9592189 from SRR9974575.
+Control-normalized file saved for SRR9974575 at ../../../Analysis/normalized_control/SRR9974575.parquet in 0.66 seconds.
+Processing column: SRR9974576
+Subtracted average of SRR9592199 and SRR9592189 from SRR9974576.
+Control-normalized file saved for SRR9974576 at ../../../Analysis/normalized_control/SRR9974576.parquet in 0.99 seconds.
+Processing column: SRR9974577
+Subtracted average of SRR9592199 and SRR9592189 from SRR9974577.
+Control-normalized file saved for SRR9974577 at ../../../Analysis/normalized_control/SRR9974577.parquet in 1.19 seconds.
+Processing column: SRR9974578
+Subtracted average of SRR9592199 and SRR9592189 from SRR9974578.
+Control-normalized file saved for SRR9974578 at ../../../Analysis/normalized_control/SRR9974578.parquet in 1.02 seconds.
+Processing column: SRR9974579
+Subtracted average of SRR9592199 and SRR9592189 from SRR9974579.
+Control-normalized file saved for SRR9974579 at ../../../Analysis/normalized_control/SRR9974579.parquet in 0.59 seconds.
+Processing column: SRR10620317
+No controls for SRR10620317. Saving as is.
+Column SRR10620317 saved as is in 0.28 seconds.
+Processing column: SRR10620318
+No controls for SRR10620318. Saving as is.
+Column SRR10620318 saved as is in 0.70 seconds.
+Processing column: SRR10620319
+No controls for SRR10620319. Saving as is.
+Column SRR10620319 saved as is in 0.35 seconds.
+Processing column: SRR10620320
+No controls for SRR10620320. Saving as is.
+Column SRR10620320 saved as is in 0.31 seconds.
+Processing column: SRR10620321
+No controls for SRR10620321. Saving as is.
+Column SRR10620321 saved as is in 0.94 seconds.
+Processing column: SRR10620322
+No controls for SRR10620322. Saving as is.
+Column SRR10620322 saved as is in 0.83 seconds.
+Processing column: SRR10620323
+No controls for SRR10620323. Saving as is.
+Column SRR10620323 saved as is in 0.46 seconds.
+Processing column: SRR10620324
+No controls for SRR10620324. Saving as is.
+Column SRR10620324 saved as is in 0.35 seconds.
+Processing column: SRR10620325
+No controls for SRR10620325. Saving as is.
+Column SRR10620325 saved as is in 0.35 seconds.
+Processing column: SRR10620326
+No controls for SRR10620326. Saving as is.
+Column SRR10620326 saved as is in 0.27 seconds.
+Processing column: SRR10620327
+No controls for SRR10620327. Saving as is.
+Column SRR10620327 saved as is in 0.31 seconds.
+Processing column: SRR10620328
+No controls for SRR10620328. Saving as is.
+Column SRR10620328 saved as is in 0.35 seconds.
+Processing column: SRR12623503
+No controls for SRR12623503. Saving as is.
+Column SRR12623503 saved as is in 0.23 seconds.
+Processing column: SRR10620330
+No controls for SRR10620330. Saving as is.
+Column SRR10620330 saved as is in 0.23 seconds.
+Processing column: SRR12623504
+No controls for SRR12623504. Saving as is.
+Column SRR12623504 saved as is in 0.32 seconds.
+Processing column: SRR12623505
+No controls for SRR12623505. Saving as is.
+Column SRR12623505 saved as is in 0.31 seconds.
+Processing column: SRR12623506
+No controls for SRR12623506. Saving as is.
+Column SRR12623506 saved as is in 0.30 seconds.
+Processing column: SRR12623507
+No controls for SRR12623507. Saving as is.
+Column SRR12623507 saved as is in 0.64 seconds.
+Processing column: SRR10810693
+No controls for SRR10810693. Saving as is.
+Column SRR10810693 saved as is in 0.26 seconds.
+Processing column: SRR10810694
+No controls for SRR10810694. Saving as is.
+Column SRR10810694 saved as is in 0.31 seconds.
+Processing column: SRR10912252
+No controls for SRR10912252. Saving as is.
+Column SRR10912252 saved as is in 0.46 seconds.
+Processing column: SRR10912253
+No controls for SRR10912253. Saving as is.
+Column SRR10912253 saved as is in 0.57 seconds.
+Processing column: SRR10912254
+No controls for SRR10912254. Saving as is.
+Column SRR10912254 saved as is in 0.63 seconds.
+Processing column: SRR10912255
+No controls for SRR10912255. Saving as is.
+Column SRR10912255 saved as is in 0.24 seconds.
+Processing column: SRR10912256
+Subtracted average of SRR10912258 and SRR10912259 from SRR10912256.
+Control-normalized file saved for SRR10912256 at ../../../Analysis/normalized_control/SRR10912256.parquet in 1.68 seconds.
+Processing column: SRR10912257
+Subtracted average of SRR10912258 and SRR10912259 from SRR10912257.
+Control-normalized file saved for SRR10912257 at ../../../Analysis/normalized_control/SRR10912257.parquet in 0.69 seconds.
+Processing column: SRR10912258
+No controls for SRR10912258. Saving as is.
+Column SRR10912258 saved as is in 0.20 seconds.
+Processing column: SRR10912259
+No controls for SRR10912259. Saving as is.
+Column SRR10912259 saved as is in 0.24 seconds.
+Processing column: SRR10912260
+No controls for SRR10912260. Saving as is.
+Column SRR10912260 saved as is in 0.83 seconds.
+Processing column: SRR10912261
+No controls for SRR10912261. Saving as is.
+Column SRR10912261 saved as is in 1.23 seconds.
+Processing column: SRR10912262
+No controls for SRR10912262. Saving as is.
+Column SRR10912262 saved as is in 0.67 seconds.
+Processing column: SRR10912263
+No controls for SRR10912263. Saving as is.
+Column SRR10912263 saved as is in 0.28 seconds.
+Processing column: SRR10912264
+No controls for SRR10912264. Saving as is.
+Column SRR10912264 saved as is in 0.38 seconds.
+Processing column: SRR10912265
+No controls for SRR10912265. Saving as is.
+Column SRR10912265 saved as is in 0.36 seconds.
+Processing column: SRR10912266
+No controls for SRR10912266. Saving as is.
+Column SRR10912266 saved as is in 0.28 seconds.
+Processing column: SRR10912267
+No controls for SRR10912267. Saving as is.
+Column SRR10912267 saved as is in 0.67 seconds.
+Processing column: SRR10912268
+No controls for SRR10912268. Saving as is.
+Column SRR10912268 saved as is in 0.30 seconds.
+Processing column: SRR10912269
+No controls for SRR10912269. Saving as is.
+Column SRR10912269 saved as is in 0.63 seconds.
+Processing column: SRR11095815
+Subtracted average of SRR11095821 and SRR11095823 from SRR11095815.
+Control-normalized file saved for SRR11095815 at ../../../Analysis/normalized_control/SRR11095815.parquet in 0.97 seconds.
+Processing column: SRR11095816
+Subtracted average of SRR11095822 and SRR11095824 from SRR11095816.
+Control-normalized file saved for SRR11095816 at ../../../Analysis/normalized_control/SRR11095816.parquet in 1.09 seconds.
+Processing column: SRR11095817
+Subtracted average of SRR11095823 and SRR11095825 from SRR11095817.
+Control-normalized file saved for SRR11095817 at ../../../Analysis/normalized_control/SRR11095817.parquet in 1.45 seconds.
+Processing column: SRR11095818
+Subtracted average of SRR11095824 and SRR11095826 from SRR11095818.
+Control-normalized file saved for SRR11095818 at ../../../Analysis/normalized_control/SRR11095818.parquet in 0.98 seconds.
+Processing column: SRR11095819
+Subtracted average of SRR11095823 and SRR11095825 from SRR11095819.
+Control-normalized file saved for SRR11095819 at ../../../Analysis/normalized_control/SRR11095819.parquet in 0.57 seconds.
+Processing column: SRR11095820
+Subtracted average of SRR11095824 and SRR11095826 from SRR11095820.
+Control-normalized file saved for SRR11095820 at ../../../Analysis/normalized_control/SRR11095820.parquet in 0.79 seconds.
+Processing column: SRR11095821
+No controls for SRR11095821. Saving as is.
+Column SRR11095821 saved as is in 0.28 seconds.
+Processing column: SRR11095822
+No controls for SRR11095822. Saving as is.
+Column SRR11095822 saved as is in 0.20 seconds.
+Processing column: SRR11095823
+No controls for SRR11095823. Saving as is.
+Column SRR11095823 saved as is in 0.16 seconds.
+Processing column: SRR11095824
+No controls for SRR11095824. Saving as is.
+Column SRR11095824 saved as is in 0.21 seconds.
+Processing column: SRR11095825
+No controls for SRR11095825. Saving as is.
+Column SRR11095825 saved as is in 0.18 seconds.
+Processing column: SRR11095826
+No controls for SRR11095826. Saving as is.
+Column SRR11095826 saved as is in 0.20 seconds.
+Processing column: SRR11256488
+Subtracted average of SRR11256492 and SRR11256493 from SRR11256488.
+Control-normalized file saved for SRR11256488 at ../../../Analysis/normalized_control/SRR11256488.parquet in 1.10 seconds.
+Processing column: SRR11256489
+Subtracted average of SRR11256492 and SRR11256493 from SRR11256489.
+Control-normalized file saved for SRR11256489 at ../../../Analysis/normalized_control/SRR11256489.parquet in 0.99 seconds.
+Processing column: SRR11256490
+Subtracted average of SRR11256492 and SRR11256493 from SRR11256490.
+Control-normalized file saved for SRR11256490 at ../../../Analysis/normalized_control/SRR11256490.parquet in 0.63 seconds.
+Processing column: SRR11256491
+Subtracted average of SRR11256492 and SRR11256493 from SRR11256491.
+Control-normalized file saved for SRR11256491 at ../../../Analysis/normalized_control/SRR11256491.parquet in 0.83 seconds.
+Processing column: SRR11256492
+No controls for SRR11256492. Saving as is.
+Column SRR11256492 saved as is in 0.20 seconds.
+Processing column: SRR11256493
+No controls for SRR11256493. Saving as is.
+Column SRR11256493 saved as is in 0.19 seconds.
+Processing column: SRR11256494
+No controls for SRR11256494. Saving as is.
+Column SRR11256494 saved as is in 0.26 seconds.
+Processing column: SRR11256495
+No controls for SRR11256495. Saving as is.
+Column SRR11256495 saved as is in 0.64 seconds.
+Processing column: SRR11292896
+No controls for SRR11292896. Saving as is.
+Column SRR11292896 saved as is in 0.20 seconds.
+Processing column: SRR11292894
+No controls for SRR11292894. Saving as is.
+Column SRR11292894 saved as is in 0.24 seconds.
+Processing column: SRR11292895
+No controls for SRR11292895. Saving as is.
+Column SRR11292895 saved as is in 0.24 seconds.
+Processing column: SRR11292883
+No controls for SRR11292883. Saving as is.
+Column SRR11292883 saved as is in 0.57 seconds.
+Processing column: SRR11292884
+No controls for SRR11292884. Saving as is.
+Column SRR11292884 saved as is in 0.27 seconds.
+Processing column: SRR11292885
+No controls for SRR11292885. Saving as is.
+Column SRR11292885 saved as is in 0.25 seconds.
+Processing column: SRR11292886
+No controls for SRR11292886. Saving as is.
+Column SRR11292886 saved as is in 0.22 seconds.
+Processing column: SRR11292887
+No controls for SRR11292887. Saving as is.
+Column SRR11292887 saved as is in 0.63 seconds.
+Processing column: SRR11292888
+No controls for SRR11292888. Saving as is.
+Column SRR11292888 saved as is in 0.25 seconds.
+Processing column: SRR11292874
+No controls for SRR11292874. Saving as is.
+Column SRR11292874 saved as is in 0.27 seconds.
+Processing column: SRR11292877
+No controls for SRR11292877. Saving as is.
+Column SRR11292877 saved as is in 0.27 seconds.
+Processing column: SRR11292878
+No controls for SRR11292878. Saving as is.
+Column SRR11292878 saved as is in 0.51 seconds.
+Processing column: SRR11292879
+No controls for SRR11292879. Saving as is.
+Column SRR11292879 saved as is in 0.36 seconds.
+Processing column: SRR11292880
+No controls for SRR11292880. Saving as is.
+Column SRR11292880 saved as is in 0.19 seconds.
+Processing column: SRR11292881
+No controls for SRR11292881. Saving as is.
+Column SRR11292881 saved as is in 0.26 seconds.
+Processing column: SRR11292873
+No controls for SRR11292873. Saving as is.
+Column SRR11292873 saved as is in 0.20 seconds.
+Processing column: SRR11292863
+No controls for SRR11292863. Saving as is.
+Column SRR11292863 saved as is in 0.25 seconds.
+Processing column: SRR11292869
+No controls for SRR11292869. Saving as is.
+Column SRR11292869 saved as is in 0.21 seconds.
+Processing column: SRR11292870
+No controls for SRR11292870. Saving as is.
+Column SRR11292870 saved as is in 0.26 seconds.
+Processing column: SRR11292871
+No controls for SRR11292871. Saving as is.
+Column SRR11292871 saved as is in 0.21 seconds.
+Processing column: SRR11292872
+No controls for SRR11292872. Saving as is.
+Column SRR11292872 saved as is in 0.22 seconds.
+Processing column: SRR11292864
+No controls for SRR11292864. Saving as is.
+Column SRR11292864 saved as is in 0.23 seconds.
+Processing column: SRR11292865
+No controls for SRR11292865. Saving as is.
+Column SRR11292865 saved as is in 0.22 seconds.
+Processing column: SRR11292866
+No controls for SRR11292866. Saving as is.
+Column SRR11292866 saved as is in 0.26 seconds.
+Processing column: SRR11292858
+No controls for SRR11292858. Saving as is.
+Column SRR11292858 saved as is in 0.56 seconds.
+Processing column: SRR11292854
+No controls for SRR11292854. Saving as is.
+Column SRR11292854 saved as is in 0.21 seconds.
+Processing column: SRR11292855
+No controls for SRR11292855. Saving as is.
+Column SRR11292855 saved as is in 0.23 seconds.
+Processing column: SRR11292856
+No controls for SRR11292856. Saving as is.
+Column SRR11292856 saved as is in 0.24 seconds.
+Processing column: SRR11292861
+No controls for SRR11292861. Saving as is.
+Column SRR11292861 saved as is in 0.28 seconds.
+Processing column: SRR11292862
+No controls for SRR11292862. Saving as is.
+Column SRR11292862 saved as is in 0.22 seconds.
+Processing column: SRR11682546
+Subtracted average of SRR11682548 and SRR11682556 from SRR11682546.
+Control-normalized file saved for SRR11682546 at ../../../Analysis/normalized_control/SRR11682546.parquet in 1.11 seconds.
+Processing column: SRR11682547
+Subtracted average of SRR11682549 and SRR11682557 from SRR11682547.
+Control-normalized file saved for SRR11682547 at ../../../Analysis/normalized_control/SRR11682547.parquet in 0.81 seconds.
+Processing column: SRR11682548
+No controls for SRR11682548. Saving as is.
+Column SRR11682548 saved as is in 0.22 seconds.
+Processing column: SRR11682549
+No controls for SRR11682549. Saving as is.
+Column SRR11682549 saved as is in 0.20 seconds.
+Processing column: SRR11682550
+Subtracted average of SRR11682552 and SRR11682553 from SRR11682550.
+Control-normalized file saved for SRR11682550 at ../../../Analysis/normalized_control/SRR11682550.parquet in 0.83 seconds.
+Processing column: SRR11682551
+Subtracted average of SRR11682553 and SRR11682552 from SRR11682551.
+Control-normalized file saved for SRR11682551 at ../../../Analysis/normalized_control/SRR11682551.parquet in 0.67 seconds.
+Processing column: SRR11682552
+No controls for SRR11682552. Saving as is.
+Column SRR11682552 saved as is in 0.21 seconds.
+Processing column: SRR11682553
+No controls for SRR11682553. Saving as is.
+Column SRR11682553 saved as is in 0.23 seconds.
+Processing column: SRR11682554
+Subtracted average of SRR11682556 and SRR11682560 from SRR11682554.
+Control-normalized file saved for SRR11682554 at ../../../Analysis/normalized_control/SRR11682554.parquet in 1.02 seconds.
+Processing column: SRR11682555
+Subtracted average of SRR11682557 and SRR14713280 from SRR11682555.
+Control-normalized file saved for SRR11682555 at ../../../Analysis/normalized_control/SRR11682555.parquet in 0.94 seconds.
+Processing column: SRR11682556
+No controls for SRR11682556. Saving as is.
+Column SRR11682556 saved as is in 0.20 seconds.
+Processing column: SRR11682557
+No controls for SRR11682557. Saving as is.
+Column SRR11682557 saved as is in 0.20 seconds.
+Processing column: SRR11682558
+Subtracted average of SRR11682560 and SRR11682556 from SRR11682558.
+Control-normalized file saved for SRR11682558 at ../../../Analysis/normalized_control/SRR11682558.parquet in 0.68 seconds.
+Processing column: SRR11682559
+Subtracted average of SRR14713280 and SRR11682557 from SRR11682559.
+Control-normalized file saved for SRR11682559 at ../../../Analysis/normalized_control/SRR11682559.parquet in 1.02 seconds.
+Processing column: SRR11682560
+No controls for SRR11682560. Saving as is.
+Column SRR11682560 saved as is in 0.23 seconds.
+Processing column: SRR14713280
+No controls for SRR14713280. Saving as is.
+Column SRR14713280 saved as is in 0.19 seconds.
+Processing column: SRR11682562
+No controls for SRR11682562. Saving as is.
+Column SRR11682562 saved as is in 0.26 seconds.
+Processing column: SRR11682563
+No controls for SRR11682563. Saving as is.
+Column SRR11682563 saved as is in 0.21 seconds.
+Processing column: SRR11939883
+No controls for SRR11939883. Saving as is.
+Column SRR11939883 saved as is in 0.35 seconds.
+Processing column: SRR11939884
+No controls for SRR11939884. Saving as is.
+Column SRR11939884 saved as is in 0.76 seconds.
+Processing column: SRR12248473
+No controls for SRR12248473. Saving as is.
+Column SRR12248473 saved as is in 0.22 seconds.
+Processing column: SRR12248474
+No controls for SRR12248474. Saving as is.
+Column SRR12248474 saved as is in 0.17 seconds.
+Processing column: SRR12248475
+No controls for SRR12248475. Saving as is.
+Column SRR12248475 saved as is in 0.21 seconds.
+Processing column: SRR12248476
+No controls for SRR12248476. Saving as is.
+Column SRR12248476 saved as is in 0.27 seconds.
+Processing column: SRR12281314
+Subtracted average of SRR12281316 and SRR12281322 from SRR12281314.
+Control-normalized file saved for SRR12281314 at ../../../Analysis/normalized_control/SRR12281314.parquet in 0.74 seconds.
+Processing column: SRR12281315
+Subtracted average of SRR12281316 and SRR12281322 from SRR12281315.
+Control-normalized file saved for SRR12281315 at ../../../Analysis/normalized_control/SRR12281315.parquet in 1.00 seconds.
+Processing column: SRR12281316
+No controls for SRR12281316. Saving as is.
+Column SRR12281316 saved as is in 0.17 seconds.
+Processing column: SRR12281318
+Subtracted average of SRR12281319 and SRR12281330 from SRR12281318.
+Control-normalized file saved for SRR12281318 at ../../../Analysis/normalized_control/SRR12281318.parquet in 0.72 seconds.
+Processing column: SRR12281317
+Subtracted average of SRR12281319 and SRR12281330 from SRR12281317.
+Control-normalized file saved for SRR12281317 at ../../../Analysis/normalized_control/SRR12281317.parquet in 0.64 seconds.
+Processing column: SRR12281319
+No controls for SRR12281319. Saving as is.
+Column SRR12281319 saved as is in 0.25 seconds.
+Processing column: SRR12281320
+Subtracted average of SRR12281322 and SRR12281316 from SRR12281320.
+Control-normalized file saved for SRR12281320 at ../../../Analysis/normalized_control/SRR12281320.parquet in 0.88 seconds.
+Processing column: SRR12281321
+Subtracted average of SRR12281322 and SRR12281316 from SRR12281321.
+Control-normalized file saved for SRR12281321 at ../../../Analysis/normalized_control/SRR12281321.parquet in 0.67 seconds.
+Processing column: SRR12281322
+No controls for SRR12281322. Saving as is.
+Column SRR12281322 saved as is in 0.21 seconds.
+Processing column: SRR12281323
+Subtracted average of SRR12281324 and SRR12281330 from SRR12281323.
+Control-normalized file saved for SRR12281323 at ../../../Analysis/normalized_control/SRR12281323.parquet in 0.60 seconds.
+Processing column: SRR12281324
+No controls for SRR12281324. Saving as is.
+Column SRR12281324 saved as is in 0.18 seconds.
+Processing column: SRR12281325
+Subtracted average of SRR12281330 and SRR12281324 from SRR12281325.
+Control-normalized file saved for SRR12281325 at ../../../Analysis/normalized_control/SRR12281325.parquet in 0.92 seconds.
+Processing column: SRR12281326
+Subtracted average of SRR12281329 and SRR12281330 from SRR12281326.
+Control-normalized file saved for SRR12281326 at ../../../Analysis/normalized_control/SRR12281326.parquet in 0.56 seconds.
+Processing column: SRR12281328
+Subtracted average of SRR12281329 and SRR12281316 from SRR12281328.
+Control-normalized file saved for SRR12281328 at ../../../Analysis/normalized_control/SRR12281328.parquet in 0.55 seconds.
+Processing column: SRR12281327
+Subtracted average of SRR12281329 and SRR12281316 from SRR12281327.
+Control-normalized file saved for SRR12281327 at ../../../Analysis/normalized_control/SRR12281327.parquet in 0.55 seconds.
+Processing column: SRR12281330
+No controls for SRR12281330. Saving as is.
+Column SRR12281330 saved as is in 0.40 seconds.
+Processing column: SRR12281329
+No controls for SRR12281329. Saving as is.
+Column SRR12281329 saved as is in 0.20 seconds.
+Processing column: SRR12616188
+Subtracted average of SRR12616190 and SRR12616193 from SRR12616188.
+Control-normalized file saved for SRR12616188 at ../../../Analysis/normalized_control/SRR12616188.parquet in 0.85 seconds.
+Processing column: SRR12616189
+Subtracted average of SRR12616190 and SRR12616193 from SRR12616189.
+Control-normalized file saved for SRR12616189 at ../../../Analysis/normalized_control/SRR12616189.parquet in 1.07 seconds.
+Processing column: SRR12616190
+No controls for SRR12616190. Saving as is.
+Column SRR12616190 saved as is in 0.21 seconds.
+Processing column: SRR12616191
+Subtracted average of SRR12616193 and SRR12616190 from SRR12616191.
+Control-normalized file saved for SRR12616191 at ../../../Analysis/normalized_control/SRR12616191.parquet in 0.65 seconds.
+Processing column: SRR12616192
+Subtracted average of SRR12616193 and SRR12616190 from SRR12616192.
+Control-normalized file saved for SRR12616192 at ../../../Analysis/normalized_control/SRR12616192.parquet in 1.19 seconds.
+Processing column: SRR12616193
+No controls for SRR12616193. Saving as is.
+Column SRR12616193 saved as is in 0.31 seconds.
+Processing column: SRR12619347
+No controls for SRR12619347. Saving as is.
+Column SRR12619347 saved as is in 0.54 seconds.
+Processing column: SRR12619348
+No controls for SRR12619348. Saving as is.
+Column SRR12619348 saved as is in 0.38 seconds.
+Processing column: SRR12619339
+Subtracted average of SRR12619342 and SRR12619343 from SRR12619339.
+Control-normalized file saved for SRR12619339 at ../../../Analysis/normalized_control/SRR12619339.parquet in 2.24 seconds.
+Processing column: SRR12619340
+Subtracted average of SRR12619343 and SRR12619342 from SRR12619340.
+Control-normalized file saved for SRR12619340 at ../../../Analysis/normalized_control/SRR12619340.parquet in 1.33 seconds.
+Processing column: SRR12619341
+Subtracted average of SRR12619344 and SRR12619342 from SRR12619341.
+Control-normalized file saved for SRR12619341 at ../../../Analysis/normalized_control/SRR12619341.parquet in 1.73 seconds.
+Processing column: SRR12619342
+No controls for SRR12619342. Saving as is.
+Column SRR12619342 saved as is in 0.18 seconds.
+Processing column: SRR12619343
+No controls for SRR12619343. Saving as is.
+Column SRR12619343 saved as is in 0.17 seconds.
+Processing column: SRR12619344
+No controls for SRR12619344. Saving as is.
+Column SRR12619344 saved as is in 0.17 seconds.
+Processing column: SRR12619345
+Subtracted average of SRR12619347 and SRR12619348 from SRR12619345.
+Control-normalized file saved for SRR12619345 at ../../../Analysis/normalized_control/SRR12619345.parquet in 0.66 seconds.
+Processing column: SRR12619346
+Subtracted average of SRR12619348 and SRR12619347 from SRR12619346.
+Control-normalized file saved for SRR12619346 at ../../../Analysis/normalized_control/SRR12619346.parquet in 0.61 seconds.
+Processing column: SRR12880248
+No controls for SRR12880248. Saving as is.
+Column SRR12880248 saved as is in 0.25 seconds.
+Processing column: SRR12880249
+No controls for SRR12880249. Saving as is.
+Column SRR12880249 saved as is in 0.25 seconds.
+Processing column: SRR12880250
+No controls for SRR12880250. Saving as is.
+Column SRR12880250 saved as is in 0.20 seconds.
+Processing column: SRR12880251
+No controls for SRR12880251. Saving as is.
+Column SRR12880251 saved as is in 0.21 seconds.
+Processing column: SRR12880252
+No controls for SRR12880252. Saving as is.
+Column SRR12880252 saved as is in 0.28 seconds.
+Processing column: SRR12880253
+No controls for SRR12880253. Saving as is.
+Column SRR12880253 saved as is in 1.36 seconds.
+Processing column: SRR12880254
+No controls for SRR12880254. Saving as is.
+Column SRR12880254 saved as is in 0.37 seconds.
+Processing column: SRR12880238
+No controls for SRR12880238. Saving as is.
+Column SRR12880238 saved as is in 0.21 seconds.
+Processing column: SRR12880240
+No controls for SRR12880240. Saving as is.
+Column SRR12880240 saved as is in 0.62 seconds.
+Processing column: SRR12880241
+No controls for SRR12880241. Saving as is.
+Column SRR12880241 saved as is in 0.24 seconds.
+Processing column: SRR12880243
+No controls for SRR12880243. Saving as is.
+Column SRR12880243 saved as is in 0.68 seconds.
+Processing column: SRR12880228
+No controls for SRR12880228. Saving as is.
+Column SRR12880228 saved as is in 0.24 seconds.
+Processing column: SRR12880229
+No controls for SRR12880229. Saving as is.
+Column SRR12880229 saved as is in 0.27 seconds.
+Processing column: SRR12880232
+No controls for SRR12880232. Saving as is.
+Column SRR12880232 saved as is in 0.26 seconds.
+Processing column: SRR12880237
+No controls for SRR12880237. Saving as is.
+Column SRR12880237 saved as is in 0.22 seconds.
+Processing column: SRR12880224
+No controls for SRR12880224. Saving as is.
+Column SRR12880224 saved as is in 0.24 seconds.
+Processing column: SRR12880225
+No controls for SRR12880225. Saving as is.
+Column SRR12880225 saved as is in 0.21 seconds.
+Processing column: SRR12880226
+No controls for SRR12880226. Saving as is.
+Column SRR12880226 saved as is in 0.23 seconds.
+Processing column: SRR12880227
+No controls for SRR12880227. Saving as is.
+Column SRR12880227 saved as is in 0.20 seconds.
+Processing column: SRR13220667
+No controls for SRR13220667. Saving as is.
+Column SRR13220667 saved as is in 0.26 seconds.
+Processing column: SRR13220666
+No controls for SRR13220666. Saving as is.
+Column SRR13220666 saved as is in 0.94 seconds.
+Processing column: SRR13220664
+No controls for SRR13220664. Saving as is.
+Column SRR13220664 saved as is in 0.94 seconds.
+Processing column: SRR13220665
+No controls for SRR13220665. Saving as is.
+Column SRR13220665 saved as is in 0.36 seconds.
+Processing column: SRR13220663
+No controls for SRR13220663. Saving as is.
+Column SRR13220663 saved as is in 0.59 seconds.
+Processing column: SRR13220662
+No controls for SRR13220662. Saving as is.
+Column SRR13220662 saved as is in 0.30 seconds.
+Processing column: SRR13268240
+Subtracted average of SRR13268242 and SRR13268244 from SRR13268240.
+Control-normalized file saved for SRR13268240 at ../../../Analysis/normalized_control/SRR13268240.parquet in 0.77 seconds.
+Processing column: SRR13268241
+Subtracted average of SRR13268242 and SRR13268244 from SRR13268241.
+Control-normalized file saved for SRR13268241 at ../../../Analysis/normalized_control/SRR13268241.parquet in 0.77 seconds.
+Processing column: SRR13268242
+No controls for SRR13268242. Saving as is.
+Column SRR13268242 saved as is in 0.45 seconds.
+Processing column: SRR13268243
+Subtracted average of SRR13268244 and SRR13268242 from SRR13268243.
+Control-normalized file saved for SRR13268243 at ../../../Analysis/normalized_control/SRR13268243.parquet in 0.86 seconds.
+Processing column: SRR13268244
+No controls for SRR13268244. Saving as is.
+Column SRR13268244 saved as is in 0.25 seconds.
+Processing column: SRR13268245
+Subtracted average of SRR13268247 and SRR13268250 from SRR13268245.
+Control-normalized file saved for SRR13268245 at ../../../Analysis/normalized_control/SRR13268245.parquet in 0.81 seconds.
+Processing column: SRR13268246
+Subtracted average of SRR13268247 and SRR13268250 from SRR13268246.
+Control-normalized file saved for SRR13268246 at ../../../Analysis/normalized_control/SRR13268246.parquet in 0.63 seconds.
+Processing column: SRR13268247
+No controls for SRR13268247. Saving as is.
+Column SRR13268247 saved as is in 1.46 seconds.
+Processing column: SRR13268248
+Subtracted average of SRR13268250 and SRR13268247 from SRR13268248.
+Control-normalized file saved for SRR13268248 at ../../../Analysis/normalized_control/SRR13268248.parquet in 0.63 seconds.
+Processing column: SRR13268249
+Subtracted average of SRR13268250 and SRR13268247 from SRR13268249.
+Control-normalized file saved for SRR13268249 at ../../../Analysis/normalized_control/SRR13268249.parquet in 1.04 seconds.
+Processing column: SRR13268250
+No controls for SRR13268250. Saving as is.
+Column SRR13268250 saved as is in 0.49 seconds.
+Processing column: SRR13268251
+Subtracted average of SRR13268253 and SRR13268256 from SRR13268251.
+Control-normalized file saved for SRR13268251 at ../../../Analysis/normalized_control/SRR13268251.parquet in 0.79 seconds.
+Processing column: SRR13268253
+No controls for SRR13268253. Saving as is.
+Column SRR13268253 saved as is in 0.20 seconds.
+Processing column: SRR13268252
+Subtracted average of SRR13268253 and SRR13268256 from SRR13268252.
+Control-normalized file saved for SRR13268252 at ../../../Analysis/normalized_control/SRR13268252.parquet in 1.08 seconds.
+Processing column: SRR13268254
+Subtracted average of SRR13268256 and SRR13268253 from SRR13268254.
+Control-normalized file saved for SRR13268254 at ../../../Analysis/normalized_control/SRR13268254.parquet in 0.57 seconds.
+Processing column: SRR13268255
+Subtracted average of SRR13268256 and SRR13268253 from SRR13268255.
+Control-normalized file saved for SRR13268255 at ../../../Analysis/normalized_control/SRR13268255.parquet in 0.95 seconds.
+Processing column: SRR13268256
+No controls for SRR13268256. Saving as is.
+Column SRR13268256 saved as is in 0.21 seconds.
+Processing column: SRR13659069
+Subtracted average of SRR13659071 and SRR13659072 from SRR13659069.
+Control-normalized file saved for SRR13659069 at ../../../Analysis/normalized_control/SRR13659069.parquet in 0.69 seconds.
+Processing column: SRR13659070
+Subtracted average of SRR13659071 and SRR13659072 from SRR13659070.
+Control-normalized file saved for SRR13659070 at ../../../Analysis/normalized_control/SRR13659070.parquet in 0.69 seconds.
+Processing column: SRR13659071
+No controls for SRR13659071. Saving as is.
+Column SRR13659071 saved as is in 0.19 seconds.
+Processing column: SRR13659072
+No controls for SRR13659072. Saving as is.
+Column SRR13659072 saved as is in 0.16 seconds.
+Processing column: SRR13659073
+Subtracted average of SRR13659074 and SRR13659075 from SRR13659073.
+Control-normalized file saved for SRR13659073 at ../../../Analysis/normalized_control/SRR13659073.parquet in 0.59 seconds.
+Processing column: SRR13659074
+No controls for SRR13659074. Saving as is.
+Column SRR13659074 saved as is in 0.16 seconds.
+Processing column: SRR13659075
+No controls for SRR13659075. Saving as is.
+Column SRR13659075 saved as is in 0.14 seconds.
+Processing column: SRR14713472
+Subtracted average of SRR14713474 and SRR14713477 from SRR14713472.
+Control-normalized file saved for SRR14713472 at ../../../Analysis/normalized_control/SRR14713472.parquet in 1.16 seconds.
+Processing column: SRR14713473
+Subtracted average of SRR14713474 and SRR14713477 from SRR14713473.
+Control-normalized file saved for SRR14713473 at ../../../Analysis/normalized_control/SRR14713473.parquet in 0.62 seconds.
+Processing column: SRR14713474
+No controls for SRR14713474. Saving as is.
+Column SRR14713474 saved as is in 0.18 seconds.
+Processing column: SRR14713475
+Subtracted average of SRR14713477 and SRR14713474 from SRR14713475.
+Control-normalized file saved for SRR14713475 at ../../../Analysis/normalized_control/SRR14713475.parquet in 0.58 seconds.
+Processing column: SRR14713476
+Subtracted average of SRR14713477 and SRR14713474 from SRR14713476.
+Control-normalized file saved for SRR14713476 at ../../../Analysis/normalized_control/SRR14713476.parquet in 0.80 seconds.
+Processing column: SRR14713477
+No controls for SRR14713477. Saving as is.
+Column SRR14713477 saved as is in 0.20 seconds.
+Processing column: SRR15197296
+Subtracted SRR15197298 from SRR15197296.
+Control-normalized file saved for SRR15197296 at ../../../Analysis/normalized_control/SRR15197296.parquet in 0.53 seconds.
+Processing column: SRR15197298
+No controls for SRR15197298. Saving as is.
+Column SRR15197298 saved as is in 0.18 seconds.
+Processing column: SRR15197297
+Subtracted SRR15197298 from SRR15197297.
+Control-normalized file saved for SRR15197297 at ../../../Analysis/normalized_control/SRR15197297.parquet in 0.43 seconds.
+Processing column: SRR15217933
+No controls for SRR15217933. Saving as is.
+Column SRR15217933 saved as is in 0.21 seconds.
+Processing column: SRR15217934
+No controls for SRR15217934. Saving as is.
+Column SRR15217934 saved as is in 0.23 seconds.
+Processing column: SRR15217935
+No controls for SRR15217935. Saving as is.
+Column SRR15217935 saved as is in 0.27 seconds.
+Processing column: SRR16020874
+Subtracted average of SRR16021016 and SRR16020876 from SRR16020874.
+Control-normalized file saved for SRR16020874 at ../../../Analysis/normalized_control/SRR16020874.parquet in 0.76 seconds.
+Processing column: SRR16020876
+No controls for SRR16020876. Saving as is.
+Column SRR16020876 saved as is in 0.20 seconds.
+Processing column: SRR16020875
+Subtracted average of SRR16021017 and SRR16020876 from SRR16020875.
+Control-normalized file saved for SRR16020875 at ../../../Analysis/normalized_control/SRR16020875.parquet in 0.67 seconds.
+Processing column: SRR16020877
+Subtracted average of SRR16021008 and SRR16020879 from SRR16020877.
+Control-normalized file saved for SRR16020877 at ../../../Analysis/normalized_control/SRR16020877.parquet in 0.98 seconds.
+Processing column: SRR16020878
+Subtracted average of SRR16021009 and SRR16020879 from SRR16020878.
+Control-normalized file saved for SRR16020878 at ../../../Analysis/normalized_control/SRR16020878.parquet in 0.77 seconds.
+Processing column: SRR16020880
+Subtracted average of SRR16021012 and SRR16020882 from SRR16020880.
+Control-normalized file saved for SRR16020880 at ../../../Analysis/normalized_control/SRR16020880.parquet in 0.83 seconds.
+Processing column: SRR16020879
+No controls for SRR16020879. Saving as is.
+Column SRR16020879 saved as is in 0.18 seconds.
+Processing column: SRR16020881
+Subtracted average of SRR16021013 and SRR16020882 from SRR16020881.
+Control-normalized file saved for SRR16020881 at ../../../Analysis/normalized_control/SRR16020881.parquet in 0.77 seconds.
+Processing column: SRR16020890
+Subtracted average of SRR16021013 and SRR16020882 from SRR16020890.
+Control-normalized file saved for SRR16020890 at ../../../Analysis/normalized_control/SRR16020890.parquet in 0.93 seconds.
+Processing column: SRR16020891
+No controls for SRR16020891. Saving as is.
+Column SRR16020891 saved as is in 0.88 seconds.
+Processing column: SRR16020893
+Subtracted average of SRR16021017 and SRR16020876 from SRR16020893.
+Control-normalized file saved for SRR16020893 at ../../../Analysis/normalized_control/SRR16020893.parquet in 1.02 seconds.
+Processing column: SRR16020892
+Subtracted average of SRR16021016 and SRR16020876 from SRR16020892.
+Control-normalized file saved for SRR16020892 at ../../../Analysis/normalized_control/SRR16020892.parquet in 0.64 seconds.
+Processing column: SRR16020894
+No controls for SRR16020894. Saving as is.
+Column SRR16020894 saved as is in 0.35 seconds.
+Processing column: SRR16020895
+Subtracted average of SRR16021008 and SRR16020879 from SRR16020895.
+Control-normalized file saved for SRR16020895 at ../../../Analysis/normalized_control/SRR16020895.parquet in 0.99 seconds.
+Processing column: SRR16020896
+Subtracted average of SRR16021009 and SRR16020879 from SRR16020896.
+Control-normalized file saved for SRR16020896 at ../../../Analysis/normalized_control/SRR16020896.parquet in 0.64 seconds.
+Processing column: SRR16020898
+Subtracted average of SRR16021012 and SRR16020882 from SRR16020898.
+Control-normalized file saved for SRR16020898 at ../../../Analysis/normalized_control/SRR16020898.parquet in 0.89 seconds.
+Processing column: SRR16020897
+No controls for SRR16020897. Saving as is.
+Column SRR16020897 saved as is in 0.33 seconds.
+Processing column: SRR16020899
+Subtracted average of SRR16021013 and SRR16020882 from SRR16020899.
+Control-normalized file saved for SRR16020899 at ../../../Analysis/normalized_control/SRR16020899.parquet in 1.38 seconds.
+Processing column: SRR16020900
+No controls for SRR16020900. Saving as is.
+Column SRR16020900 saved as is in 0.29 seconds.
+Processing column: SRR16020901
+Subtracted average of SRR16021016 and SRR16020876 from SRR16020901.
+Control-normalized file saved for SRR16020901 at ../../../Analysis/normalized_control/SRR16020901.parquet in 0.97 seconds.
+Processing column: SRR16020903
+No controls for SRR16020903. Saving as is.
+Column SRR16020903 saved as is in 0.65 seconds.
+Processing column: SRR16020902
+Subtracted average of SRR16021017 and SRR16020876 from SRR16020902.
+Control-normalized file saved for SRR16020902 at ../../../Analysis/normalized_control/SRR16020902.parquet in 0.68 seconds.
+Processing column: SRR16020904
+Subtracted average of SRR16021008 and SRR16020879 from SRR16020904.
+Control-normalized file saved for SRR16020904 at ../../../Analysis/normalized_control/SRR16020904.parquet in 0.80 seconds.
+Processing column: SRR16020905
+Subtracted average of SRR16021009 and SRR16020879 from SRR16020905.
+Control-normalized file saved for SRR16020905 at ../../../Analysis/normalized_control/SRR16020905.parquet in 1.09 seconds.
+Processing column: SRR16020906
+No controls for SRR16020906. Saving as is.
+Column SRR16020906 saved as is in 0.47 seconds.
+Processing column: SRR16020908
+Subtracted average of SRR16021013 and SRR16020882 from SRR16020908.
+Control-normalized file saved for SRR16020908 at ../../../Analysis/normalized_control/SRR16020908.parquet in 0.62 seconds.
+Processing column: SRR16020909
+No controls for SRR16020909. Saving as is.
+Column SRR16020909 saved as is in 0.28 seconds.
+Processing column: SRR16020910
+Subtracted average of SRR16021016 and SRR16020876 from SRR16020910.
+Control-normalized file saved for SRR16020910 at ../../../Analysis/normalized_control/SRR16020910.parquet in 0.64 seconds.
+Processing column: SRR16020907
+Subtracted average of SRR16021012 and SRR16020882 from SRR16020907.
+Control-normalized file saved for SRR16020907 at ../../../Analysis/normalized_control/SRR16020907.parquet in 1.33 seconds.
+Processing column: SRR16020911
+Subtracted average of SRR16021017 and SRR16020876 from SRR16020911.
+Control-normalized file saved for SRR16020911 at ../../../Analysis/normalized_control/SRR16020911.parquet in 0.93 seconds.
+Processing column: SRR16020912
+No controls for SRR16020912. Saving as is.
+Column SRR16020912 saved as is in 0.97 seconds.
+Processing column: SRR16020913
+Subtracted average of SRR16021008 and SRR16020879 from SRR16020913.
+Control-normalized file saved for SRR16020913 at ../../../Analysis/normalized_control/SRR16020913.parquet in 1.02 seconds.
+Processing column: SRR16020914
+Subtracted average of SRR16021009 and SRR16020879 from SRR16020914.
+Control-normalized file saved for SRR16020914 at ../../../Analysis/normalized_control/SRR16020914.parquet in 0.62 seconds.
+Processing column: SRR16020916
+Subtracted average of SRR16021012 and SRR16020882 from SRR16020916.
+Control-normalized file saved for SRR16020916 at ../../../Analysis/normalized_control/SRR16020916.parquet in 0.60 seconds.
+Processing column: SRR16020915
+No controls for SRR16020915. Saving as is.
+Column SRR16020915 saved as is in 0.33 seconds.
+Processing column: SRR16020917
+Subtracted average of SRR16021013 and SRR16020882 from SRR16020917.
+Control-normalized file saved for SRR16020917 at ../../../Analysis/normalized_control/SRR16020917.parquet in 0.80 seconds.
+Processing column: SRR16020918
+No controls for SRR16020918. Saving as is.
+Column SRR16020918 saved as is in 0.36 seconds.
+Processing column: SRR16020920
+Subtracted average of SRR16021017 and SRR16020876 from SRR16020920.
+Control-normalized file saved for SRR16020920 at ../../../Analysis/normalized_control/SRR16020920.parquet in 0.61 seconds.
+Processing column: SRR16020921
+No controls for SRR16020921. Saving as is.
+Column SRR16020921 saved as is in 0.28 seconds.
+Processing column: SRR16020919
+Subtracted average of SRR16021016 and SRR16020876 from SRR16020919.
+Control-normalized file saved for SRR16020919 at ../../../Analysis/normalized_control/SRR16020919.parquet in 0.62 seconds.
+Processing column: SRR16020922
+Subtracted average of SRR16021008 and SRR16020879 from SRR16020922.
+Control-normalized file saved for SRR16020922 at ../../../Analysis/normalized_control/SRR16020922.parquet in 1.32 seconds.
+Processing column: SRR16020924
+No controls for SRR16020924. Saving as is.
+Column SRR16020924 saved as is in 0.28 seconds.
+Processing column: SRR16020923
+Subtracted average of SRR16021009 and SRR16020879 from SRR16020923.
+Control-normalized file saved for SRR16020923 at ../../../Analysis/normalized_control/SRR16020923.parquet in 0.81 seconds.
+Processing column: SRR16020926
+Subtracted average of SRR16021013 and SRR16020882 from SRR16020926.
+Control-normalized file saved for SRR16020926 at ../../../Analysis/normalized_control/SRR16020926.parquet in 0.92 seconds.
+Processing column: SRR16020925
+Subtracted average of SRR16021012 and SRR16020882 from SRR16020925.
+Control-normalized file saved for SRR16020925 at ../../../Analysis/normalized_control/SRR16020925.parquet in 0.66 seconds.
+Processing column: SRR16020927
+No controls for SRR16020927. Saving as is.
+Column SRR16020927 saved as is in 0.31 seconds.
+Processing column: SRR16020928
+Subtracted average of SRR16021016 and SRR16020876 from SRR16020928.
+Control-normalized file saved for SRR16020928 at ../../../Analysis/normalized_control/SRR16020928.parquet in 0.77 seconds.
+Processing column: SRR16020930
+No controls for SRR16020930. Saving as is.
+Column SRR16020930 saved as is in 0.29 seconds.
+Processing column: SRR16020929
+Subtracted average of SRR16021017 and SRR16020876 from SRR16020929.
+Control-normalized file saved for SRR16020929 at ../../../Analysis/normalized_control/SRR16020929.parquet in 1.03 seconds.
+Processing column: SRR16020931
+Subtracted average of SRR16021008 and SRR16020879 from SRR16020931.
+Control-normalized file saved for SRR16020931 at ../../../Analysis/normalized_control/SRR16020931.parquet in 0.88 seconds.
+Processing column: SRR16020932
+Subtracted average of SRR16021009 and SRR16020879 from SRR16020932.
+Control-normalized file saved for SRR16020932 at ../../../Analysis/normalized_control/SRR16020932.parquet in 0.64 seconds.
+Processing column: SRR16020933
+No controls for SRR16020933. Saving as is.
+Column SRR16020933 saved as is in 0.25 seconds.
+Processing column: SRR16020934
+Subtracted average of SRR16021012 and SRR16020882 from SRR16020934.
+Control-normalized file saved for SRR16020934 at ../../../Analysis/normalized_control/SRR16020934.parquet in 0.62 seconds.
+Processing column: SRR16020936
+No controls for SRR16020936. Saving as is.
+Column SRR16020936 saved as is in 0.26 seconds.
+Processing column: SRR16020935
+Subtracted average of SRR16021013 and SRR16020882 from SRR16020935.
+Control-normalized file saved for SRR16020935 at ../../../Analysis/normalized_control/SRR16020935.parquet in 0.64 seconds.
+Processing column: SRR16020937
+Subtracted average of SRR16021016 and SRR16020876 from SRR16020937.
+Control-normalized file saved for SRR16020937 at ../../../Analysis/normalized_control/SRR16020937.parquet in 0.77 seconds.
+Processing column: SRR16020940
+Subtracted average of SRR16021008 and SRR16020879 from SRR16020940.
+Control-normalized file saved for SRR16020940 at ../../../Analysis/normalized_control/SRR16020940.parquet in 1.34 seconds.
+Processing column: SRR16020939
+No controls for SRR16020939. Saving as is.
+Column SRR16020939 saved as is in 0.65 seconds.
+Processing column: SRR16020938
+Subtracted average of SRR16021017 and SRR16020876 from SRR16020938.
+Control-normalized file saved for SRR16020938 at ../../../Analysis/normalized_control/SRR16020938.parquet in 0.64 seconds.
+Processing column: SRR16020941
+Subtracted average of SRR16021009 and SRR16020879 from SRR16020941.
+Control-normalized file saved for SRR16020941 at ../../../Analysis/normalized_control/SRR16020941.parquet in 0.61 seconds.
+Processing column: SRR16020943
+Subtracted average of SRR16021012 and SRR16020882 from SRR16020943.
+Control-normalized file saved for SRR16020943 at ../../../Analysis/normalized_control/SRR16020943.parquet in 0.91 seconds.
+Processing column: SRR16020944
+Subtracted average of SRR16021013 and SRR16020882 from SRR16020944.
+Control-normalized file saved for SRR16020944 at ../../../Analysis/normalized_control/SRR16020944.parquet in 0.89 seconds.
+Processing column: SRR16020942
+No controls for SRR16020942. Saving as is.
+Column SRR16020942 saved as is in 0.64 seconds.
+Processing column: SRR16020946
+Subtracted average of SRR16021016 and SRR16020876 from SRR16020946.
+Control-normalized file saved for SRR16020946 at ../../../Analysis/normalized_control/SRR16020946.parquet in 0.59 seconds.
+Processing column: SRR16020945
+No controls for SRR16020945. Saving as is.
+Column SRR16020945 saved as is in 0.29 seconds.
+Processing column: SRR16020948
+No controls for SRR16020948. Saving as is.
+Column SRR16020948 saved as is in 0.65 seconds.
+Processing column: SRR16020947
+Subtracted average of SRR16021017 and SRR16020876 from SRR16020947.
+Control-normalized file saved for SRR16020947 at ../../../Analysis/normalized_control/SRR16020947.parquet in 0.61 seconds.
+Processing column: SRR16020949
+Subtracted average of SRR16021016 and SRR16020876 from SRR16020949.
+Control-normalized file saved for SRR16020949 at ../../../Analysis/normalized_control/SRR16020949.parquet in 0.76 seconds.
+Processing column: SRR16020950
+Subtracted average of SRR16021017 and SRR16020876 from SRR16020950.
+Control-normalized file saved for SRR16020950 at ../../../Analysis/normalized_control/SRR16020950.parquet in 0.95 seconds.
+Processing column: SRR16020951
+No controls for SRR16020951. Saving as is.
+Column SRR16020951 saved as is in 0.23 seconds.
+Processing column: SRR16020952
+Subtracted average of SRR16021008 and SRR16020879 from SRR16020952.
+Control-normalized file saved for SRR16020952 at ../../../Analysis/normalized_control/SRR16020952.parquet in 0.60 seconds.
+Processing column: SRR16020953
+Subtracted average of SRR16021009 and SRR16020879 from SRR16020953.
+Control-normalized file saved for SRR16020953 at ../../../Analysis/normalized_control/SRR16020953.parquet in 1.07 seconds.
+Processing column: SRR16020956
+Subtracted average of SRR16021013 and SRR16020882 from SRR16020956.
+Control-normalized file saved for SRR16020956 at ../../../Analysis/normalized_control/SRR16020956.parquet in 1.02 seconds.
+Processing column: SRR16020954
+No controls for SRR16020954. Saving as is.
+Column SRR16020954 saved as is in 0.31 seconds.
+Processing column: SRR16020955
+Subtracted average of SRR16021012 and SRR16020882 from SRR16020955.
+Control-normalized file saved for SRR16020955 at ../../../Analysis/normalized_control/SRR16020955.parquet in 0.87 seconds.
+Processing column: SRR16020963
+No controls for SRR16020963. Saving as is.
+Column SRR16020963 saved as is in 0.70 seconds.
+Processing column: SRR16020965
+Subtracted average of SRR16021013 and SRR16020882 from SRR16020965.
+Control-normalized file saved for SRR16020965 at ../../../Analysis/normalized_control/SRR16020965.parquet in 0.62 seconds.
+Processing column: SRR16020964
+Subtracted average of SRR16021012 and SRR16020882 from SRR16020964.
+Control-normalized file saved for SRR16020964 at ../../../Analysis/normalized_control/SRR16020964.parquet in 1.02 seconds.
+Processing column: SRR16020966
+No controls for SRR16020966. Saving as is.
+Column SRR16020966 saved as is in 0.42 seconds.
+Processing column: SRR16020957
+No controls for SRR16020957. Saving as is.
+Column SRR16020957 saved as is in 0.34 seconds.
+Processing column: SRR16020958
+Subtracted average of SRR16021016 and SRR16020876 from SRR16020958.
+Control-normalized file saved for SRR16020958 at ../../../Analysis/normalized_control/SRR16020958.parquet in 0.60 seconds.
+Processing column: SRR16020961
+Subtracted average of SRR16021008 and SRR16020879 from SRR16020961.
+Control-normalized file saved for SRR16020961 at ../../../Analysis/normalized_control/SRR16020961.parquet in 1.64 seconds.
+Processing column: SRR16020960
+No controls for SRR16020960. Saving as is.
+Column SRR16020960 saved as is in 1.05 seconds.
+Processing column: SRR16020959
+Subtracted average of SRR16021017 and SRR16020876 from SRR16020959.
+Control-normalized file saved for SRR16020959 at ../../../Analysis/normalized_control/SRR16020959.parquet in 0.59 seconds.
+Processing column: SRR16020962
+Subtracted average of SRR16021009 and SRR16020879 from SRR16020962.
+Control-normalized file saved for SRR16020962 at ../../../Analysis/normalized_control/SRR16020962.parquet in 0.98 seconds.
+Processing column: SRR16020968
+Subtracted average of SRR16021017 and SRR16020876 from SRR16020968.
+Control-normalized file saved for SRR16020968 at ../../../Analysis/normalized_control/SRR16020968.parquet in 1.25 seconds.
+Processing column: SRR16020967
+Subtracted average of SRR16021016 and SRR16020876 from SRR16020967.
+Control-normalized file saved for SRR16020967 at ../../../Analysis/normalized_control/SRR16020967.parquet in 1.52 seconds.
+Processing column: SRR16020969
+No controls for SRR16020969. Saving as is.
+Column SRR16020969 saved as is in 0.65 seconds.
+Processing column: SRR16020971
+Subtracted average of SRR16021009 and SRR16020879 from SRR16020971.
+Control-normalized file saved for SRR16020971 at ../../../Analysis/normalized_control/SRR16020971.parquet in 0.61 seconds.
+Processing column: SRR16020970
+Subtracted average of SRR16021008 and SRR16020879 from SRR16020970.
+Control-normalized file saved for SRR16020970 at ../../../Analysis/normalized_control/SRR16020970.parquet in 0.69 seconds.
+Processing column: SRR16020973
+Subtracted average of SRR16021012 and SRR16020882 from SRR16020973.
+Control-normalized file saved for SRR16020973 at ../../../Analysis/normalized_control/SRR16020973.parquet in 0.64 seconds.
+Processing column: SRR16020972
+No controls for SRR16020972. Saving as is.
+Column SRR16020972 saved as is in 0.67 seconds.
+Processing column: SRR16020974
+Subtracted average of SRR16021013 and SRR16020882 from SRR16020974.
+Control-normalized file saved for SRR16020974 at ../../../Analysis/normalized_control/SRR16020974.parquet in 0.76 seconds.
+Processing column: SRR16020976
+Subtracted average of SRR16021016 and SRR16020876 from SRR16020976.
+Control-normalized file saved for SRR16020976 at ../../../Analysis/normalized_control/SRR16020976.parquet in 1.22 seconds.
+Processing column: SRR16020975
+No controls for SRR16020975. Saving as is.
+Column SRR16020975 saved as is in 0.64 seconds.
+Processing column: SRR16020977
+Subtracted average of SRR16021017 and SRR16020876 from SRR16020977.
+Control-normalized file saved for SRR16020977 at ../../../Analysis/normalized_control/SRR16020977.parquet in 0.99 seconds.
+Processing column: SRR16020981
+No controls for SRR16020981. Saving as is.
+Column SRR16020981 saved as is in 0.27 seconds.
+Processing column: SRR16020978
+No controls for SRR16020978. Saving as is.
+Column SRR16020978 saved as is in 0.26 seconds.
+Processing column: SRR16020980
+Subtracted average of SRR16021009 and SRR16020879 from SRR16020980.
+Control-normalized file saved for SRR16020980 at ../../../Analysis/normalized_control/SRR16020980.parquet in 0.67 seconds.
+Processing column: SRR16020982
+Subtracted average of SRR16021012 and SRR16020882 from SRR16020982.
+Control-normalized file saved for SRR16020982 at ../../../Analysis/normalized_control/SRR16020982.parquet in 0.97 seconds.
+Processing column: SRR16020984
+No controls for SRR16020984. Saving as is.
+Column SRR16020984 saved as is in 0.53 seconds.
+Processing column: SRR16020979
+Subtracted average of SRR16021008 and SRR16020879 from SRR16020979.
+Control-normalized file saved for SRR16020979 at ../../../Analysis/normalized_control/SRR16020979.parquet in 0.68 seconds.
+Processing column: SRR16020983
+Subtracted average of SRR16021013 and SRR16020882 from SRR16020983.
+Control-normalized file saved for SRR16020983 at ../../../Analysis/normalized_control/SRR16020983.parquet in 1.06 seconds.
+Processing column: SRR16020985
+Subtracted average of SRR16021016 and SRR16020876 from SRR16020985.
+Control-normalized file saved for SRR16020985 at ../../../Analysis/normalized_control/SRR16020985.parquet in 0.65 seconds.
+Processing column: SRR16020986
+Subtracted average of SRR16021017 and SRR16020876 from SRR16020986.
+Control-normalized file saved for SRR16020986 at ../../../Analysis/normalized_control/SRR16020986.parquet in 1.01 seconds.
+Processing column: SRR16020987
+No controls for SRR16020987. Saving as is.
+Column SRR16020987 saved as is in 0.82 seconds.
+Processing column: SRR16020989
+Subtracted average of SRR16021013 and SRR16020882 from SRR16020989.
+Control-normalized file saved for SRR16020989 at ../../../Analysis/normalized_control/SRR16020989.parquet in 0.85 seconds.
+Processing column: SRR16020988
+Subtracted average of SRR16021012 and SRR16020882 from SRR16020988.
+Control-normalized file saved for SRR16020988 at ../../../Analysis/normalized_control/SRR16020988.parquet in 1.00 seconds.
+Processing column: SRR16020991
+Subtracted average of SRR16021016 and SRR16020876 from SRR16020991.
+Control-normalized file saved for SRR16020991 at ../../../Analysis/normalized_control/SRR16020991.parquet in 0.62 seconds.
+Processing column: SRR16020990
+No controls for SRR16020990. Saving as is.
+Column SRR16020990 saved as is in 0.29 seconds.
+Processing column: SRR16020992
+Subtracted average of SRR16021017 and SRR16020876 from SRR16020992.
+Control-normalized file saved for SRR16020992 at ../../../Analysis/normalized_control/SRR16020992.parquet in 0.66 seconds.
+Processing column: SRR16020995
+Subtracted average of SRR16021009 and SRR16020879 from SRR16020995.
+Control-normalized file saved for SRR16020995 at ../../../Analysis/normalized_control/SRR16020995.parquet in 0.92 seconds.
+Processing column: SRR16020993
+No controls for SRR16020993. Saving as is.
+Column SRR16020993 saved as is in 0.70 seconds.
+Processing column: SRR16020994
+Subtracted average of SRR16021008 and SRR16020879 from SRR16020994.
+Control-normalized file saved for SRR16020994 at ../../../Analysis/normalized_control/SRR16020994.parquet in 0.71 seconds.
+Processing column: SRR16020996
+No controls for SRR16020996. Saving as is.
+Column SRR16020996 saved as is in 0.35 seconds.
+Processing column: SRR16020997
+Subtracted average of SRR16021012 and SRR16020882 from SRR16020997.
+Control-normalized file saved for SRR16020997 at ../../../Analysis/normalized_control/SRR16020997.parquet in 0.65 seconds.
+Processing column: SRR16020998
+Subtracted average of SRR16021013 and SRR16020882 from SRR16020998.
+Control-normalized file saved for SRR16020998 at ../../../Analysis/normalized_control/SRR16020998.parquet in 0.68 seconds.
+Processing column: SRR16021000
+Subtracted average of SRR16021016 and SRR16020876 from SRR16021000.
+Control-normalized file saved for SRR16021000 at ../../../Analysis/normalized_control/SRR16021000.parquet in 0.99 seconds.
+Processing column: SRR16021003
+Subtracted average of SRR16021016 and SRR16020876 from SRR16021003.
+Control-normalized file saved for SRR16021003 at ../../../Analysis/normalized_control/SRR16021003.parquet in 0.99 seconds.
+Processing column: SRR16021001
+Subtracted average of SRR16021017 and SRR16020876 from SRR16021001.
+Control-normalized file saved for SRR16021001 at ../../../Analysis/normalized_control/SRR16021001.parquet in 0.69 seconds.
+Processing column: SRR16020999
+No controls for SRR16020999. Saving as is.
+Column SRR16020999 saved as is in 0.57 seconds.
+Processing column: SRR16021002
+No controls for SRR16021002. Saving as is.
+Column SRR16021002 saved as is in 0.28 seconds.
+Processing column: SRR16021004
+Subtracted average of SRR16021017 and SRR16020876 from SRR16021004.
+Control-normalized file saved for SRR16021004 at ../../../Analysis/normalized_control/SRR16021004.parquet in 0.77 seconds.
+Processing column: SRR16021006
+Subtracted average of SRR16021008 and SRR16020879 from SRR16021006.
+Control-normalized file saved for SRR16021006 at ../../../Analysis/normalized_control/SRR16021006.parquet in 0.65 seconds.
+Processing column: SRR16021005
+No controls for SRR16021005. Saving as is.
+Column SRR16021005 saved as is in 0.75 seconds.
+Processing column: SRR16021007
+Subtracted average of SRR16021009 and SRR16020879 from SRR16021007.
+Control-normalized file saved for SRR16021007 at ../../../Analysis/normalized_control/SRR16021007.parquet in 0.87 seconds.
+Processing column: SRR16021009
+No controls for SRR16021009. Saving as is.
+Column SRR16021009 saved as is in 0.20 seconds.
+Processing column: SRR16021008
+No controls for SRR16021008. Saving as is.
+Column SRR16021008 saved as is in 0.19 seconds.
+Processing column: SRR16021012
+No controls for SRR16021012. Saving as is.
+Column SRR16021012 saved as is in 0.19 seconds.
+Processing column: SRR16021010
+Subtracted average of SRR16021012 and SRR16020882 from SRR16021010.
+Control-normalized file saved for SRR16021010 at ../../../Analysis/normalized_control/SRR16021010.parquet in 0.61 seconds.
+Processing column: SRR16021011
+Subtracted average of SRR16021013 and SRR16020882 from SRR16021011.
+Control-normalized file saved for SRR16021011 at ../../../Analysis/normalized_control/SRR16021011.parquet in 0.72 seconds.
+Processing column: SRR16021015
+Subtracted average of SRR16021017 and SRR16020876 from SRR16021015.
+Control-normalized file saved for SRR16021015 at ../../../Analysis/normalized_control/SRR16021015.parquet in 0.69 seconds.
+Processing column: SRR16021013
+No controls for SRR16021013. Saving as is.
+Column SRR16021013 saved as is in 0.19 seconds.
+Processing column: SRR16021014
+Subtracted average of SRR16021016 and SRR16020876 from SRR16021014.
+Control-normalized file saved for SRR16021014 at ../../../Analysis/normalized_control/SRR16021014.parquet in 0.76 seconds.
+Processing column: SRR16021016
+No controls for SRR16021016. Saving as is.
+Column SRR16021016 saved as is in 0.32 seconds.
+Processing column: SRR16020883
+Subtracted average of SRR16021016 and SRR16020876 from SRR16020883.
+Control-normalized file saved for SRR16020883 at ../../../Analysis/normalized_control/SRR16020883.parquet in 0.61 seconds.
+Processing column: SRR16020884
+Subtracted average of SRR16021017 and SRR16020876 from SRR16020884.
+Control-normalized file saved for SRR16020884 at ../../../Analysis/normalized_control/SRR16020884.parquet in 1.27 seconds.
+Processing column: SRR16020882
+No controls for SRR16020882. Saving as is.
+Column SRR16020882 saved as is in 0.22 seconds.
+Processing column: SRR16020886
+Subtracted average of SRR16021008 and SRR16020879 from SRR16020886.
+Control-normalized file saved for SRR16020886 at ../../../Analysis/normalized_control/SRR16020886.parquet in 0.72 seconds.
+Processing column: SRR16020885
+No controls for SRR16020885. Saving as is.
+Column SRR16020885 saved as is in 0.34 seconds.
+Processing column: SRR16020887
+Subtracted average of SRR16021009 and SRR16020879 from SRR16020887.
+Control-normalized file saved for SRR16020887 at ../../../Analysis/normalized_control/SRR16020887.parquet in 0.85 seconds.
+Processing column: SRR16020888
+No controls for SRR16020888. Saving as is.
+Column SRR16020888 saved as is in 0.34 seconds.
+Processing column: SRR16020889
+Subtracted average of SRR16021012 and SRR16020882 from SRR16020889.
+Control-normalized file saved for SRR16020889 at ../../../Analysis/normalized_control/SRR16020889.parquet in 0.94 seconds.
+Processing column: SRR16021017
+No controls for SRR16021017. Saving as is.
+Column SRR16021017 saved as is in 0.17 seconds.
+Processing column: SRR16216475
+No controls for SRR16216475. Saving as is.
+Column SRR16216475 saved as is in 0.23 seconds.
+Processing column: SRR16216476
+No controls for SRR16216476. Saving as is.
+Column SRR16216476 saved as is in 0.18 seconds.
+Processing column: SRR16216477
+No controls for SRR16216477. Saving as is.
+Column SRR16216477 saved as is in 0.23 seconds.
+Processing column: SRR16216478
+No controls for SRR16216478. Saving as is.
+Column SRR16216478 saved as is in 0.23 seconds.
+Processing column: SRR16216479
+No controls for SRR16216479. Saving as is.
+Column SRR16216479 saved as is in 0.22 seconds.
+Processing column: SRR16216480
+No controls for SRR16216480. Saving as is.
+Column SRR16216480 saved as is in 0.20 seconds.
+Processing column: SRR17656215
+No controls for SRR17656215. Saving as is.
+Column SRR17656215 saved as is in 0.98 seconds.
+Processing column: SRR17656216
+No controls for SRR17656216. Saving as is.
+Column SRR17656216 saved as is in 0.29 seconds.
+Processing column: SRR17656217
+No controls for SRR17656217. Saving as is.
+Column SRR17656217 saved as is in 0.35 seconds.
+Processing column: SRR17656218
+No controls for SRR17656218. Saving as is.
+Column SRR17656218 saved as is in 0.39 seconds.
+Processing column: SRR16694254
+No controls for SRR16694254. Saving as is.
+Column SRR16694254 saved as is in 0.51 seconds.
+Processing column: SRR16694255
+No controls for SRR16694255. Saving as is.
+Column SRR16694255 saved as is in 0.22 seconds.
+Processing column: SRR16694256
+No controls for SRR16694256. Saving as is.
+Column SRR16694256 saved as is in 0.26 seconds.
+Processing column: SRR16694257
+No controls for SRR16694257. Saving as is.
+Column SRR16694257 saved as is in 0.63 seconds.
+Processing column: SRR16694258
+No controls for SRR16694258. Saving as is.
+Column SRR16694258 saved as is in 0.61 seconds.
+Processing column: SRR16694259
+No controls for SRR16694259. Saving as is.
+Column SRR16694259 saved as is in 0.58 seconds.
+Processing column: SRR16976808
+No controls for SRR16976808. Saving as is.
+Column SRR16976808 saved as is in 0.69 seconds.
+Processing column: SRR16976807
+No controls for SRR16976807. Saving as is.
+Column SRR16976807 saved as is in 0.26 seconds.
+Processing column: SRR16976806
+No controls for SRR16976806. Saving as is.
+Column SRR16976806 saved as is in 0.21 seconds.
+Processing column: SRR16976805
+No controls for SRR16976805. Saving as is.
+Column SRR16976805 saved as is in 0.25 seconds.
+Processing column: SRR17171694
+Subtracted average of SRR17171692 and SRR17171690 from SRR17171694.
+Control-normalized file saved for SRR17171694 at ../../../Analysis/normalized_control/SRR17171694.parquet in 0.74 seconds.
+Processing column: SRR17171693
+Subtracted average of SRR17171691 and SRR17171689 from SRR17171693.
+Control-normalized file saved for SRR17171693 at ../../../Analysis/normalized_control/SRR17171693.parquet in 1.15 seconds.
+Processing column: SRR17171692
+No controls for SRR17171692. Saving as is.
+Column SRR17171692 saved as is in 0.19 seconds.
+Processing column: SRR17171691
+No controls for SRR17171691. Saving as is.
+Column SRR17171691 saved as is in 0.19 seconds.
+Processing column: SRR17171690
+No controls for SRR17171690. Saving as is.
+Column SRR17171690 saved as is in 0.17 seconds.
+Processing column: SRR17171689
+No controls for SRR17171689. Saving as is.
+Column SRR17171689 saved as is in 0.17 seconds.
+Processing column: SRR17171688
+Subtracted average of SRR17171686 and SRR17171684 from SRR17171688.
+Control-normalized file saved for SRR17171688 at ../../../Analysis/normalized_control/SRR17171688.parquet in 0.92 seconds.
+Processing column: SRR17171687
+Subtracted average of SRR17171685 and SRR17171691 from SRR17171687.
+Control-normalized file saved for SRR17171687 at ../../../Analysis/normalized_control/SRR17171687.parquet in 1.06 seconds.
+Processing column: SRR17171686
+No controls for SRR17171686. Saving as is.
+Column SRR17171686 saved as is in 0.37 seconds.
+Processing column: SRR17171685
+No controls for SRR17171685. Saving as is.
+Column SRR17171685 saved as is in 0.29 seconds.
+Processing column: SRR17171684
+No controls for SRR17171684. Saving as is.
+Column SRR17171684 saved as is in 0.22 seconds.
+Processing column: SRR17631541
+Subtracted SRR17631540 from SRR17631541.
+Control-normalized file saved for SRR17631541 at ../../../Analysis/normalized_control/SRR17631541.parquet in 0.76 seconds.
+Processing column: SRR17631540
+No controls for SRR17631540. Saving as is.
+Column SRR17631540 saved as is in 0.21 seconds.
+Processing column: SRR17631539
+Subtracted SRR17631538 from SRR17631539.
+Control-normalized file saved for SRR17631539 at ../../../Analysis/normalized_control/SRR17631539.parquet in 0.69 seconds.
+Processing column: SRR17631538
+No controls for SRR17631538. Saving as is.
+Column SRR17631538 saved as is in 0.20 seconds.
+Processing column: SRR18439628
+No controls for SRR18439628. Saving as is.
+Column SRR18439628 saved as is in 0.20 seconds.
+Processing column: SRR18439629
+No controls for SRR18439629. Saving as is.
+Column SRR18439629 saved as is in 0.55 seconds.
+Processing column: SRR18439630
+No controls for SRR18439630. Saving as is.
+Column SRR18439630 saved as is in 0.25 seconds.
+Processing column: SRR18439631
+No controls for SRR18439631. Saving as is.
+Column SRR18439631 saved as is in 0.26 seconds.
+Processing column: SRR18439624
+No controls for SRR18439624. Saving as is.
+Column SRR18439624 saved as is in 0.21 seconds.
+Processing column: SRR18439625
+No controls for SRR18439625. Saving as is.
+Column SRR18439625 saved as is in 0.23 seconds.
+Processing column: SRR18439620
+No controls for SRR18439620. Saving as is.
+Column SRR18439620 saved as is in 0.63 seconds.
+Processing column: SRR18439621
+No controls for SRR18439621. Saving as is.
+Column SRR18439621 saved as is in 0.24 seconds.
+Processing column: SRR18439622
+No controls for SRR18439622. Saving as is.
+Column SRR18439622 saved as is in 0.29 seconds.
+Processing column: SRR18439623
+No controls for SRR18439623. Saving as is.
+Column SRR18439623 saved as is in 0.31 seconds.
+Processing column: SRR18439618
+No controls for SRR18439618. Saving as is.
+Column SRR18439618 saved as is in 0.18 seconds.
+Processing column: SRR18439619
+No controls for SRR18439619. Saving as is.
+Column SRR18439619 saved as is in 0.43 seconds.
+Processing column: SRR18439616
+No controls for SRR18439616. Saving as is.
+Column SRR18439616 saved as is in 0.48 seconds.
+Processing column: SRR18439617
+No controls for SRR18439617. Saving as is.
+Column SRR18439617 saved as is in 0.26 seconds.
+Processing column: SRR19082706
+No controls for SRR19082706. Saving as is.
+Column SRR19082706 saved as is in 0.28 seconds.
+Processing column: SRR19082707
+No controls for SRR19082707. Saving as is.
+Column SRR19082707 saved as is in 0.25 seconds.
+Processing column: SRR19082705
+No controls for SRR19082705. Saving as is.
+Column SRR19082705 saved as is in 0.23 seconds.
+Processing column: SRR19082704
+No controls for SRR19082704. Saving as is.
+Column SRR19082704 saved as is in 0.21 seconds.
+Processing column: SRR19082703
+No controls for SRR19082703. Saving as is.
+Column SRR19082703 saved as is in 0.21 seconds.
+Processing column: SRR19082702
+No controls for SRR19082702. Saving as is.
+Column SRR19082702 saved as is in 0.24 seconds.
+Processing column: SRR19082701
+No controls for SRR19082701. Saving as is.
+Column SRR19082701 saved as is in 0.26 seconds.
+Processing column: SRR19082700
+No controls for SRR19082700. Saving as is.
+Column SRR19082700 saved as is in 0.31 seconds.
+Processing column: SRR19082699
+No controls for SRR19082699. Saving as is.
+Column SRR19082699 saved as is in 0.25 seconds.
+Processing column: SRR19082698
+No controls for SRR19082698. Saving as is.
+Column SRR19082698 saved as is in 0.24 seconds.
+Processing column: SRR19082697
+No controls for SRR19082697. Saving as is.
+Column SRR19082697 saved as is in 0.31 seconds.
+Processing column: SRR19082696
+No controls for SRR19082696. Saving as is.
+Column SRR19082696 saved as is in 0.25 seconds.
+Processing column: SRR19082695
+No controls for SRR19082695. Saving as is.
+Column SRR19082695 saved as is in 0.36 seconds.
+Processing column: SRR19082694
+No controls for SRR19082694. Saving as is.
+Column SRR19082694 saved as is in 0.23 seconds.
+Processing column: SRR19082693
+No controls for SRR19082693. Saving as is.
+Column SRR19082693 saved as is in 0.33 seconds.
+Processing column: SRR19082692
+No controls for SRR19082692. Saving as is.
+Column SRR19082692 saved as is in 0.43 seconds.
+Processing column: SRR19082691
+No controls for SRR19082691. Saving as is.
+Column SRR19082691 saved as is in 0.49 seconds.
+Processing column: SRR19082690
+No controls for SRR19082690. Saving as is.
+Column SRR19082690 saved as is in 0.30 seconds.
+Processing column: SRR19082688
+No controls for SRR19082688. Saving as is.
+Column SRR19082688 saved as is in 0.25 seconds.
+Processing column: SRR19082689
+No controls for SRR19082689. Saving as is.
+Column SRR19082689 saved as is in 0.26 seconds.
+Processing column: SRR19082687
+No controls for SRR19082687. Saving as is.
+Column SRR19082687 saved as is in 0.33 seconds.
+Processing column: SRR19082685
+No controls for SRR19082685. Saving as is.
+Column SRR19082685 saved as is in 0.49 seconds.
+Processing column: SRR19082684
+No controls for SRR19082684. Saving as is.
+Column SRR19082684 saved as is in 0.24 seconds.
+Processing column: SRR19082683
+No controls for SRR19082683. Saving as is.
+Column SRR19082683 saved as is in 0.30 seconds.
+Processing column: SRR19082682
+No controls for SRR19082682. Saving as is.
+Column SRR19082682 saved as is in 0.93 seconds.
+Processing column: SRR19082686
+No controls for SRR19082686. Saving as is.
+Column SRR19082686 saved as is in 0.29 seconds.
+Processing column: SRR19082679
+No controls for SRR19082679. Saving as is.
+Column SRR19082679 saved as is in 0.28 seconds.
+Processing column: SRR19082680
+No controls for SRR19082680. Saving as is.
+Column SRR19082680 saved as is in 0.24 seconds.
+Processing column: SRR19082681
+No controls for SRR19082681. Saving as is.
+Column SRR19082681 saved as is in 0.26 seconds.
+Processing column: SRR19082678
+No controls for SRR19082678. Saving as is.
+Column SRR19082678 saved as is in 0.24 seconds.
+Processing column: SRR19082677
+No controls for SRR19082677. Saving as is.
+Column SRR19082677 saved as is in 0.83 seconds.
+Processing column: SRR19082676
+No controls for SRR19082676. Saving as is.
+Column SRR19082676 saved as is in 0.25 seconds.
+Processing column: SRR19082675
+No controls for SRR19082675. Saving as is.
+Column SRR19082675 saved as is in 0.24 seconds.
+Processing column: SRR19082673
+No controls for SRR19082673. Saving as is.
+Column SRR19082673 saved as is in 0.25 seconds.
+Processing column: SRR19082674
+No controls for SRR19082674. Saving as is.
+Column SRR19082674 saved as is in 0.24 seconds.
+Processing column: SRR19082672
+No controls for SRR19082672. Saving as is.
+Column SRR19082672 saved as is in 0.25 seconds.
+Processing column: SRR19082671
+No controls for SRR19082671. Saving as is.
+Column SRR19082671 saved as is in 0.26 seconds.
+Processing column: SRR19082670
+No controls for SRR19082670. Saving as is.
+Column SRR19082670 saved as is in 0.25 seconds.
+Processing column: SRR19082669
+No controls for SRR19082669. Saving as is.
+Column SRR19082669 saved as is in 0.23 seconds.
+Processing column: SRR19082666
+No controls for SRR19082666. Saving as is.
+Column SRR19082666 saved as is in 0.28 seconds.
+Processing column: SRR19082667
+No controls for SRR19082667. Saving as is.
+Column SRR19082667 saved as is in 0.31 seconds.
+Processing column: SRR19082668
+No controls for SRR19082668. Saving as is.
+Column SRR19082668 saved as is in 0.32 seconds.
+Processing column: SRR19082663
+No controls for SRR19082663. Saving as is.
+Column SRR19082663 saved as is in 0.34 seconds.
+Processing column: SRR19082664
+No controls for SRR19082664. Saving as is.
+Column SRR19082664 saved as is in 0.28 seconds.
+Processing column: SRR19082665
+No controls for SRR19082665. Saving as is.
+Column SRR19082665 saved as is in 0.27 seconds.
+Processing column: SRR19082655
+No controls for SRR19082655. Saving as is.
+Column SRR19082655 saved as is in 0.26 seconds.
+Processing column: SRR19082656
+No controls for SRR19082656. Saving as is.
+Column SRR19082656 saved as is in 0.41 seconds.
+Processing column: SRR19082657
+No controls for SRR19082657. Saving as is.
+Column SRR19082657 saved as is in 0.40 seconds.
+Processing column: SRR19082653
+No controls for SRR19082653. Saving as is.
+Column SRR19082653 saved as is in 0.25 seconds.
+Processing column: SRR19082654
+No controls for SRR19082654. Saving as is.
+Column SRR19082654 saved as is in 0.24 seconds.
+Processing column: SRR19082658
+No controls for SRR19082658. Saving as is.
+Column SRR19082658 saved as is in 0.21 seconds.
+Processing column: SRR19082652
+No controls for SRR19082652. Saving as is.
+Column SRR19082652 saved as is in 0.29 seconds.
+Processing column: SRR19082650
+No controls for SRR19082650. Saving as is.
+Column SRR19082650 saved as is in 0.24 seconds.
+Processing column: SRR19082651
+No controls for SRR19082651. Saving as is.
+Column SRR19082651 saved as is in 0.32 seconds.
+Processing column: SRR19082649
+No controls for SRR19082649. Saving as is.
+Column SRR19082649 saved as is in 0.23 seconds.
+Processing column: SRR19082648
+No controls for SRR19082648. Saving as is.
+Column SRR19082648 saved as is in 0.57 seconds.
+Processing column: SRR19082645
+No controls for SRR19082645. Saving as is.
+Column SRR19082645 saved as is in 0.23 seconds.
+Processing column: SRR19082643
+No controls for SRR19082643. Saving as is.
+Column SRR19082643 saved as is in 0.27 seconds.
+Processing column: SRR19082644
+No controls for SRR19082644. Saving as is.
+Column SRR19082644 saved as is in 0.26 seconds.
+Processing column: SRR19082659
+No controls for SRR19082659. Saving as is.
+Column SRR19082659 saved as is in 0.26 seconds.
+Processing column: SRR19082641
+No controls for SRR19082641. Saving as is.
+Column SRR19082641 saved as is in 0.22 seconds.
+Processing column: SRR19082642
+No controls for SRR19082642. Saving as is.
+Column SRR19082642 saved as is in 0.25 seconds.
+Processing column: SRR19082660
+No controls for SRR19082660. Saving as is.
+Column SRR19082660 saved as is in 0.25 seconds.
+Processing column: SRR19082640
+No controls for SRR19082640. Saving as is.
+Column SRR19082640 saved as is in 0.25 seconds.
+Processing column: SRR19082661
+No controls for SRR19082661. Saving as is.
+Column SRR19082661 saved as is in 0.43 seconds.
+Processing column: SRR19082662
+No controls for SRR19082662. Saving as is.
+Column SRR19082662 saved as is in 0.36 seconds.
+Processing column: SRR19082631
+No controls for SRR19082631. Saving as is.
+Column SRR19082631 saved as is in 0.25 seconds.
+Processing column: SRR19082632
+No controls for SRR19082632. Saving as is.
+Column SRR19082632 saved as is in 0.28 seconds.
+Processing column: SRR19082633
+No controls for SRR19082633. Saving as is.
+Column SRR19082633 saved as is in 0.24 seconds.
+Processing column: SRR19082630
+No controls for SRR19082630. Saving as is.
+Column SRR19082630 saved as is in 0.26 seconds.
+Processing column: SRR19082634
+No controls for SRR19082634. Saving as is.
+Column SRR19082634 saved as is in 0.28 seconds.
+Processing column: SRR19082635
+No controls for SRR19082635. Saving as is.
+Column SRR19082635 saved as is in 0.25 seconds.
+Processing column: SRR19082629
+No controls for SRR19082629. Saving as is.
+Column SRR19082629 saved as is in 0.25 seconds.
+Processing column: SRR19082636
+No controls for SRR19082636. Saving as is.
+Column SRR19082636 saved as is in 0.27 seconds.
+Processing column: SRR19082637
+No controls for SRR19082637. Saving as is.
+Column SRR19082637 saved as is in 0.28 seconds.
+Processing column: SRR19082628
+No controls for SRR19082628. Saving as is.
+Column SRR19082628 saved as is in 0.32 seconds.
+Processing column: SRR19082638
+No controls for SRR19082638. Saving as is.
+Column SRR19082638 saved as is in 0.31 seconds.
+Processing column: SRR19082639
+No controls for SRR19082639. Saving as is.
+Column SRR19082639 saved as is in 0.35 seconds.
+Processing column: SRR19082647
+No controls for SRR19082647. Saving as is.
+Column SRR19082647 saved as is in 0.28 seconds.
+Processing column: SRR19082646
+No controls for SRR19082646. Saving as is.
+Column SRR19082646 saved as is in 0.27 seconds.
+Processing column: SRR19906017
+No controls for SRR19906017. Saving as is.
+Column SRR19906017 saved as is in 0.25 seconds.
+Processing column: SRR19906005
+No controls for SRR19906005. Saving as is.
+Column SRR19906005 saved as is in 0.22 seconds.
+Processing column: SRR19905994
+No controls for SRR19905994. Saving as is.
+Column SRR19905994 saved as is in 0.39 seconds.
+Processing column: SRR20309100
+No controls for SRR20309100. Saving as is.
+Column SRR20309100 saved as is in 0.40 seconds.
+Processing column: SRR20309098
+No controls for SRR20309098. Saving as is.
+Column SRR20309098 saved as is in 0.28 seconds.
+Processing column: SRR20309097
+No controls for SRR20309097. Saving as is.
+Column SRR20309097 saved as is in 0.25 seconds.
+Processing column: SRR20309096
+No controls for SRR20309096. Saving as is.
+Column SRR20309096 saved as is in 0.22 seconds.
+Processing column: SRR20309099
+No controls for SRR20309099. Saving as is.
+Column SRR20309099 saved as is in 0.32 seconds.
+Processing column: SRR20309094
+No controls for SRR20309094. Saving as is.
+Column SRR20309094 saved as is in 0.28 seconds.
+Processing column: SRR20309095
+No controls for SRR20309095. Saving as is.
+Column SRR20309095 saved as is in 0.27 seconds.
+Processing column: SRR20309093
+No controls for SRR20309093. Saving as is.
+Column SRR20309093 saved as is in 0.25 seconds.
+Processing column: SRR20309092
+No controls for SRR20309092. Saving as is.
+Column SRR20309092 saved as is in 0.28 seconds.
+Processing column: SRR20309091
+No controls for SRR20309091. Saving as is.
+Column SRR20309091 saved as is in 0.29 seconds.
+Processing column: SRR20309089
+No controls for SRR20309089. Saving as is.
+Column SRR20309089 saved as is in 0.31 seconds.
+Processing column: SRR20309090
+No controls for SRR20309090. Saving as is.
+Column SRR20309090 saved as is in 0.30 seconds.
+Processing column: SRR20309088
+No controls for SRR20309088. Saving as is.
+Column SRR20309088 saved as is in 0.30 seconds.
+Processing column: SRR20309086
+No controls for SRR20309086. Saving as is.
+Column SRR20309086 saved as is in 0.25 seconds.
+Processing column: SRR20309087
+No controls for SRR20309087. Saving as is.
+Column SRR20309087 saved as is in 0.27 seconds.
+Processing column: SRR20309085
+No controls for SRR20309085. Saving as is.
+Column SRR20309085 saved as is in 0.32 seconds.
+Processing column: SRR20309083
+No controls for SRR20309083. Saving as is.
+Column SRR20309083 saved as is in 0.23 seconds.
+Processing column: SRR20309082
+No controls for SRR20309082. Saving as is.
+Column SRR20309082 saved as is in 0.76 seconds.
+Processing column: SRR20309081
+No controls for SRR20309081. Saving as is.
+Column SRR20309081 saved as is in 0.26 seconds.
+Processing column: SRR20309084
+No controls for SRR20309084. Saving as is.
+Column SRR20309084 saved as is in 0.69 seconds.
+Processing column: SRR20309080
+No controls for SRR20309080. Saving as is.
+Column SRR20309080 saved as is in 0.30 seconds.
+Processing column: SRR20309079
+No controls for SRR20309079. Saving as is.
+Column SRR20309079 saved as is in 0.24 seconds.
+Processing column: SRR20309078
+No controls for SRR20309078. Saving as is.
+Column SRR20309078 saved as is in 0.27 seconds.
+Processing column: SRR20309077
+No controls for SRR20309077. Saving as is.
+Column SRR20309077 saved as is in 0.27 seconds.
+Processing column: SRR20309076
+No controls for SRR20309076. Saving as is.
+Column SRR20309076 saved as is in 0.32 seconds.
+Processing column: SRR21202933
+No controls for SRR21202933. Saving as is.
+Column SRR21202933 saved as is in 0.21 seconds.
+Processing column: SRR21202932
+Subtracted average of SRR21202933 and SRR21202931 from SRR21202932.
+Control-normalized file saved for SRR21202932 at ../../../Analysis/normalized_control/SRR21202932.parquet in 0.76 seconds.
+Processing column: SRR21202931
+No controls for SRR21202931. Saving as is.
+Column SRR21202931 saved as is in 0.18 seconds.
+Processing column: SRR21202930
+Subtracted average of SRR21202931 and SRR21202933 from SRR21202930.
+Control-normalized file saved for SRR21202930 at ../../../Analysis/normalized_control/SRR21202930.parquet in 0.51 seconds.
+Processing column: SRR21202929
+No controls for SRR21202929. Saving as is.
+Column SRR21202929 saved as is in 0.85 seconds.
+Processing column: SRR21202928
+Subtracted average of SRR21202929 and SRR21202933 from SRR21202928.
+Control-normalized file saved for SRR21202928 at ../../../Analysis/normalized_control/SRR21202928.parquet in 0.49 seconds.
+Processing column: SRR21202927
+No controls for SRR21202927. Saving as is.
+Column SRR21202927 saved as is in 0.23 seconds.
+Processing column: SRR21202926
+Subtracted average of SRR21202927 and SRR21202933 from SRR21202926.
+Control-normalized file saved for SRR21202926 at ../../../Analysis/normalized_control/SRR21202926.parquet in 0.69 seconds.
+Processing column: SRR21892036
+No controls for SRR21892036. Saving as is.
+Column SRR21892036 saved as is in 0.21 seconds.
+Processing column: SRR21892035
+No controls for SRR21892035. Saving as is.
+Column SRR21892035 saved as is in 0.25 seconds.
+Processing column: SRR21892034
+No controls for SRR21892034. Saving as is.
+Column SRR21892034 saved as is in 0.12 seconds.
+Processing column: SRR21892032
+No controls for SRR21892032. Saving as is.
+Column SRR21892032 saved as is in 0.30 seconds.
+Processing column: SRR21892033
+No controls for SRR21892033. Saving as is.
+Column SRR21892033 saved as is in 0.22 seconds.
+Processing column: SRR21892031
+No controls for SRR21892031. Saving as is.
+Column SRR21892031 saved as is in 0.26 seconds.
+Processing column: SRR21892030
+No controls for SRR21892030. Saving as is.
+Column SRR21892030 saved as is in 0.32 seconds.
+Processing column: SRR21892029
+No controls for SRR21892029. Saving as is.
+Column SRR21892029 saved as is in 0.28 seconds.
+Processing column: SRR21892028
+No controls for SRR21892028. Saving as is.
+Column SRR21892028 saved as is in 0.28 seconds.
+Processing column: SRR21892027
+No controls for SRR21892027. Saving as is.
+Column SRR21892027 saved as is in 0.20 seconds.
+Processing column: SRR21892026
+No controls for SRR21892026. Saving as is.
+Column SRR21892026 saved as is in 0.55 seconds.
+Processing column: SRR21892025
+No controls for SRR21892025. Saving as is.
+Column SRR21892025 saved as is in 0.24 seconds.
+Processing column: SRR21892024
+No controls for SRR21892024. Saving as is.
+Column SRR21892024 saved as is in 0.53 seconds.
+Processing column: SRR21892022
+No controls for SRR21892022. Saving as is.
+Column SRR21892022 saved as is in 0.27 seconds.
+Processing column: SRR21892023
+No controls for SRR21892023. Saving as is.
+Column SRR21892023 saved as is in 0.25 seconds.
+Processing column: SRR21892021
+No controls for SRR21892021. Saving as is.
+Column SRR21892021 saved as is in 0.20 seconds.
+Processing column: SRR21892020
+No controls for SRR21892020. Saving as is.
+Column SRR21892020 saved as is in 0.27 seconds.
+Processing column: SRR21892019
+No controls for SRR21892019. Saving as is.
+Column SRR21892019 saved as is in 0.29 seconds.
+Processing column: SRR21892018
+No controls for SRR21892018. Saving as is.
+Column SRR21892018 saved as is in 0.34 seconds.
+Processing column: SRR21892017
+No controls for SRR21892017. Saving as is.
+Column SRR21892017 saved as is in 0.24 seconds.
+Processing column: SRR21892016
+No controls for SRR21892016. Saving as is.
+Column SRR21892016 saved as is in 0.32 seconds.
+Processing column: SRR21892015
+No controls for SRR21892015. Saving as is.
+Column SRR21892015 saved as is in 0.25 seconds.
+Processing column: SRR21892014
+No controls for SRR21892014. Saving as is.
+Column SRR21892014 saved as is in 0.29 seconds.
+Processing column: SRR21892012
+No controls for SRR21892012. Saving as is.
+Column SRR21892012 saved as is in 0.38 seconds.
+Processing column: SRR21892013
+No controls for SRR21892013. Saving as is.
+Column SRR21892013 saved as is in 0.58 seconds.
+Processing column: SRR23273797
+No controls for SRR23273797. Saving as is.
+Column SRR23273797 saved as is in 0.39 seconds.
+Processing column: SRR23273796
+No controls for SRR23273796. Saving as is.
+Column SRR23273796 saved as is in 0.29 seconds.
+Processing column: SRR23934767
+No controls for SRR23934767. Saving as is.
+Column SRR23934767 saved as is in 0.86 seconds.
+Processing column: SRR23934768
+No controls for SRR23934768. Saving as is.
+Column SRR23934768 saved as is in 0.23 seconds.
+Processing column: SRR23934743
+No controls for SRR23934743. Saving as is.
+Column SRR23934743 saved as is in 0.21 seconds.
+Processing column: SRR23934744
+No controls for SRR23934744. Saving as is.
+Column SRR23934744 saved as is in 0.24 seconds.
+Processing column: SRR23934745
+No controls for SRR23934745. Saving as is.
+Column SRR23934745 saved as is in 0.19 seconds.
+Processing column: SRR23934746
+No controls for SRR23934746. Saving as is.
+Column SRR23934746 saved as is in 0.23 seconds.
+Processing column: SRR23934737
+No controls for SRR23934737. Saving as is.
+Column SRR23934737 saved as is in 0.64 seconds.
+Processing column: SRR23934738
+No controls for SRR23934738. Saving as is.
+Column SRR23934738 saved as is in 0.22 seconds.
+Processing column: SRR23934739
+No controls for SRR23934739. Saving as is.
+Column SRR23934739 saved as is in 0.28 seconds.
+Processing column: SRR23934740
+No controls for SRR23934740. Saving as is.
+Column SRR23934740 saved as is in 0.27 seconds.
+Processing column: SRR23934741
+No controls for SRR23934741. Saving as is.
+Column SRR23934741 saved as is in 0.22 seconds.
+Processing column: SRR23934742
+No controls for SRR23934742. Saving as is.
+Column SRR23934742 saved as is in 0.53 seconds.
+Processing column: SRR23934736
+No controls for SRR23934736. Saving as is.
+Column SRR23934736 saved as is in 0.20 seconds.
+Processing column: SRR23934725
+No controls for SRR23934725. Saving as is.
+Column SRR23934725 saved as is in 0.22 seconds.
+Processing column: SRR23934719
+No controls for SRR23934719. Saving as is.
+Column SRR23934719 saved as is in 0.18 seconds.
+Processing column: SRR23934720
+No controls for SRR23934720. Saving as is.
+Column SRR23934720 saved as is in 0.19 seconds.
+Processing column: SRR23934721
+No controls for SRR23934721. Saving as is.
+Column SRR23934721 saved as is in 0.22 seconds.
+Processing column: SRR23934722
+No controls for SRR23934722. Saving as is.
+Column SRR23934722 saved as is in 0.16 seconds.
+Processing column: SRR23993549
+No controls for SRR23993549. Saving as is.
+Column SRR23993549 saved as is in 0.34 seconds.
+Processing column: SRR23993547
+No controls for SRR23993547. Saving as is.
+Column SRR23993547 saved as is in 0.31 seconds.
+Processing column: SRR23993545
+No controls for SRR23993545. Saving as is.
+Column SRR23993545 saved as is in 0.64 seconds.
+Processing column: SRR24234012
+No controls for SRR24234012. Saving as is.
+Column SRR24234012 saved as is in 0.26 seconds.
+Processing column: SRR24234013
+No controls for SRR24234013. Saving as is.
+Column SRR24234013 saved as is in 0.31 seconds.
+Processing column: SRR24234014
+No controls for SRR24234014. Saving as is.
+Column SRR24234014 saved as is in 0.30 seconds.
+Processing column: SRR24234015
+No controls for SRR24234015. Saving as is.
+Column SRR24234015 saved as is in 0.39 seconds.
+Processing column: SRR24234016
+No controls for SRR24234016. Saving as is.
+Column SRR24234016 saved as is in 0.36 seconds.
+Processing column: SRR24234017
+No controls for SRR24234017. Saving as is.
+Column SRR24234017 saved as is in 0.35 seconds.
+Processing column: SRR24234011
+No controls for SRR24234011. Saving as is.
+Column SRR24234011 saved as is in 0.30 seconds.
+Processing column: SRR24234018
+No controls for SRR24234018. Saving as is.
+Column SRR24234018 saved as is in 0.69 seconds.
+Processing column: SRR24234003
+No controls for SRR24234003. Saving as is.
+Column SRR24234003 saved as is in 0.27 seconds.
+Processing column: SRR24234000
+No controls for SRR24234000. Saving as is.
+Column SRR24234000 saved as is in 0.29 seconds.
+Processing column: SRR24234001
+No controls for SRR24234001. Saving as is.
+Column SRR24234001 saved as is in 0.31 seconds.
+Processing column: SRR24234002
+No controls for SRR24234002. Saving as is.
+Column SRR24234002 saved as is in 0.52 seconds.
+Processing column: SRR24234019
+No controls for SRR24234019. Saving as is.
+Column SRR24234019 saved as is in 0.61 seconds.
+Processing column: SRR24234020
+No controls for SRR24234020. Saving as is.
+Column SRR24234020 saved as is in 0.28 seconds.
+Processing column: SRR24234021
+No controls for SRR24234021. Saving as is.
+Column SRR24234021 saved as is in 0.68 seconds.
+Processing column: SRR24234022
+No controls for SRR24234022. Saving as is.
+Column SRR24234022 saved as is in 0.27 seconds.
+Processing column: SRR24234004
+No controls for SRR24234004. Saving as is.
+Column SRR24234004 saved as is in 0.30 seconds.
+Processing column: SRR24234005
+No controls for SRR24234005. Saving as is.
+Column SRR24234005 saved as is in 0.26 seconds.
+Processing column: SRR24234006
+No controls for SRR24234006. Saving as is.
+Column SRR24234006 saved as is in 0.30 seconds.
+Processing column: SRR24234007
+No controls for SRR24234007. Saving as is.
+Column SRR24234007 saved as is in 0.66 seconds.
+Processing column: SRR24234008
+No controls for SRR24234008. Saving as is.
+Column SRR24234008 saved as is in 0.28 seconds.
+Processing column: SRR24234009
+No controls for SRR24234009. Saving as is.
+Column SRR24234009 saved as is in 0.30 seconds.
+Processing column: SRR24234010
+No controls for SRR24234010. Saving as is.
+Column SRR24234010 saved as is in 0.73 seconds.
+Processing column: SRR24233995
+No controls for SRR24233995. Saving as is.
+Column SRR24233995 saved as is in 0.79 seconds.
+Processing column: SRR24233996
+No controls for SRR24233996. Saving as is.
+Column SRR24233996 saved as is in 0.30 seconds.
+Processing column: SRR24233997
+No controls for SRR24233997. Saving as is.
+Column SRR24233997 saved as is in 0.27 seconds.
+Processing column: SRR24233998
+No controls for SRR24233998. Saving as is.
+Column SRR24233998 saved as is in 0.31 seconds.
+Processing column: SRR24233999
+No controls for SRR24233999. Saving as is.
+Column SRR24233999 saved as is in 0.33 seconds.
+Processing column: SRR24234023
+No controls for SRR24234023. Saving as is.
+Column SRR24234023 saved as is in 0.35 seconds.
+Processing column: SRR24234024
+No controls for SRR24234024. Saving as is.
+Column SRR24234024 saved as is in 0.74 seconds.
+Processing column: SRR24234025
+No controls for SRR24234025. Saving as is.
+Column SRR24234025 saved as is in 0.25 seconds.
+Processing column: SRR24234026
+No controls for SRR24234026. Saving as is.
+Column SRR24234026 saved as is in 0.32 seconds.
+Processing column: SRR25269585
+Subtracted SRR25269560 from SRR25269585.
+Control-normalized file saved for SRR25269585 at ../../../Analysis/normalized_control/SRR25269585.parquet in 0.35 seconds.
+Processing column: SRR25269586
+Subtracted SRR25269560 from SRR25269586.
+Control-normalized file saved for SRR25269586 at ../../../Analysis/normalized_control/SRR25269586.parquet in 0.34 seconds.
+Processing column: SRR25269584
+No controls for SRR25269584. Saving as is.
+Column SRR25269584 saved as is in 0.27 seconds.
+Processing column: SRR25269574
+Subtracted average of SRR25269558 and SRR25269559 from SRR25269574.
+Control-normalized file saved for SRR25269574 at ../../../Analysis/normalized_control/SRR25269574.parquet in 0.95 seconds.
+Processing column: SRR25269557
+No controls for SRR25269557. Saving as is.
+Column SRR25269557 saved as is in 0.34 seconds.
+Processing column: SRR25269558
+No controls for SRR25269558. Saving as is.
+Column SRR25269558 saved as is in 0.15 seconds.
+Processing column: SRR25269559
+No controls for SRR25269559. Saving as is.
+Column SRR25269559 saved as is in 0.23 seconds.
+Processing column: SRR25269560
+No controls for SRR25269560. Saving as is.
+Column SRR25269560 saved as is in 0.17 seconds.
+Processing column: SRR25269561
+Subtracted average of SRR25269584 and SRR25269557 from SRR25269561.
+Control-normalized file saved for SRR25269561 at ../../../Analysis/normalized_control/SRR25269561.parquet in 0.71 seconds.
+Processing column: SRR25269562
+Subtracted average of SRR25269584 and SRR25269557 from SRR25269562.
+Control-normalized file saved for SRR25269562 at ../../../Analysis/normalized_control/SRR25269562.parquet in 1.06 seconds.
+Processing column: SRR25269563
+Subtracted average of SRR25269558 and SRR25269559 from SRR25269563.
+Control-normalized file saved for SRR25269563 at ../../../Analysis/normalized_control/SRR25269563.parquet in 0.72 seconds.
+Processing column: SRR065647
+No controls for SRR065647. Saving as is.
+Column SRR065647 saved as is in 0.29 seconds.
+Processing column: SRR065648
+No controls for SRR065648. Saving as is.
+Column SRR065648 saved as is in 0.27 seconds.
+Processing column: SRR065649
+No controls for SRR065649. Saving as is.
+Column SRR065649 saved as is in 0.32 seconds.
+Processing column: SRR065650
+No controls for SRR065650. Saving as is.
+Column SRR065650 saved as is in 0.37 seconds.
+Processing column: SRR065651
+No controls for SRR065651. Saving as is.
+Column SRR065651 saved as is in 0.42 seconds.
+Processing column: SRR065652
+No controls for SRR065652. Saving as is.
+Column SRR065652 saved as is in 0.23 seconds.
+Processing column: SRR065653
+No controls for SRR065653. Saving as is.
+Column SRR065653 saved as is in 0.22 seconds.
+Processing column: SRR065654
+No controls for SRR065654. Saving as is.
+Column SRR065654 saved as is in 0.30 seconds.
+Processing column: SRR065655
+No controls for SRR065655. Saving as is.
+Column SRR065655 saved as is in 0.33 seconds.
+Processing column: SRR065656
+No controls for SRR065656. Saving as is.
+Column SRR065656 saved as is in 0.32 seconds.
+Processing column: SRR065657
+No controls for SRR065657. Saving as is.
+Column SRR065657 saved as is in 0.26 seconds.
+Processing column: SRR065658
+No controls for SRR065658. Saving as is.
+Column SRR065658 saved as is in 0.34 seconds.
+Processing column: SRR065659
+No controls for SRR065659. Saving as is.
+Column SRR065659 saved as is in 0.33 seconds.
+Control normalization completed for all columns in 509.16 seconds.
+Pipeline completed successfully!

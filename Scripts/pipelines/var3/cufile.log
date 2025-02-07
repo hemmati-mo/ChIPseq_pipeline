@@ -1,0 +1,12 @@
+ 07-02-2025 13:03:46:889 [pid=3817138 tid=3817138] WARN   0:168 failed to open /proc/driver/nvidia-fs/devcount  error: No such file or directory
+ 07-02-2025 13:03:46:889 [pid=3817138 tid=3817138] NOTICE  cufio-drv:727 running in compatible mode
+ 07-02-2025 13:03:54:26 [pid=3817138 tid=3817168] ERROR  0:64 numa_run_on_node encountered error for node 0 errno 22 hence not affinitizing
+ 07-02-2025 13:04:19:669 [pid=3817138 tid=3817168] ERROR  0:64 numa_run_on_node encountered error for node 0 errno 22 hence not affinitizing
+ 07-02-2025 13:24:40:693 [pid=3834745 tid=3834745] WARN   0:168 failed to open /proc/driver/nvidia-fs/devcount  error: No such file or directory
+ 07-02-2025 13:24:40:693 [pid=3834745 tid=3834745] NOTICE  cufio-drv:727 running in compatible mode
+ 07-02-2025 13:24:47:660 [pid=3834745 tid=3834791] ERROR  0:64 numa_run_on_node encountered error for node 0 errno 22 hence not affinitizing
+ 07-02-2025 13:27:55:167 [pid=3834745 tid=3834791] ERROR  0:64 numa_run_on_node encountered error for node 0 errno 22 hence not affinitizing
+ 07-02-2025 13:32:32:693 [pid=3842969 tid=3842969] WARN   0:168 failed to open /proc/driver/nvidia-fs/devcount  error: No such file or directory
+ 07-02-2025 13:32:32:693 [pid=3842969 tid=3842969] NOTICE  cufio-drv:727 running in compatible mode
+ 07-02-2025 13:32:39:635 [pid=3842969 tid=3843020] ERROR  0:64 numa_run_on_node encountered error for node 0 errno 22 hence not affinitizing
+ 07-02-2025 13:34:03:363 [pid=3842969 tid=3843020] ERROR  0:64 numa_run_on_node encountered error for node 0 errno 22 hence not affinitizing

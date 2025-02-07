@@ -1,0 +1,29 @@
+Traceback (most recent call last):
+  File "/mathspace/data01/mohammad.hemmati001/ChIPseq_pipeline/Scripts/pipelines/var1/../../codes/libsize_normalize.py", line 116, in <module>
+    libsize_normalization(
+  File "/mathspace/data01/mohammad.hemmati001/ChIPseq_pipeline/Scripts/pipelines/var1/../../codes/libsize_normalize.py", line 77, in libsize_normalization
+    chunk_data = cudf.read_parquet(parquet_file, columns=chunk_columns)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mathspace/data01/mathbio_lab/python_environments/rapids/lib/python3.11/site-packages/cudf/utils/performance_tracking.py", line 51, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/mathspace/data01/mathbio_lab/python_environments/rapids/lib/python3.11/site-packages/cudf/io/parquet.py", line 678, in read_parquet
+    df = _parquet_to_frame(
+         ^^^^^^^^^^^^^^^^^^
+  File "/mathspace/data01/mathbio_lab/python_environments/rapids/lib/python3.11/site-packages/cudf/utils/performance_tracking.py", line 51, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/mathspace/data01/mathbio_lab/python_environments/rapids/lib/python3.11/site-packages/cudf/io/parquet.py", line 821, in _parquet_to_frame
+    return _read_parquet(
+           ^^^^^^^^^^^^^^
+  File "/mathspace/data01/mathbio_lab/python_environments/rapids/lib/python3.11/site-packages/cudf/utils/performance_tracking.py", line 51, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/mathspace/data01/mathbio_lab/python_environments/rapids/lib/python3.11/site-packages/cudf/io/parquet.py", line 939, in _read_parquet
+    return libparquet.read_parquet(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "parquet.pyx", line 327, in cudf._lib.parquet.read_parquet
+  File "parquet.pyx", line 358, in cudf._lib.parquet.read_parquet
+  File "parquet.pyx", line 147, in cudf._lib.pylibcudf.io.parquet.read_parquet
+  File "parquet.pyx", line 202, in cudf._lib.pylibcudf.io.parquet.read_parquet
+MemoryError: std::bad_alloc: out_of_memory: CUDA error at: /mathspace/data01/mathbio_lab/python_environments/rapids/include/rmm/mr/device/cuda_memory_resource.hpp

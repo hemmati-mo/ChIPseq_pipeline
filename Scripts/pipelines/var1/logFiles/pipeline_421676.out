@@ -1,0 +1,139 @@
+Fri Feb  7 12:29:07 2025       
++---------------------------------------------------------------------------------------+
+| NVIDIA-SMI 535.216.03             Driver Version: 535.216.03   CUDA Version: 12.2     |
+|-----------------------------------------+----------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |         Memory-Usage | GPU-Util  Compute M. |
+|                                         |                      |               MIG M. |
+|=========================================+======================+======================|
+|   0  NVIDIA A100-SXM4-40GB          Off | 00000000:B7:00.0 Off |                    0 |
+| N/A   41C    P0              55W / 400W |      0MiB / 40960MiB |      0%      Default |
+|                                         |                      |             Disabled |
++-----------------------------------------+----------------------+----------------------+
+                                                                                         
++---------------------------------------------------------------------------------------+
+| Processes:                                                                            |
+|  GPU   GI   CI        PID   Type   Process name                            GPU Memory |
+|        ID   ID                                                             Usage      |
+|=======================================================================================|
+|  No running processes found                                                           |
++---------------------------------------------------------------------------------------+
+Starting library size normalization...
+Input Parquet: ../../../Analysis/combined_matrices_2024-12-23.parquet
+Labels File: ../../../Data/data_labels_with_controls.csv
+Output Directory: ../../../Analysis/normalized_libsize
+Column Name Field: sampleID
+Library Size Field: lib_size
+Output Suffix: (None - using exact column names)
+Chunk Size: 100 columns per batch
+Reading the labels file...
+Labels file read in 0.01 seconds.
+Reading Parquet metadata to get column names...
+Columns detected: 1159
+Parquet metadata read in 4.80 seconds.
+All columns are accounted for in the labels file.
+Processing columns in chunks of 100...
+Processing chunk: columns 0 to 99...
+Chunk read in 75.66 seconds.
+Saved normalized column 'UNT_H4K12ac_Rings_BR2_S15_L001' to ../../../Analysis/normalized_libsize/UNT_H4K12ac_Rings_BR2_S15_L001.parquet in 0.17 seconds.
+Saved normalized column 'UNT_H3K4me3_Rings_BR1_S2_L001' to ../../../Analysis/normalized_libsize/UNT_H3K4me3_Rings_BR1_S2_L001.parquet in 0.12 seconds.
+Saved normalized column 'UNT_H4K12ac_Trophs_BR2_S15_L001' to ../../../Analysis/normalized_libsize/UNT_H4K12ac_Trophs_BR2_S15_L001.parquet in 0.16 seconds.
+Saved normalized column 'UNT_H4K12ac_Trophs_BR1_S5_L001' to ../../../Analysis/normalized_libsize/UNT_H4K12ac_Trophs_BR1_S5_L001.parquet in 0.17 seconds.
+Saved normalized column 'UNT_H4K12la_Trophs_BR2_S14_L001' to ../../../Analysis/normalized_libsize/UNT_H4K12la_Trophs_BR2_S14_L001.parquet in 0.14 seconds.
+Saved normalized column 'UNT_Kla_Schizont_BR2_S13_L001' to ../../../Analysis/normalized_libsize/UNT_Kla_Schizont_BR2_S13_L001.parquet in 0.14 seconds.
+Saved normalized column 'UNT_H3K4me3_Schizont_BR1_S2_L001' to ../../../Analysis/normalized_libsize/UNT_H3K4me3_Schizont_BR1_S2_L001.parquet in 0.15 seconds.
+Saved normalized column 'UNT_Kla_Trophs_BR2_S13_L001' to ../../../Analysis/normalized_libsize/UNT_Kla_Trophs_BR2_S13_L001.parquet in 0.13 seconds.
+Saved normalized column 'UNT_H4K12la_Rings_BR1_S4_L001' to ../../../Analysis/normalized_libsize/UNT_H4K12la_Rings_BR1_S4_L001.parquet in 0.14 seconds.
+Saved normalized column 'UNT_H4K12ac_Rings_BR1_S5_L001' to ../../../Analysis/normalized_libsize/UNT_H4K12ac_Rings_BR1_S5_L001.parquet in 0.16 seconds.
+Saved normalized column 'UNT_H4K12ac_Schizont_BR2_S15_L001' to ../../../Analysis/normalized_libsize/UNT_H4K12ac_Schizont_BR2_S15_L001.parquet in 0.16 seconds.
+Saved normalized column 'UNT_H3K4me3_Rings_BR2_S12_L001' to ../../../Analysis/normalized_libsize/UNT_H3K4me3_Rings_BR2_S12_L001.parquet in 0.11 seconds.
+Saved normalized column 'UNT_H3K4me3_Schizont_BR2_S12_L001' to ../../../Analysis/normalized_libsize/UNT_H3K4me3_Schizont_BR2_S12_L001.parquet in 0.14 seconds.
+Saved normalized column 'UNT_Kla_Trophs_BR1_S3_L001' to ../../../Analysis/normalized_libsize/UNT_Kla_Trophs_BR1_S3_L001.parquet in 0.13 seconds.
+Saved normalized column 'UNT_H4K12la_Trophs_BR1_S4_L001' to ../../../Analysis/normalized_libsize/UNT_H4K12la_Trophs_BR1_S4_L001.parquet in 0.15 seconds.
+Saved normalized column 'UNT_H3K4me3_Trophs_BR1_S2_L001' to ../../../Analysis/normalized_libsize/UNT_H3K4me3_Trophs_BR1_S2_L001.parquet in 0.14 seconds.
+Saved normalized column 'UNT_Kla_Schizont_BR1_S3_L001' to ../../../Analysis/normalized_libsize/UNT_Kla_Schizont_BR1_S3_L001.parquet in 0.15 seconds.
+Saved normalized column 'UNT_H4K12ac_Schizont_BR1_S5_L001' to ../../../Analysis/normalized_libsize/UNT_H4K12ac_Schizont_BR1_S5_L001.parquet in 0.21 seconds.
+Saved normalized column 'UNT_H4K12la_Schizont_BR2_S14_L001' to ../../../Analysis/normalized_libsize/UNT_H4K12la_Schizont_BR2_S14_L001.parquet in 0.15 seconds.
+Saved normalized column 'UNT_Kla_Rings_BR1_S3_L001' to ../../../Analysis/normalized_libsize/UNT_Kla_Rings_BR1_S3_L001.parquet in 0.15 seconds.
+Saved normalized column 'UNT_Kla_Rings_BR2_S13_L001' to ../../../Analysis/normalized_libsize/UNT_Kla_Rings_BR2_S13_L001.parquet in 0.14 seconds.
+Saved normalized column 'UNT_H3K4me3_Trophs_BR2_S12_L001' to ../../../Analysis/normalized_libsize/UNT_H3K4me3_Trophs_BR2_S12_L001.parquet in 0.13 seconds.
+Saved normalized column 'UNT_H4K12la_Rings_BR2_S14_L001' to ../../../Analysis/normalized_libsize/UNT_H4K12la_Rings_BR2_S14_L001.parquet in 0.18 seconds.
+Saved normalized column 'UNT_H4K12la_Schizont_BR1_S4_L001' to ../../../Analysis/normalized_libsize/UNT_H4K12la_Schizont_BR1_S4_L001.parquet in 0.30 seconds.
+Saved normalized column '8mM_IgG_Rings_BR2_S16_L001' to ../../../Analysis/normalized_libsize/8mM_IgG_Rings_BR2_S16_L001.parquet in 0.17 seconds.
+Saved normalized column '8mM_IgG_Schizont_BR2_S16_L001' to ../../../Analysis/normalized_libsize/8mM_IgG_Schizont_BR2_S16_L001.parquet in 0.13 seconds.
+Saved normalized column '8mM_IgG_Trophs_BR1_S6_L001' to ../../../Analysis/normalized_libsize/8mM_IgG_Trophs_BR1_S6_L001.parquet in 0.17 seconds.
+Saved normalized column '8mM_IgG_Schizont_BR1_S6_L001' to ../../../Analysis/normalized_libsize/8mM_IgG_Schizont_BR1_S6_L001.parquet in 0.14 seconds.
+Saved normalized column '8mM_IgG_Rings_BR1_S6_L001' to ../../../Analysis/normalized_libsize/8mM_IgG_Rings_BR1_S6_L001.parquet in 0.14 seconds.
+Saved normalized column '8mM_IgG_Trophs_BR2_S16_L001' to ../../../Analysis/normalized_libsize/8mM_IgG_Trophs_BR2_S16_L001.parquet in 0.18 seconds.
+Saved normalized column '8mM_H3K4me3_Trophs_BR1_S7_L001' to ../../../Analysis/normalized_libsize/8mM_H3K4me3_Trophs_BR1_S7_L001.parquet in 0.28 seconds.
+Saved normalized column '8mM_H4K12la_Trophs_BR2_S19_L001' to ../../../Analysis/normalized_libsize/8mM_H4K12la_Trophs_BR2_S19_L001.parquet in 0.28 seconds.
+Saved normalized column '8mM_Kla_Trophs_BR1_S8_L001' to ../../../Analysis/normalized_libsize/8mM_Kla_Trophs_BR1_S8_L001.parquet in 0.14 seconds.
+Saved normalized column '8mM_H4K12la_Schizont_BR2_S19_L001' to ../../../Analysis/normalized_libsize/8mM_H4K12la_Schizont_BR2_S19_L001.parquet in 0.17 seconds.
+Saved normalized column '8mM_H4K12la_Schizont_BR1_S9_L001' to ../../../Analysis/normalized_libsize/8mM_H4K12la_Schizont_BR1_S9_L001.parquet in 0.15 seconds.
+Saved normalized column '8mM_H3K4me3_Rings_BR1_S7_L001' to ../../../Analysis/normalized_libsize/8mM_H3K4me3_Rings_BR1_S7_L001.parquet in 0.14 seconds.
+Saved normalized column '8mM_Kla_Schizont_BR2_S18_L001' to ../../../Analysis/normalized_libsize/8mM_Kla_Schizont_BR2_S18_L001.parquet in 0.15 seconds.
+Saved normalized column '8mM_H3K4me3_Trophs_BR2_S17_L001' to ../../../Analysis/normalized_libsize/8mM_H3K4me3_Trophs_BR2_S17_L001.parquet in 0.14 seconds.
+Saved normalized column '8mM_H4K12la_Rings_BR1_S9_L001' to ../../../Analysis/normalized_libsize/8mM_H4K12la_Rings_BR1_S9_L001.parquet in 0.15 seconds.
+Saved normalized column '8mM_H3K4me3_Schizont_BR1_S7_L001' to ../../../Analysis/normalized_libsize/8mM_H3K4me3_Schizont_BR1_S7_L001.parquet in 0.17 seconds.
+Saved normalized column '8mM_Kla_Trophs_BR2_S18_L001' to ../../../Analysis/normalized_libsize/8mM_Kla_Trophs_BR2_S18_L001.parquet in 0.15 seconds.
+Saved normalized column '8mM_H3K4me3_Rings_BR2_S17_L001' to ../../../Analysis/normalized_libsize/8mM_H3K4me3_Rings_BR2_S17_L001.parquet in 0.15 seconds.
+Saved normalized column '8mM_Kla_Rings_BR2_S18_L001' to ../../../Analysis/normalized_libsize/8mM_Kla_Rings_BR2_S18_L001.parquet in 0.16 seconds.
+Saved normalized column '8mM_Kla_Rings_BR1_S8_L001' to ../../../Analysis/normalized_libsize/8mM_Kla_Rings_BR1_S8_L001.parquet in 0.13 seconds.
+Saved normalized column '8mM_H4K12ac_Rings_BR1_S10_L001' to ../../../Analysis/normalized_libsize/8mM_H4K12ac_Rings_BR1_S10_L001.parquet in 0.12 seconds.
+Saved normalized column '8mM_H3K4me3_Schizont_BR2_S17_L001' to ../../../Analysis/normalized_libsize/8mM_H3K4me3_Schizont_BR2_S17_L001.parquet in 0.15 seconds.
+Saved normalized column '8mM_H4K12la_Trophs_BR1_S9_L001' to ../../../Analysis/normalized_libsize/8mM_H4K12la_Trophs_BR1_S9_L001.parquet in 0.15 seconds.
+Saved normalized column '8mM_H4K12ac_Trophs_BR2_S20_L001' to ../../../Analysis/normalized_libsize/8mM_H4K12ac_Trophs_BR2_S20_L001.parquet in 0.15 seconds.
+Saved normalized column '8mM_H4K12ac_Schizont_BR2_S20_L001' to ../../../Analysis/normalized_libsize/8mM_H4K12ac_Schizont_BR2_S20_L001.parquet in 0.15 seconds.
+Saved normalized column '8mM_H4K12ac_Trophs_BR1_S10_L001' to ../../../Analysis/normalized_libsize/8mM_H4K12ac_Trophs_BR1_S10_L001.parquet in 0.16 seconds.
+Saved normalized column '8mM_H4K12la_Rings_BR2_S19_L001' to ../../../Analysis/normalized_libsize/8mM_H4K12la_Rings_BR2_S19_L001.parquet in 0.14 seconds.
+Saved normalized column '8mM_H4K12ac_Schizont_BR1_S10_L001' to ../../../Analysis/normalized_libsize/8mM_H4K12ac_Schizont_BR1_S10_L001.parquet in 0.13 seconds.
+Saved normalized column '8mM_H4K12ac_Rings_BR2_S20_L001' to ../../../Analysis/normalized_libsize/8mM_H4K12ac_Rings_BR2_S20_L001.parquet in 0.13 seconds.
+Saved normalized column '8mM_Kla_Schizont_BR1_S8_L001' to ../../../Analysis/normalized_libsize/8mM_Kla_Schizont_BR1_S8_L001.parquet in 0.14 seconds.
+Saved normalized column 'UNT_IgG_Schizont_BR2_S11_L001' to ../../../Analysis/normalized_libsize/UNT_IgG_Schizont_BR2_S11_L001.parquet in 0.17 seconds.
+Saved normalized column 'UNT_IgG_Trophs_BR2_S11_L001' to ../../../Analysis/normalized_libsize/UNT_IgG_Trophs_BR2_S11_L001.parquet in 0.13 seconds.
+Saved normalized column 'UNT_IgG_Schizont_BR1_S1_L001' to ../../../Analysis/normalized_libsize/UNT_IgG_Schizont_BR1_S1_L001.parquet in 0.15 seconds.
+Saved normalized column 'UNT_IgG_Trophs_BR1_S1_L001' to ../../../Analysis/normalized_libsize/UNT_IgG_Trophs_BR1_S1_L001.parquet in 0.15 seconds.
+Saved normalized column 'UNT_IgG_Rings_BR1_S1_L001' to ../../../Analysis/normalized_libsize/UNT_IgG_Rings_BR1_S1_L001.parquet in 0.12 seconds.
+Saved normalized column 'UNT_IgG_Rings_BR2_S11_L001' to ../../../Analysis/normalized_libsize/UNT_IgG_Rings_BR2_S11_L001.parquet in 0.13 seconds.
+Saved normalized column 'ERR11867487' to ../../../Analysis/normalized_libsize/ERR11867487.parquet in 0.18 seconds.
+Saved normalized column 'ERR11867486' to ../../../Analysis/normalized_libsize/ERR11867486.parquet in 0.17 seconds.
+Saved normalized column 'ERR11867810' to ../../../Analysis/normalized_libsize/ERR11867810.parquet in 0.15 seconds.
+Saved normalized column 'ERR11867505' to ../../../Analysis/normalized_libsize/ERR11867505.parquet in 0.30 seconds.
+Saved normalized column 'ERR11867567' to ../../../Analysis/normalized_libsize/ERR11867567.parquet in 0.20 seconds.
+Saved normalized column 'SRR26273113' to ../../../Analysis/normalized_libsize/SRR26273113.parquet in 0.15 seconds.
+Saved normalized column 'SRR26273112' to ../../../Analysis/normalized_libsize/SRR26273112.parquet in 0.19 seconds.
+Saved normalized column 'SRR26273111' to ../../../Analysis/normalized_libsize/SRR26273111.parquet in 0.14 seconds.
+Saved normalized column 'SRR26273110' to ../../../Analysis/normalized_libsize/SRR26273110.parquet in 0.20 seconds.
+Saved normalized column 'SRR26273109' to ../../../Analysis/normalized_libsize/SRR26273109.parquet in 0.14 seconds.
+Saved normalized column 'SRR26273108' to ../../../Analysis/normalized_libsize/SRR26273108.parquet in 0.16 seconds.
+Saved normalized column 'SRR26273107' to ../../../Analysis/normalized_libsize/SRR26273107.parquet in 0.15 seconds.
+Saved normalized column 'SRR26273106' to ../../../Analysis/normalized_libsize/SRR26273106.parquet in 0.17 seconds.
+Saved normalized column 'SRR26273105' to ../../../Analysis/normalized_libsize/SRR26273105.parquet in 0.18 seconds.
+Saved normalized column 'SRR26273104' to ../../../Analysis/normalized_libsize/SRR26273104.parquet in 0.17 seconds.
+Saved normalized column 'SRR26273103' to ../../../Analysis/normalized_libsize/SRR26273103.parquet in 0.15 seconds.
+Saved normalized column 'SRR26273102' to ../../../Analysis/normalized_libsize/SRR26273102.parquet in 0.17 seconds.
+Saved normalized column 'SRR26273101' to ../../../Analysis/normalized_libsize/SRR26273101.parquet in 0.15 seconds.
+Saved normalized column 'SRR26273100' to ../../../Analysis/normalized_libsize/SRR26273100.parquet in 0.19 seconds.
+Saved normalized column 'SRR26273099' to ../../../Analysis/normalized_libsize/SRR26273099.parquet in 0.20 seconds.
+Saved normalized column 'SRR26273098' to ../../../Analysis/normalized_libsize/SRR26273098.parquet in 0.19 seconds.
+Saved normalized column 'SRR26273097' to ../../../Analysis/normalized_libsize/SRR26273097.parquet in 0.19 seconds.
+Saved normalized column 'SRR26273096' to ../../../Analysis/normalized_libsize/SRR26273096.parquet in 0.19 seconds.
+Saved normalized column 'SRR26273095' to ../../../Analysis/normalized_libsize/SRR26273095.parquet in 0.23 seconds.
+Saved normalized column 'SRR26273094' to ../../../Analysis/normalized_libsize/SRR26273094.parquet in 0.28 seconds.
+Saved normalized column 'SRR26273093' to ../../../Analysis/normalized_libsize/SRR26273093.parquet in 0.28 seconds.
+Saved normalized column 'SRR26273092' to ../../../Analysis/normalized_libsize/SRR26273092.parquet in 0.20 seconds.
+Saved normalized column 'SRR26273091' to ../../../Analysis/normalized_libsize/SRR26273091.parquet in 0.23 seconds.
+Saved normalized column 'SRR26273090' to ../../../Analysis/normalized_libsize/SRR26273090.parquet in 0.19 seconds.
+Saved normalized column 'SRR26273089' to ../../../Analysis/normalized_libsize/SRR26273089.parquet in 0.19 seconds.
+Saved normalized column 'SRR26273088' to ../../../Analysis/normalized_libsize/SRR26273088.parquet in 0.44 seconds.
+Saved normalized column 'SRR26273087' to ../../../Analysis/normalized_libsize/SRR26273087.parquet in 0.32 seconds.
+Saved normalized column 'SRR26273086' to ../../../Analysis/normalized_libsize/SRR26273086.parquet in 0.18 seconds.
+Saved normalized column 'SRR26273085' to ../../../Analysis/normalized_libsize/SRR26273085.parquet in 0.18 seconds.
+Saved normalized column 'SRR26273084' to ../../../Analysis/normalized_libsize/SRR26273084.parquet in 0.19 seconds.
+Saved normalized column 'SRR26273083' to ../../../Analysis/normalized_libsize/SRR26273083.parquet in 0.18 seconds.
+Saved normalized column 'SRR26273082' to ../../../Analysis/normalized_libsize/SRR26273082.parquet in 0.20 seconds.
+Saved normalized column 'SRR26273081' to ../../../Analysis/normalized_libsize/SRR26273081.parquet in 0.17 seconds.
+Saved normalized column 'SRR26273080' to ../../../Analysis/normalized_libsize/SRR26273080.parquet in 0.20 seconds.
+Saved normalized column 'SRR26273079' to ../../../Analysis/normalized_libsize/SRR26273079.parquet in 0.13 seconds.
+Chunk 0 to 99 processed in 92.81 seconds.
+Processing chunk: columns 100 to 199...

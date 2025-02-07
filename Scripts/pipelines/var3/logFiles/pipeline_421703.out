@@ -1,0 +1,1969 @@
+Fri Feb  7 13:24:36 2025       
++---------------------------------------------------------------------------------------+
+| NVIDIA-SMI 535.216.03             Driver Version: 535.216.03   CUDA Version: 12.2     |
+|-----------------------------------------+----------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |         Memory-Usage | GPU-Util  Compute M. |
+|                                         |                      |               MIG M. |
+|=========================================+======================+======================|
+|   0  NVIDIA A100-SXM4-40GB          Off | 00000000:0F:00.0 Off |                    0 |
+| N/A   26C    P0              54W / 400W |      0MiB / 40960MiB |      0%      Default |
+|                                         |                      |             Disabled |
++-----------------------------------------+----------------------+----------------------+
+                                                                                         
++---------------------------------------------------------------------------------------+
+| Processes:                                                                            |
+|  GPU   GI   CI        PID   Type   Process name                            GPU Memory |
+|        ID   ID                                                             Usage      |
+|=======================================================================================|
+|  No running processes found                                                           |
++---------------------------------------------------------------------------------------+
+Starting Z-Score Normalization...
+Input Directory: ../../../Analysis/var2/normalized_relu
+Output Directory: ../../../Analysis/var3/normalized_zscore (Temporary: False)
+Output Suffix: (None - Keeping original names)
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020948.parquet in 8.31 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/8mM_H4K12ac_Rings_BR1_S10_L001.parquet in 0.31 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273091.parquet in 0.71 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR7239876.parquet in 0.33 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12248473.parquet in 0.41 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR21892032.parquet in 0.49 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273095.parquet in 0.51 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR6437419.parquet in 0.39 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR21892036.parquet in 0.65 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR3274048.parquet in 0.40 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR1654673.parquet in 0.87 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR20309097.parquet in 1.15 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR6437411.parquet in 0.39 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12880254.parquet in 0.49 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR1654683.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020893.parquet in 0.51 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11292862.parquet in 0.32 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020944.parquet in 1.51 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11292866.parquet in 0.73 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020897.parquet in 0.32 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR24233998.parquet in 0.43 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR1654687.parquet in 1.02 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5146155.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020940.parquet in 1.16 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273069.parquet in 0.36 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11292896.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11095816.parquet in 1.02 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR1654677.parquet in 0.36 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR24234023.parquet in 0.58 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12880250.parquet in 0.34 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR6437415.parquet in 0.19 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273099.parquet in 0.82 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR20309093.parquet in 0.65 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082637.parquet in 0.83 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/UNT_H4K12la_Rings_BR2_S14_L001.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR527828.parquet in 0.37 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/8mM_H4K12la_Schizont_BR2_S19_L001.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5146217.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26909708.parquet in 1.14 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR976726.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR21892015.parquet in 0.70 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5114665.parquet in 0.85 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR24234008.parquet in 0.49 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR976722.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082633.parquet in 0.19 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8259086.parquet in 0.96 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR1742879.parquet in 0.50 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR24234000.parquet in 1.09 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9592193.parquet in 0.65 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5145156.parquet in 0.82 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR21892019.parquet in 0.46 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR1743406.parquet in 0.40 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020993.parquet in 0.37 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR7903655.parquet in 0.36 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020963.parquet in 0.88 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12616190.parquet in 0.45 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR1742875.parquet in 0.25 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR10620319.parquet in 1.14 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020967.parquet in 1.38 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5145152.parquet in 0.30 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16216477.parquet in 0.51 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9592197.parquet in 0.35 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/8mM_IgG_Rings_BR2_S16_L001.parquet in 0.46 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR24234004.parquet in 1.16 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5114669.parquet in 1.35 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11256492.parquet in 0.38 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR7903651.parquet in 0.40 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020997.parquet in 0.40 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR7747171.parquet in 0.89 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020906.parquet in 1.06 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9681876.parquet in 0.98 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8698812.parquet in 0.31 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8294958.parquet in 0.61 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR4302530.parquet in 0.57 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR23934736.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR851659.parquet in 0.30 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273108.parquet in 0.30 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR10912263.parquet in 0.99 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR28799935.parquet in 0.45 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12281327.parquet in 0.43 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR4343880.parquet in 0.64 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16021009.parquet in 0.73 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5534315.parquet in 0.64 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR10912267.parquet in 0.35 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12281323.parquet in 0.25 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9681872.parquet in 0.46 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020902.parquet in 0.46 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273104.parquet in 0.36 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR13220666.parquet in 1.42 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR976743.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16021005.parquet in 0.40 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR25269558.parquet in 0.46 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8294954.parquet in 0.30 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR1989066.parquet in 1.02 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082652.parquet in 0.32 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12623506.parquet in 0.61 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR4343878.parquet in 1.01 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR15217935.parquet in 0.43 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082656.parquet in 0.45 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5259141.parquet in 0.29 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16021001.parquet in 1.63 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5534319.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR851651.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273100.parquet in 0.49 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/8mM_H4K12ac_Trophs_BR2_S20_L001.parquet in 0.29 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR13220662.parquet in 1.52 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR976747.parquet in 0.29 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020921.parquet in 0.46 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082679.parquet in 0.29 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR065651.parquet in 0.31 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR18439625.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/8mM_H3K4me3_Trophs_BR1_S7_L001.parquet in 0.38 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR7903617.parquet in 1.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR3055674.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082689.parquet in 1.32 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR13268243.parquet in 0.73 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR13659071.parquet in 0.41 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR13268247.parquet in 0.46 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/8mM_H4K12la_Rings_BR1_S9_L001.parquet in 0.29 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR11867567.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR13659075.parquet in 0.47 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR17171688.parquet in 0.63 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020925.parquet in 0.82 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR21202926.parquet in 1.14 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR3055680.parquet in 0.52 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR065655.parquet in 0.81 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR18439621.parquet in 0.36 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR851672.parquet in 0.30 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR17656215.parquet in 0.66 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR3055678.parquet in 0.20 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/8mM_Kla_Rings_BR2_S18_L001.parquet in 0.17 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082685.parquet in 0.56 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8294973.parquet in 0.41 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR18439629.parquet in 0.32 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11682553.parquet in 0.49 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082675.parquet in 0.69 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/UNT_IgG_Schizont_BR2_S11_L001.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR065659.parquet in 0.20 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8294977.parquet in 0.37 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR17171684.parquet in 0.43 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082671.parquet in 0.86 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11682557.parquet in 0.41 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020929.parquet in 0.42 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR15197298.parquet in 0.49 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR851676.parquet in 1.30 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR23934719.parquet in 0.34 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082681.parquet in 0.50 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR3405596.parquet in 0.36 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16021010.parquet in 0.36 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273111.parquet in 0.37 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/8mM_H3K4me3_Rings_BR2_S17_L001.parquet in 0.18 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082647.parquet in 0.43 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR4444647.parquet in 0.96 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR4302529.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR27748146.parquet in 0.28 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9974577.parquet in 0.83 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082643.parquet in 1.08 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9974573.parquet in 0.29 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16694256.parquet in 0.44 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR27748142.parquet in 0.44 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR3405592.parquet in 0.68 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8802088.parquet in 1.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR976752.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16021014.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR28799928.parquet in 0.37 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR4302525.parquet in 0.32 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR18439617.parquet in 0.96 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/8mM_Kla_Trophs_BR1_S8_L001.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020913.parquet in 0.43 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR1654703.parquet in 0.32 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5935731.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR11867486.parquet in 0.69 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8802084.parquet in 0.32 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5935735.parquet in 0.25 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR7903621.parquet in 0.28 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR4302521.parquet in 0.56 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020917.parquet in 0.87 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082690.parquet in 0.57 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12880228.parquet in 0.41 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9098257.parquet in 0.48 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12281319.parquet in 0.56 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR851667.parquet in 0.19 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082660.parquet in 0.75 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11682546.parquet in 0.60 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020938.parquet in 1.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR065648.parquet in 0.43 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082664.parquet in 0.69 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR17171691.parquet in 1.43 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9852279.parquet in 0.51 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082694.parquet in 0.33 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR851663.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8294992.parquet in 0.53 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR10912259.parquet in 0.50 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9098253.parquet in 0.38 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16976806.parquet in 0.67 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR18439630.parquet in 0.30 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020934.parquet in 0.57 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5935716.parquet in 1.00 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5534323.parquet in 0.31 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12281315.parquet in 0.37 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12880224.parquet in 0.36 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR13268256.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8698797.parquet in 0.36 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR10912255.parquet in 0.73 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082698.parquet in 0.40 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR13268252.parquet in 0.95 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR25269562.parquet in 0.53 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9852275.parquet in 0.43 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR21202933.parquet in 0.37 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020930.parquet in 0.49 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082668.parquet in 0.35 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12880241.parquet in 0.64 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8295000.parquet in 0.82 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26909736.parquet in 0.54 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12619340.parquet in 1.14 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273088.parquet in 0.47 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR20309082.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11292887.parquet in 0.30 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/UNT_H4K12la_Trophs_BR1_S4_L001.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR1654666.parquet in 0.30 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR976718.parquet in 0.90 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020876.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020951.parquet in 0.43 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273078.parquet in 0.55 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR3274055.parquet in 0.42 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR3085674.parquet in 0.68 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11292877.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020886.parquet in 0.35 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR1654696.parquet in 0.25 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR3274051.parquet in 0.31 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020955.parquet in 1.06 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR20309076.parquet in 0.75 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR1654692.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020882.parquet in 0.51 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11292873.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR20309086.parquet in 0.47 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12619344.parquet in 0.96 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11292883.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR10620323.parquet in 1.02 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273074.parquet in 0.41 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR3274059.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5277782.parquet in 0.37 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR21892027.parquet in 0.42 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273084.parquet in 0.35 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR6437408.parquet in 0.40 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR21892023.parquet in 0.47 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12619348.parquet in 0.59 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273080.parquet in 0.53 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12880249.parquet in 0.46 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR10620327.parquet in 0.72 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/8mM_IgG_Trophs_BR1_S6_L001.parquet in 0.38 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020959.parquet in 0.63 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273070.parquet in 0.78 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26909711.parquet in 1.08 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR23934746.parquet in 0.44 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020986.parquet in 0.58 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11095820.parquet in 0.34 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR1743413.parquet in 0.89 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9592186.parquet in 0.37 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR24234015.parquet in 0.40 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020976.parquet in 1.29 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/8mM_H4K12ac_Schizont_BR2_S20_L001.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020972.parquet in 0.49 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11292854.parquet in 0.28 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR4019523.parquet in 0.36 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020982.parquet in 2.48 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR23934742.parquet in 0.77 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR23993545.parquet in 0.91 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR24234011.parquet in 0.86 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11095824.parquet in 1.02 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5259135.parquet in 1.01 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082705.parquet in 0.31 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR24234019.parquet in 0.87 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR976733.parquet in 0.46 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR14713473.parquet in 1.09 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR976737.parquet in 0.64 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR23993549.parquet in 0.28 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082701.parquet in 0.53 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR7903648.parquet in 1.15 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5114670.parquet in 0.35 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR14713477.parquet in 0.84 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12616189.parquet in 0.40 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8259093.parquet in 0.65 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11292858.parquet in 0.29 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5259131.parquet in 0.45 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273057.parquet in 0.50 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR18439616.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR4302524.parquet in 0.31 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR1654702.parquet in 0.16 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020912.parquet in 0.17 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5935730.parquet in 0.31 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR23934722.parquet in 0.17 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR11867487.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5935734.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR7903620.parquet in 0.35 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR4302520.parquet in 0.18 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020916.parquet in 0.33 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR3405597.parquet in 0.28 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/8mM_H3K4me3_Trophs_BR2_S17_L001.parquet in 0.41 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273110.parquet in 0.28 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16021011.parquet in 0.29 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11682560.parquet in 0.28 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082646.parquet in 0.18 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9974576.parquet in 0.70 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR4302528.parquet in 0.54 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082642.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR27748143.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9974572.parquet in 0.36 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16694257.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR3405593.parquet in 0.45 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16021015.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5935738.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR976753.parquet in 0.31 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR18439631.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020935.parquet in 0.53 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9852280.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8698821.parquet in 0.28 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12281314.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/UNT_H3K4me3_Trophs_BR2_S12_L001.parquet in 0.29 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5534322.parquet in 0.35 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12880225.parquet in 0.26 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5935713.parquet in 0.49 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR10912254.parquet in 0.20 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8698796.parquet in 0.29 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR25269563.parquet in 0.29 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9852274.parquet in 0.25 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR13268253.parquet in 0.59 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082699.parquet in 0.25 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082669.parquet in 0.60 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020931.parquet in 0.45 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR21202932.parquet in 0.34 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12880229.parquet in 0.31 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082691.parquet in 0.61 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8294997.parquet in 0.46 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR13659069.parquet in 0.82 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR851666.parquet in 0.37 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9098256.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12281318.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11682547.parquet in 0.76 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020939.parquet in 0.34 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082661.parquet in 0.25 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR17171694.parquet in 0.47 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR065649.parquet in 0.85 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR17171690.parquet in 0.61 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082665.parquet in 0.33 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082695.parquet in 0.29 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9852278.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR10912258.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16976807.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR851662.parquet in 0.60 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR4444742.parquet in 0.26 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/UNT_IgG_Schizont_BR1_S1_L001.parquet in 0.33 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR10620322.parquet in 0.32 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273075.parquet in 0.35 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR3274058.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19906005.parquet in 0.54 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR21892026.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR6437409.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273085.parquet in 0.58 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR21892022.parquet in 0.26 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR23934768.parquet in 0.47 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12880248.parquet in 0.51 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273081.parquet in 0.26 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/8mM_Kla_Rings_BR1_S8_L001.parquet in 0.16 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR10620326.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273071.parquet in 0.29 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020958.parquet in 0.42 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR20309083.parquet in 0.17 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273089.parquet in 0.37 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12619341.parquet in 0.32 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12880240.parquet in 0.17 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020877.parquet in 0.42 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR1654667.parquet in 0.15 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR976719.parquet in 0.97 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11292886.parquet in 0.25 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273079.parquet in 0.17 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR3274054.parquet in 0.18 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9937157.parquet in 0.18 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020950.parquet in 0.30 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR923437.parquet in 0.34 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR1654697.parquet in 0.20 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020887.parquet in 0.30 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR3085675.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020954.parquet in 0.33 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR20309077.parquet in 0.31 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR3274050.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11292872.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020883.parquet in 0.36 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR1654693.parquet in 0.55 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12619345.parquet in 0.34 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR20309087.parquet in 0.61 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5259134.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR976732.parquet in 0.26 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR24234018.parquet in 0.44 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082704.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR14713472.parquet in 0.43 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082700.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR976736.parquet in 0.70 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5114671.parquet in 0.56 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR14713476.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR7903649.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8259092.parquet in 0.18 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12616188.parquet in 0.50 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273056.parquet in 0.10 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020987.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/UNT_H4K12la_Schizont_BR2_S14_L001.parquet in 0.62 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR24234014.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9592187.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR1743412.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11095821.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020977.parquet in 0.55 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5259138.parquet in 0.63 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR4019526.parquet in 0.44 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020973.parquet in 0.43 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR4019522.parquet in 0.20 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11292855.parquet in 0.16 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR23934743.parquet in 0.61 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020983.parquet in 0.50 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11095825.parquet in 0.44 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR24234010.parquet in 0.47 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR1654672.parquet in 0.17 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR24234026.parquet in 0.36 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR6437410.parquet in 0.25 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR20309096.parquet in 0.35 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11292863.parquet in 0.20 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020892.parquet in 0.38 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR1654682.parquet in 0.15 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020945.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR1654686.parquet in 0.52 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5146154.parquet in 0.31 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR24233999.parquet in 0.31 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020896.parquet in 0.38 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273068.parquet in 0.81 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020941.parquet in 0.83 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR24234022.parquet in 0.25 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR1654676.parquet in 0.19 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11095817.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR20309092.parquet in 0.20 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273098.parquet in 0.26 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR6437414.parquet in 0.31 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12880251.parquet in 0.45 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020949.parquet in 0.82 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273090.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR21892033.parquet in 0.16 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR6437418.parquet in 0.32 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273094.parquet in 0.25 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12248476.parquet in 0.30 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR3274049.parquet in 0.18 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR24233995.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR21892018.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5145157.parquet in 0.58 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR1743407.parquet in 0.40 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9592192.parquet in 0.64 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR24234001.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR1742880.parquet in 0.16 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26909705.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR7903654.parquet in 0.31 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020992.parquet in 0.48 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/8mM_Kla_Schizont_BR1_S8_L001.parquet in 0.26 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020962.parquet in 0.41 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR10620318.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12616191.parquet in 0.49 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR3274062.parquet in 0.17 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9937161.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5259129.parquet in 0.78 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020966.parquet in 0.28 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR24234005.parquet in 0.20 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9592196.parquet in 0.31 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5145153.parquet in 0.17 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16216476.parquet in 0.30 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR1743403.parquet in 0.25 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020996.parquet in 0.36 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR7903650.parquet in 0.35 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11256493.parquet in 0.19 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5114668.parquet in 0.35 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26909701.parquet in 0.25 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082636.parquet in 0.19 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26909709.parquet in 0.18 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5146216.parquet in 0.42 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR21892014.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR976727.parquet in 0.62 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR976723.parquet in 0.78 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR24234009.parquet in 0.29 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082632.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR1742878.parquet in 0.50 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8259087.parquet in 0.30 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5935729.parquet in 0.18 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16021004.parquet in 0.41 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273105.parquet in 0.52 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR976742.parquet in 0.72 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR13220667.parquet in 0.57 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR25269559.parquet in 0.31 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR10810693.parquet in 0.97 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8294955.parquet in 0.34 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12623507.parquet in 0.51 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR1989067.parquet in 0.47 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082653.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8294951.parquet in 0.43 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR4343879.parquet in 0.30 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5259140.parquet in 0.20 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/8mM_H3K4me3_Rings_BR1_S7_L001.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082657.parquet in 0.18 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR15217934.parquet in 0.36 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12623503.parquet in 0.32 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273101.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR976746.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR13220663.parquet in 0.58 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16021000.parquet in 0.43 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5534318.parquet in 0.85 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9098260.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8698813.parquet in 0.33 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9681877.parquet in 0.29 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020907.parquet in 0.25 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR7747170.parquet in 0.33 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8294959.parquet in 0.37 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR23934737.parquet in 0.19 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11939884.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16021008.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR28799934.parquet in 0.18 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR10912262.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12281326.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273109.parquet in 0.26 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR851658.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8802090.parquet in 0.52 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR10912266.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12281322.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020903.parquet in 0.77 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9681873.parquet in 0.38 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR4343875.parquet in 0.25 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082684.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR3055679.parquet in 0.16 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR18439628.parquet in 0.18 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8294972.parquet in 0.13 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082674.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11682552.parquet in 0.33 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8294976.parquet in 0.26 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR065658.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11682556.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020928.parquet in 0.44 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082670.parquet in 0.17 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR17171685.parquet in 0.34 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12619339.parquet in 0.34 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12880238.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082680.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082678.parquet in 0.69 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020920.parquet in 0.31 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR065650.parquet in 0.60 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR18439624.parquet in 0.29 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/8mM_Kla_Schizont_BR2_S18_L001.parquet in 0.34 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR13268242.parquet in 0.19 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082688.parquet in 0.18 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR17656218.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR3055675.parquet in 0.19 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR13659070.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR3055671.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR13268246.parquet in 0.38 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/UNT_Kla_Rings_BR1_S3_L001.parquet in 0.15 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR13659074.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR21202927.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020924.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR17171689.parquet in 0.33 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR25269586.parquet in 0.98 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR065654.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR18439620.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR17631540.parquet in 0.75 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR923450.parquet in 0.25 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11682549.parquet in 0.49 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020937.parquet in 1.08 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR065647.parquet in 0.20 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/UNT_H4K12ac_Schizont_BR2_S15_L001.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR13268255.parquet in 1.35 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12880227.parquet in 0.34 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR10912252.parquet in 0.51 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9098258.parquet in 0.38 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12281316.parquet in 0.74 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5534320.parquet in 0.33 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5935715.parquet in 0.19 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR851668.parquet in 0.35 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8294999.parquet in 0.47 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9852276.parquet in 0.55 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR25269561.parquet in 0.35 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR13268251.parquet in 0.68 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/8mM_H4K12la_Schizont_BR1_S9_L001.parquet in 0.79 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5534324.parquet in 0.28 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR10912256.parquet in 0.74 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020933.parquet in 0.46 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR21202930.parquet in 0.44 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9098254.parquet in 0.40 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR851664.parquet in 0.29 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082693.parquet in 0.52 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/8mM_H4K12ac_Schizont_BR1_S10_L001.parquet in 0.17 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082663.parquet in 0.29 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR23273796.parquet in 0.43 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR17171692.parquet in 0.81 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082667.parquet in 0.45 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8294991.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR851660.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8698798.parquet in 0.25 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16976805.parquet in 0.44 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082697.parquet in 0.33 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082648.parquet in 0.30 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR1654700.parquet in 0.26 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020910.parquet in 1.56 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR4302526.parquet in 0.58 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9974578.parquet in 0.41 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR23934720.parquet in 0.68 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR3405599.parquet in 0.20 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5935732.parquet in 0.71 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR7903622.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5935736.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020914.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR1654704.parquet in 0.18 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/UNT_H4K12ac_Trophs_BR1_S5_L001.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16694259.parquet in 0.46 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR4302522.parquet in 0.35 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16021013.parquet in 0.29 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/UNT_Kla_Trophs_BR1_S3_L001.parquet in 0.15 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR976755.parquet in 0.18 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273112.parquet in 0.57 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR3405595.parquet in 0.33 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR18439618.parquet in 0.54 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9974574.parquet in 0.47 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR27748145.parquet in 0.51 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082644.parquet in 0.35 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR1989070.parquet in 0.19 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11682562.parquet in 0.65 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16694255.parquet in 0.40 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020918.parquet in 0.53 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082640.parquet in 0.28 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR976751.parquet in 0.33 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16021017.parquet in 0.50 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020979.parquet in 0.61 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8259094.parquet in 0.38 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020989.parquet in 0.38 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082706.parquet in 0.61 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9592189.parquet in 0.55 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR976730.parquet in 0.19 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11256488.parquet in 0.34 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR14713474.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5114673.parquet in 0.39 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR976734.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082702.parquet in 0.20 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5259132.parquet in 0.16 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8259090.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR1743410.parquet in 0.16 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11095823.parquet in 0.40 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR24234016.parquet in 0.44 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/8mM_H4K12la_Trophs_BR2_S19_L001.parquet in 0.62 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9592185.parquet in 0.53 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR23934745.parquet in 0.18 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26909712.parquet in 0.25 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/UNT_H3K4me3_Trophs_BR1_S2_L001.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020985.parquet in 0.61 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR6437420.parquet in 0.35 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR4019524.parquet in 0.50 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020975.parquet in 0.36 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR4019520.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020971.parquet in 0.46 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273058.parquet in 0.45 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082629.parquet in 0.30 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR976738.parquet in 0.53 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR24234012.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR1743414.parquet in 0.20 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR7903647.parquet in 0.25 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020981.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR23934741.parquet in 0.51 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR923439.parquet in 0.26 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/UNT_H4K12ac_Trophs_BR2_S15_L001.parquet in 0.18 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5277781.parquet in 0.20 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273077.parquet in 0.29 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/UNT_H4K12ac_Rings_BR1_S5_L001.parquet in 0.13 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11292878.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020889.parquet in 0.31 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR10620320.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR1654699.parquet in 0.17 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273087.parquet in 0.26 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/8mM_IgG_Schizont_BR2_S16_L001.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/UNT_IgG_Rings_BR1_S1_L001.parquet in 0.13 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11292888.parquet in 0.20 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR21892024.parquet in 0.57 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR1654669.parquet in 0.18 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR976717.parquet in 0.31 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020879.parquet in 0.51 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR20309089.parquet in 0.51 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273083.parquet in 0.54 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR21892020.parquet in 0.26 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273073.parquet in 0.33 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR20309079.parquet in 0.33 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR10620324.parquet in 0.44 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR21892028.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11292884.parquet in 0.20 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020875.parquet in 0.44 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26909735.parquet in 0.25 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR20309081.parquet in 0.66 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12619343.parquet in 0.58 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR6437407.parquet in 0.15 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR3085677.parquet in 0.33 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11292874.parquet in 0.18 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR1654695.parquet in 0.19 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020885.parquet in 0.55 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR3274056.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020952.parquet in 0.45 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR10620328.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020881.parquet in 0.40 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR1654691.parquet in 0.28 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11292870.parquet in 0.15 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020956.parquet in 0.41 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR3274052.parquet in 0.15 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11292880.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12619347.parquet in 0.50 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR20309085.parquet in 0.44 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/UNT_H4K12ac_Schizont_BR1_S5_L001.parquet in 0.75 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11256495.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5146218.parquet in 0.57 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020990.parquet in 0.29 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR7903656.parquet in 0.44 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR976729.parquet in 0.36 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9592190.parquet in 0.39 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR24234003.parquet in 0.25 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR1743405.parquet in 0.42 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5145155.parquet in 0.26 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020960.parquet in 0.63 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082638.parquet in 0.46 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR527827.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16216480.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/UNT_Kla_Schizont_BR2_S13_L001.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR3274060.parquet in 0.18 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9937163.parquet in 0.13 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020964.parquet in 0.34 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8259089.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12616193.parquet in 0.50 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR1742876.parquet in 0.48 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26909703.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR7903652.parquet in 0.61 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020994.parquet in 0.31 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11256491.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR24234007.parquet in 0.76 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9592194.parquet in 0.59 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082634.parquet in 0.25 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR976725.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/8mM_Kla_Trophs_BR2_S18_L001.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR21892016.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5145159.parquet in 0.30 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR1743409.parquet in 0.49 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5146214.parquet in 0.25 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR14713280.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR21892012.parquet in 0.16 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16216478.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9592198.parquet in 0.25 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR976721.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5114666.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020998.parquet in 0.44 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8259085.parquet in 0.26 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082630.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5259127.parquet in 0.17 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020968.parquet in 0.55 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR6437412.parquet in 0.36 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR20309094.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR1654670.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR24234024.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR11867505.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020947.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020890.parquet in 0.37 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR1654680.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11292861.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR3274047.parquet in 0.19 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020943.parquet in 0.46 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11292865.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR1654684.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020894.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12880253.parquet in 0.52 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR20309090.parquet in 0.58 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR6437416.parquet in 0.73 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/8mM_H4K12ac_Trophs_BR1_S10_L001.parquet in 0.20 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11095815.parquet in 0.37 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11292895.parquet in 0.28 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR24234020.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR1654674.parquet in 0.26 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19905994.parquet in 0.30 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/UNT_H3K4me3_Rings_BR2_S12_L001.parquet in 0.54 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR21892031.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR20309098.parquet in 0.20 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273092.parquet in 0.42 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11095819.parquet in 0.28 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR21892035.parquet in 0.20 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR1654678.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12248474.parquet in 0.15 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273096.parquet in 0.26 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11292869.parquet in 0.26 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020898.parquet in 0.67 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR24233997.parquet in 0.47 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR1654688.parquet in 0.17 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR17631538.parquet in 0.20 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR7903618.parquet in 0.38 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR17656216.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082686.parquet in 0.53 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8294980.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR851671.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11682550.parquet in 1.05 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR923449.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082676.parquet in 0.57 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082672.parquet in 0.40 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR17171687.parquet in 0.75 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11682554.parquet in 0.39 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR21202929.parquet in 0.17 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8294974.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082682.parquet in 0.29 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR13268248.parquet in 0.45 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/UNT_H4K12ac_Rings_BR2_S15_L001.parquet in 0.18 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR851675.parquet in 0.19 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/UNT_Kla_Rings_BR2_S13_L001.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR065652.parquet in 0.17 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020922.parquet in 0.39 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR13659072.parquet in 0.61 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/8mM_IgG_Trophs_BR2_S16_L001.parquet in 0.19 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR3055677.parquet in 0.16 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12880232.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR13268240.parquet in 0.52 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR15197297.parquet in 0.38 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR13268244.parquet in 0.39 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR25269574.parquet in 0.39 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR3055673.parquet in 0.20 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR18439622.parquet in 0.26 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR065656.parquet in 0.17 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/8mM_H3K4me3_Schizont_BR1_S7_L001.parquet in 0.35 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8294978.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR25269584.parquet in 0.19 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11682558.parquet in 0.72 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020926.parquet in 0.49 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR23934739.parquet in 0.19 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR976740.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR13220665.parquet in 0.32 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273107.parquet in 0.32 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12281328.parquet in 0.54 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16021006.parquet in 0.30 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/UNT_H4K12la_Schizont_BR1_S4_L001.parquet in 0.17 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020909.parquet in 0.32 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12623505.parquet in 0.39 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082651.parquet in 0.36 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR1989065.parquet in 0.17 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR27748150.parquet in 0.25 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8294957.parquet in 0.19 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082655.parquet in 0.28 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8294953.parquet in 0.15 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR27748154.parquet in 0.25 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16021002.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR10912268.parquet in 0.62 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR976744.parquet in 0.25 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273103.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR851652.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR4343873.parquet in 0.51 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020905.parquet in 0.77 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR7747172.parquet in 0.86 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR1989069.parquet in 0.34 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/8mM_H4K12ac_Rings_BR2_S20_L001.parquet in 0.61 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/UNT_IgG_Trophs_BR2_S11_L001.parquet in 0.13 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9681875.parquet in 0.54 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12281324.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR10912260.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR28799936.parquet in 0.14 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR25269557.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12281320.parquet in 0.62 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR10912264.parquet in 0.60 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5534316.parquet in 0.18 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR976748.parquet in 0.20 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/8mM_IgG_Schizont_BR1_S6_L001.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR4343877.parquet in 0.33 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9681871.parquet in 0.47 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082659.parquet in 0.25 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020901.parquet in 0.37 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082635.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5145158.parquet in 0.25 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR21892017.parquet in 0.49 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR1743408.parquet in 0.18 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR976724.parquet in 0.25 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/UNT_Kla_Schizont_BR1_S3_L001.parquet in 0.20 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5146215.parquet in 0.35 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR976720.parquet in 0.53 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9592199.parquet in 0.55 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR21892013.parquet in 0.58 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16216479.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020999.parquet in 0.33 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5114667.parquet in 0.20 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR10620317.parquet in 0.26 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020969.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082631.parquet in 0.64 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26909706.parquet in 0.66 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR7903657.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020991.parquet in 0.48 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11256494.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR1743404.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5145154.parquet in 0.20 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR24234002.parquet in 0.53 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9592191.parquet in 0.66 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR976728.parquet in 0.43 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082639.parquet in 0.33 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020961.parquet in 0.44 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR4444639.parquet in 0.51 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR527826.parquet in 0.25 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020965.parquet in 0.31 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9937162.parquet in 0.25 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR3274061.parquet in 0.19 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/UNT_IgG_Trophs_BR1_S1_L001.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR1742877.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12616192.parquet in 0.26 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8259088.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11256490.parquet in 0.36 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020995.parquet in 0.53 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR7903653.parquet in 0.70 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9592195.parquet in 0.41 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR24234006.parquet in 0.40 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16216475.parquet in 0.20 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR21892030.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR7239874.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273093.parquet in 0.31 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR20309099.parquet in 0.30 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR1654679.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19906017.parquet in 0.29 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR21892034.parquet in 0.16 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11095818.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273097.parquet in 0.31 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12248475.parquet in 0.28 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR1654689.parquet in 0.15 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR24233996.parquet in 0.86 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020899.parquet in 0.44 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR10620330.parquet in 0.29 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR17631539.parquet in 0.31 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR20309095.parquet in 0.25 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR6437413.parquet in 0.18 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR24234025.parquet in 0.33 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR1654671.parquet in 0.25 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020946.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR1654681.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5146153.parquet in 0.16 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020891.parquet in 0.30 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020942.parquet in 0.31 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020895.parquet in 0.34 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR1654685.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11292864.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR6437417.parquet in 1.08 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR20309091.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12880252.parquet in 0.30 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR1654675.parquet in 0.20 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR24234021.parquet in 0.28 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11292894.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR065653.parquet in 0.19 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020923.parquet in 0.38 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR13659073.parquet in 0.28 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR13268241.parquet in 0.29 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR3055676.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR15197296.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR3055672.parquet in 0.20 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12880237.parquet in 0.42 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR13268245.parquet in 0.50 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8294979.parquet in 0.18 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR18439623.parquet in 0.42 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR065657.parquet in 0.53 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11682559.parquet in 0.50 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020927.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/8mM_H4K12la_Trophs_BR1_S9_L001.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR923440.parquet in 0.20 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR25269585.parquet in 0.16 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082687.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR17656217.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR7903619.parquet in 0.38 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR851670.parquet in 0.25 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082677.parquet in 0.36 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11682551.parquet in 0.66 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR4302519.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8294971.parquet in 0.16 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR21202928.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11682555.parquet in 0.57 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR17171686.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082673.parquet in 0.29 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8294975.parquet in 0.28 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR13268249.parquet in 0.46 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082683.parquet in 0.26 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR851674.parquet in 0.29 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR4343872.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9681874.parquet in 0.19 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR1989068.parquet in 0.19 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020904.parquet in 0.45 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12281325.parquet in 0.26 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR10912261.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR20309100.parquet in 0.29 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR976749.parquet in 0.64 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11939883.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5534317.parquet in 0.38 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12281321.parquet in 0.69 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR10912265.parquet in 0.32 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR28799933.parquet in 0.31 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR4343876.parquet in 0.30 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020900.parquet in 0.30 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082658.parquet in 0.19 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR23934738.parquet in 0.15 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/8mM_H3K4me3_Schizont_BR2_S17_L001.parquet in 0.18 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16021007.parquet in 0.26 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12281329.parquet in 0.18 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR13220664.parquet in 0.58 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR976741.parquet in 0.45 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273106.parquet in 0.28 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082650.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR1989064.parquet in 0.14 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12623504.parquet in 0.25 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9681878.parquet in 0.62 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR15217933.parquet in 0.16 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020908.parquet in 0.31 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8294956.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082654.parquet in 0.28 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR27748155.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8294952.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR10810694.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR976745.parquet in 0.57 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273102.parquet in 0.26 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR10912269.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16021003.parquet in 0.44 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR851665.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9098255.parquet in 0.51 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082692.parquet in 0.32 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082662.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/UNT_H3K4me3_Schizont_BR1_S2_L001.parquet in 0.41 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8294960.parquet in 0.43 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082666.parquet in 0.19 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR17171693.parquet in 0.49 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR23273797.parquet in 0.48 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8698799.parquet in 0.29 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR851661.parquet in 0.58 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR4444741.parquet in 0.15 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082696.parquet in 0.28 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11682548.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020936.parquet in 0.26 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR17631541.parquet in 0.31 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9852273.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12880226.parquet in 0.20 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR13268254.parquet in 0.33 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8294998.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR851669.parquet in 0.91 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5534321.parquet in 0.53 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5935714.parquet in 0.18 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9098259.parquet in 0.67 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR10912253.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12281317.parquet in 0.37 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR13268250.parquet in 0.55 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9852277.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR25269560.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR10912257.parquet in 0.43 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16976808.parquet in 0.52 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8698795.parquet in 0.78 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR21202931.parquet in 0.17 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020932.parquet in 0.41 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/UNT_H3K4me3_Schizont_BR2_S12_L001.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/UNT_H4K12la_Rings_BR1_S4_L001.parquet in 0.32 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR976754.parquet in 0.26 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273113.parquet in 0.26 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16021012.parquet in 0.29 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR3405594.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR27748144.parquet in 0.53 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9974575.parquet in 0.62 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR18439619.parquet in 0.18 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11682563.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082645.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR1989071.parquet in 0.33 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16694254.parquet in 0.58 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082641.parquet in 0.69 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020919.parquet in 0.38 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16021016.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR976750.parquet in 0.54 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/8mM_H4K12la_Rings_BR2_S19_L001.parquet in 0.43 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020911.parquet in 0.53 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR1654701.parquet in 0.18 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082649.parquet in 0.44 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9974579.parquet in 0.29 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR4302527.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/8mM_IgG_Rings_BR1_S6_L001.parquet in 0.35 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR3405598.parquet in 0.32 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR23934721.parquet in 0.85 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5935733.parquet in 0.44 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12281330.parquet in 0.35 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR23934725.parquet in 0.38 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/UNT_H3K4me3_Rings_BR1_S2_L001.parquet in 0.15 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5935737.parquet in 0.61 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020915.parquet in 0.30 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR4302523.parquet in 0.19 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16694258.parquet in 0.45 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR24234017.parquet in 0.31 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11095822.parquet in 0.29 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR1743411.parquet in 0.16 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR6437421.parquet in 0.20 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020984.parquet in 0.35 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR23934744.parquet in 0.16 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR4019525.parquet in 0.44 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020974.parquet in 0.60 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11292856.parquet in 0.64 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR4019521.parquet in 0.26 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082628.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273059.parquet in 0.32 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020970.parquet in 0.51 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR1743415.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11095826.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR24234013.parquet in 0.58 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR23993547.parquet in 0.16 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR976739.parquet in 0.28 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR23934740.parquet in 0.50 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020980.parquet in 0.42 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR7903646.parquet in 0.50 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5259137.parquet in 0.56 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020978.parquet in 0.34 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020988.parquet in 0.36 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/UNT_Kla_Trophs_BR2_S13_L001.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR976731.parquet in 0.27 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9592188.parquet in 0.29 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082707.parquet in 0.54 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR14713475.parquet in 0.44 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5114672.parquet in 0.30 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11256489.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR19082703.parquet in 0.20 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR976735.parquet in 0.29 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/UNT_H4K12la_Trophs_BR2_S14_L001.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR8259091.parquet in 0.57 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020874.parquet in 0.51 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11292885.parquet in 0.49 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR21892029.parquet in 0.55 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12619342.parquet in 0.33 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR20309080.parquet in 0.51 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12880243.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020884.parquet in 0.47 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR1654694.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR3085676.parquet in 0.55 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020953.parquet in 0.44 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR3274057.parquet in 0.19 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11292871.parquet in 0.30 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR1654690.parquet in 0.26 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020880.parquet in 0.41 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR3274053.parquet in 0.18 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020957.parquet in 0.39 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11292881.parquet in 0.71 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR23934767.parquet in 0.20 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR20309084.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR12619346.parquet in 0.28 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR5277780.parquet in 0.25 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273076.parquet in 0.28 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR9937158.parquet in 0.17 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR923438.parquet in 0.17 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR1654698.parquet in 0.21 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR10620321.parquet in 0.20 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020888.parquet in 0.18 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR11292879.parquet in 0.22 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273086.parquet in 0.25 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR16020878.parquet in 0.40 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR1654668.parquet in 0.17 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR21892025.parquet in 0.18 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273082.parquet in 0.25 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR20309088.parquet in 0.20 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/ERR11867810.parquet in 0.23 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/UNT_IgG_Rings_BR2_S11_L001.parquet in 0.48 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR21892021.parquet in 0.49 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR20309078.parquet in 0.20 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR26273072.parquet in 0.24 seconds
+Processed and saved: ../../../Analysis/var3/normalized_zscore/SRR10620325.parquet in 0.26 seconds
+Total processing time: 468.46 seconds
+Found 1159 Parquet files in ../../../Analysis/var3/normalized_zscore
+Computing spearman correlation matrix in chunks...
+Processed chunks 1/39 and 1/39
+Processed chunks 1/39 and 2/39
+Processed chunks 1/39 and 3/39
+Processed chunks 1/39 and 4/39
+Processed chunks 1/39 and 5/39
+Processed chunks 1/39 and 6/39
+Processed chunks 1/39 and 7/39
+Processed chunks 1/39 and 8/39
+Processed chunks 1/39 and 9/39
+Processed chunks 1/39 and 10/39
+Processed chunks 1/39 and 11/39
+Processed chunks 1/39 and 12/39
+Processed chunks 1/39 and 13/39
+Processed chunks 1/39 and 14/39
+Processed chunks 1/39 and 15/39
+Processed chunks 1/39 and 16/39
+Processed chunks 1/39 and 17/39
+Processed chunks 1/39 and 18/39
+Processed chunks 1/39 and 19/39
+Processed chunks 1/39 and 20/39
+Processed chunks 1/39 and 21/39
+Processed chunks 1/39 and 22/39
+Processed chunks 1/39 and 23/39
+Processed chunks 1/39 and 24/39
+Processed chunks 1/39 and 25/39
+Processed chunks 1/39 and 26/39
+Processed chunks 1/39 and 27/39
+Processed chunks 1/39 and 28/39
+Processed chunks 1/39 and 29/39
+Processed chunks 1/39 and 30/39
+Processed chunks 1/39 and 31/39
+Processed chunks 1/39 and 32/39
+Processed chunks 1/39 and 33/39
+Processed chunks 1/39 and 34/39
+Processed chunks 1/39 and 35/39
+Processed chunks 1/39 and 36/39
+Processed chunks 1/39 and 37/39
+Processed chunks 1/39 and 38/39
+Processed chunks 1/39 and 39/39
+Processed chunks 2/39 and 2/39
+Processed chunks 2/39 and 3/39
+Processed chunks 2/39 and 4/39
+Processed chunks 2/39 and 5/39
+Processed chunks 2/39 and 6/39
+Processed chunks 2/39 and 7/39
+Processed chunks 2/39 and 8/39
+Processed chunks 2/39 and 9/39
+Processed chunks 2/39 and 10/39
+Processed chunks 2/39 and 11/39
+Processed chunks 2/39 and 12/39
+Processed chunks 2/39 and 13/39
+Processed chunks 2/39 and 14/39
+Processed chunks 2/39 and 15/39
+Processed chunks 2/39 and 16/39
+Processed chunks 2/39 and 17/39
+Processed chunks 2/39 and 18/39
+Processed chunks 2/39 and 19/39
+Processed chunks 2/39 and 20/39
+Processed chunks 2/39 and 21/39
+Processed chunks 2/39 and 22/39
+Processed chunks 2/39 and 23/39
+Processed chunks 2/39 and 24/39
+Processed chunks 2/39 and 25/39
+Processed chunks 2/39 and 26/39
+Processed chunks 2/39 and 27/39
+Processed chunks 2/39 and 28/39
+Processed chunks 2/39 and 29/39
+Processed chunks 2/39 and 30/39
+Processed chunks 2/39 and 31/39
+Processed chunks 2/39 and 32/39
+Processed chunks 2/39 and 33/39
+Processed chunks 2/39 and 34/39
+Processed chunks 2/39 and 35/39
+Processed chunks 2/39 and 36/39
+Processed chunks 2/39 and 37/39
+Processed chunks 2/39 and 38/39
+Processed chunks 2/39 and 39/39
+Processed chunks 3/39 and 3/39
+Processed chunks 3/39 and 4/39
+Processed chunks 3/39 and 5/39
+Processed chunks 3/39 and 6/39
+Processed chunks 3/39 and 7/39
+Processed chunks 3/39 and 8/39
+Processed chunks 3/39 and 9/39
+Processed chunks 3/39 and 10/39
+Processed chunks 3/39 and 11/39
+Processed chunks 3/39 and 12/39
+Processed chunks 3/39 and 13/39
+Processed chunks 3/39 and 14/39
+Processed chunks 3/39 and 15/39
+Processed chunks 3/39 and 16/39
+Processed chunks 3/39 and 17/39
+Processed chunks 3/39 and 18/39
+Processed chunks 3/39 and 19/39
+Processed chunks 3/39 and 20/39
+Processed chunks 3/39 and 21/39
+Processed chunks 3/39 and 22/39
+Processed chunks 3/39 and 23/39
+Processed chunks 3/39 and 24/39
+Processed chunks 3/39 and 25/39
+Processed chunks 3/39 and 26/39
+Processed chunks 3/39 and 27/39
+Processed chunks 3/39 and 28/39
+Processed chunks 3/39 and 29/39
+Processed chunks 3/39 and 30/39
+Processed chunks 3/39 and 31/39
+Processed chunks 3/39 and 32/39
+Processed chunks 3/39 and 33/39
+Processed chunks 3/39 and 34/39
+Processed chunks 3/39 and 35/39
+Processed chunks 3/39 and 36/39
+Processed chunks 3/39 and 37/39
+Processed chunks 3/39 and 38/39
+Processed chunks 3/39 and 39/39
+Processed chunks 4/39 and 4/39
+Processed chunks 4/39 and 5/39
+Processed chunks 4/39 and 6/39
+Processed chunks 4/39 and 7/39
+Processed chunks 4/39 and 8/39
+Processed chunks 4/39 and 9/39
+Processed chunks 4/39 and 10/39
+Processed chunks 4/39 and 11/39
+Processed chunks 4/39 and 12/39
+Processed chunks 4/39 and 13/39
+Processed chunks 4/39 and 14/39
+Processed chunks 4/39 and 15/39
+Processed chunks 4/39 and 16/39
+Processed chunks 4/39 and 17/39
+Processed chunks 4/39 and 18/39
+Processed chunks 4/39 and 19/39
+Processed chunks 4/39 and 20/39
+Processed chunks 4/39 and 21/39
+Processed chunks 4/39 and 22/39
+Processed chunks 4/39 and 23/39
+Processed chunks 4/39 and 24/39
+Processed chunks 4/39 and 25/39
+Processed chunks 4/39 and 26/39
+Processed chunks 4/39 and 27/39
+Processed chunks 4/39 and 28/39
+Processed chunks 4/39 and 29/39
+Processed chunks 4/39 and 30/39
+Processed chunks 4/39 and 31/39
+Processed chunks 4/39 and 32/39
+Processed chunks 4/39 and 33/39
+Processed chunks 4/39 and 34/39
+Processed chunks 4/39 and 35/39
+Processed chunks 4/39 and 36/39
+Processed chunks 4/39 and 37/39
+Processed chunks 4/39 and 38/39
+Processed chunks 4/39 and 39/39
+Processed chunks 5/39 and 5/39
+Processed chunks 5/39 and 6/39
+Processed chunks 5/39 and 7/39
+Processed chunks 5/39 and 8/39
+Processed chunks 5/39 and 9/39
+Processed chunks 5/39 and 10/39
+Processed chunks 5/39 and 11/39
+Processed chunks 5/39 and 12/39
+Processed chunks 5/39 and 13/39
+Processed chunks 5/39 and 14/39
+Processed chunks 5/39 and 15/39
+Processed chunks 5/39 and 16/39
+Processed chunks 5/39 and 17/39
+Processed chunks 5/39 and 18/39
+Processed chunks 5/39 and 19/39
+Processed chunks 5/39 and 20/39
+Processed chunks 5/39 and 21/39
+Processed chunks 5/39 and 22/39
+Processed chunks 5/39 and 23/39
+Processed chunks 5/39 and 24/39
+Processed chunks 5/39 and 25/39
+Processed chunks 5/39 and 26/39
+Processed chunks 5/39 and 27/39
+Processed chunks 5/39 and 28/39
+Processed chunks 5/39 and 29/39
+Processed chunks 5/39 and 30/39
+Processed chunks 5/39 and 31/39
+Processed chunks 5/39 and 32/39
+Processed chunks 5/39 and 33/39
+Processed chunks 5/39 and 34/39
+Processed chunks 5/39 and 35/39
+Processed chunks 5/39 and 36/39
+Processed chunks 5/39 and 37/39
+Processed chunks 5/39 and 38/39
+Processed chunks 5/39 and 39/39
+Processed chunks 6/39 and 6/39
+Processed chunks 6/39 and 7/39
+Processed chunks 6/39 and 8/39
+Processed chunks 6/39 and 9/39
+Processed chunks 6/39 and 10/39
+Processed chunks 6/39 and 11/39
+Processed chunks 6/39 and 12/39
+Processed chunks 6/39 and 13/39
+Processed chunks 6/39 and 14/39
+Processed chunks 6/39 and 15/39
+Processed chunks 6/39 and 16/39
+Processed chunks 6/39 and 17/39
+Processed chunks 6/39 and 18/39
+Processed chunks 6/39 and 19/39
+Processed chunks 6/39 and 20/39
+Processed chunks 6/39 and 21/39
+Processed chunks 6/39 and 22/39
+Processed chunks 6/39 and 23/39
+Processed chunks 6/39 and 24/39
+Processed chunks 6/39 and 25/39
+Processed chunks 6/39 and 26/39
+Processed chunks 6/39 and 27/39
+Processed chunks 6/39 and 28/39
+Processed chunks 6/39 and 29/39
+Processed chunks 6/39 and 30/39
+Processed chunks 6/39 and 31/39
+Processed chunks 6/39 and 32/39
+Processed chunks 6/39 and 33/39
+Processed chunks 6/39 and 34/39
+Processed chunks 6/39 and 35/39
+Processed chunks 6/39 and 36/39
+Processed chunks 6/39 and 37/39
+Processed chunks 6/39 and 38/39
+Processed chunks 6/39 and 39/39
+Processed chunks 7/39 and 7/39
+Processed chunks 7/39 and 8/39
+Processed chunks 7/39 and 9/39
+Processed chunks 7/39 and 10/39
+Processed chunks 7/39 and 11/39
+Processed chunks 7/39 and 12/39
+Processed chunks 7/39 and 13/39
+Processed chunks 7/39 and 14/39
+Processed chunks 7/39 and 15/39
+Processed chunks 7/39 and 16/39
+Processed chunks 7/39 and 17/39
+Processed chunks 7/39 and 18/39
+Processed chunks 7/39 and 19/39
+Processed chunks 7/39 and 20/39
+Processed chunks 7/39 and 21/39
+Processed chunks 7/39 and 22/39
+Processed chunks 7/39 and 23/39
+Processed chunks 7/39 and 24/39
+Processed chunks 7/39 and 25/39
+Processed chunks 7/39 and 26/39
+Processed chunks 7/39 and 27/39
+Processed chunks 7/39 and 28/39
+Processed chunks 7/39 and 29/39
+Processed chunks 7/39 and 30/39
+Processed chunks 7/39 and 31/39
+Processed chunks 7/39 and 32/39
+Processed chunks 7/39 and 33/39
+Processed chunks 7/39 and 34/39
+Processed chunks 7/39 and 35/39
+Processed chunks 7/39 and 36/39
+Processed chunks 7/39 and 37/39
+Processed chunks 7/39 and 38/39
+Processed chunks 7/39 and 39/39
+Processed chunks 8/39 and 8/39
+Processed chunks 8/39 and 9/39
+Processed chunks 8/39 and 10/39
+Processed chunks 8/39 and 11/39
+Processed chunks 8/39 and 12/39
+Processed chunks 8/39 and 13/39
+Processed chunks 8/39 and 14/39
+Processed chunks 8/39 and 15/39
+Processed chunks 8/39 and 16/39
+Processed chunks 8/39 and 17/39
+Processed chunks 8/39 and 18/39
+Processed chunks 8/39 and 19/39
+Processed chunks 8/39 and 20/39
+Processed chunks 8/39 and 21/39
+Processed chunks 8/39 and 22/39
+Processed chunks 8/39 and 23/39
+Processed chunks 8/39 and 24/39
+Processed chunks 8/39 and 25/39
+Processed chunks 8/39 and 26/39
+Processed chunks 8/39 and 27/39
+Processed chunks 8/39 and 28/39
+Processed chunks 8/39 and 29/39
+Processed chunks 8/39 and 30/39
+Processed chunks 8/39 and 31/39
+Processed chunks 8/39 and 32/39
+Processed chunks 8/39 and 33/39
+Processed chunks 8/39 and 34/39
+Processed chunks 8/39 and 35/39
+Processed chunks 8/39 and 36/39
+Processed chunks 8/39 and 37/39
+Processed chunks 8/39 and 38/39
+Processed chunks 8/39 and 39/39
+Processed chunks 9/39 and 9/39
+Processed chunks 9/39 and 10/39
+Processed chunks 9/39 and 11/39
+Processed chunks 9/39 and 12/39
+Processed chunks 9/39 and 13/39
+Processed chunks 9/39 and 14/39
+Processed chunks 9/39 and 15/39
+Processed chunks 9/39 and 16/39
+Processed chunks 9/39 and 17/39
+Processed chunks 9/39 and 18/39
+Processed chunks 9/39 and 19/39
+Processed chunks 9/39 and 20/39
+Processed chunks 9/39 and 21/39
+Processed chunks 9/39 and 22/39
+Processed chunks 9/39 and 23/39
+Processed chunks 9/39 and 24/39
+Processed chunks 9/39 and 25/39
+Processed chunks 9/39 and 26/39
+Processed chunks 9/39 and 27/39
+Processed chunks 9/39 and 28/39
+Processed chunks 9/39 and 29/39
+Processed chunks 9/39 and 30/39
+Processed chunks 9/39 and 31/39
+Processed chunks 9/39 and 32/39
+Processed chunks 9/39 and 33/39
+Processed chunks 9/39 and 34/39
+Processed chunks 9/39 and 35/39
+Processed chunks 9/39 and 36/39
+Processed chunks 9/39 and 37/39
+Processed chunks 9/39 and 38/39
+Processed chunks 9/39 and 39/39
+Processed chunks 10/39 and 10/39
+Processed chunks 10/39 and 11/39
+Processed chunks 10/39 and 12/39
+Processed chunks 10/39 and 13/39
+Processed chunks 10/39 and 14/39
+Processed chunks 10/39 and 15/39
+Processed chunks 10/39 and 16/39
+Processed chunks 10/39 and 17/39
+Processed chunks 10/39 and 18/39
+Processed chunks 10/39 and 19/39
+Processed chunks 10/39 and 20/39
+Processed chunks 10/39 and 21/39
+Processed chunks 10/39 and 22/39
+Processed chunks 10/39 and 23/39
+Processed chunks 10/39 and 24/39
+Processed chunks 10/39 and 25/39
+Processed chunks 10/39 and 26/39
+Processed chunks 10/39 and 27/39
+Processed chunks 10/39 and 28/39
+Processed chunks 10/39 and 29/39
+Processed chunks 10/39 and 30/39
+Processed chunks 10/39 and 31/39
+Processed chunks 10/39 and 32/39
+Processed chunks 10/39 and 33/39
+Processed chunks 10/39 and 34/39
+Processed chunks 10/39 and 35/39
+Processed chunks 10/39 and 36/39
+Processed chunks 10/39 and 37/39
+Processed chunks 10/39 and 38/39
+Processed chunks 10/39 and 39/39
+Processed chunks 11/39 and 11/39
+Processed chunks 11/39 and 12/39
+Processed chunks 11/39 and 13/39
+Processed chunks 11/39 and 14/39
+Processed chunks 11/39 and 15/39
+Processed chunks 11/39 and 16/39
+Processed chunks 11/39 and 17/39
+Processed chunks 11/39 and 18/39
+Processed chunks 11/39 and 19/39
+Processed chunks 11/39 and 20/39
+Processed chunks 11/39 and 21/39
+Processed chunks 11/39 and 22/39
+Processed chunks 11/39 and 23/39
+Processed chunks 11/39 and 24/39
+Processed chunks 11/39 and 25/39
+Processed chunks 11/39 and 26/39
+Processed chunks 11/39 and 27/39
+Processed chunks 11/39 and 28/39
+Processed chunks 11/39 and 29/39
+Processed chunks 11/39 and 30/39
+Processed chunks 11/39 and 31/39
+Processed chunks 11/39 and 32/39
+Processed chunks 11/39 and 33/39
+Processed chunks 11/39 and 34/39
+Processed chunks 11/39 and 35/39
+Processed chunks 11/39 and 36/39
+Processed chunks 11/39 and 37/39
+Processed chunks 11/39 and 38/39
+Processed chunks 11/39 and 39/39
+Processed chunks 12/39 and 12/39
+Processed chunks 12/39 and 13/39
+Processed chunks 12/39 and 14/39
+Processed chunks 12/39 and 15/39
+Processed chunks 12/39 and 16/39
+Processed chunks 12/39 and 17/39
+Processed chunks 12/39 and 18/39
+Processed chunks 12/39 and 19/39
+Processed chunks 12/39 and 20/39
+Processed chunks 12/39 and 21/39
+Processed chunks 12/39 and 22/39
+Processed chunks 12/39 and 23/39
+Processed chunks 12/39 and 24/39
+Processed chunks 12/39 and 25/39
+Processed chunks 12/39 and 26/39
+Processed chunks 12/39 and 27/39
+Processed chunks 12/39 and 28/39
+Processed chunks 12/39 and 29/39
+Processed chunks 12/39 and 30/39
+Processed chunks 12/39 and 31/39
+Processed chunks 12/39 and 32/39
+Processed chunks 12/39 and 33/39
+Processed chunks 12/39 and 34/39
+Processed chunks 12/39 and 35/39
+Processed chunks 12/39 and 36/39
+Processed chunks 12/39 and 37/39
+Processed chunks 12/39 and 38/39
+Processed chunks 12/39 and 39/39
+Processed chunks 13/39 and 13/39
+Processed chunks 13/39 and 14/39
+Processed chunks 13/39 and 15/39
+Processed chunks 13/39 and 16/39
+Processed chunks 13/39 and 17/39
+Processed chunks 13/39 and 18/39
+Processed chunks 13/39 and 19/39
+Processed chunks 13/39 and 20/39
+Processed chunks 13/39 and 21/39
+Processed chunks 13/39 and 22/39
+Processed chunks 13/39 and 23/39
+Processed chunks 13/39 and 24/39
+Processed chunks 13/39 and 25/39
+Processed chunks 13/39 and 26/39
+Processed chunks 13/39 and 27/39
+Processed chunks 13/39 and 28/39
+Processed chunks 13/39 and 29/39
+Processed chunks 13/39 and 30/39
+Processed chunks 13/39 and 31/39
+Processed chunks 13/39 and 32/39
+Processed chunks 13/39 and 33/39
+Processed chunks 13/39 and 34/39
+Processed chunks 13/39 and 35/39
+Processed chunks 13/39 and 36/39
+Processed chunks 13/39 and 37/39
+Processed chunks 13/39 and 38/39
+Processed chunks 13/39 and 39/39
+Processed chunks 14/39 and 14/39
+Processed chunks 14/39 and 15/39
+Processed chunks 14/39 and 16/39
+Processed chunks 14/39 and 17/39
+Processed chunks 14/39 and 18/39
+Processed chunks 14/39 and 19/39
+Processed chunks 14/39 and 20/39
+Processed chunks 14/39 and 21/39
+Processed chunks 14/39 and 22/39
+Processed chunks 14/39 and 23/39
+Processed chunks 14/39 and 24/39
+Processed chunks 14/39 and 25/39
+Processed chunks 14/39 and 26/39
+Processed chunks 14/39 and 27/39
+Processed chunks 14/39 and 28/39
+Processed chunks 14/39 and 29/39
+Processed chunks 14/39 and 30/39
+Processed chunks 14/39 and 31/39
+Processed chunks 14/39 and 32/39
+Processed chunks 14/39 and 33/39
+Processed chunks 14/39 and 34/39
+Processed chunks 14/39 and 35/39
+Processed chunks 14/39 and 36/39
+Processed chunks 14/39 and 37/39
+Processed chunks 14/39 and 38/39
+Processed chunks 14/39 and 39/39
+Processed chunks 15/39 and 15/39
+Processed chunks 15/39 and 16/39
+Processed chunks 15/39 and 17/39
+Processed chunks 15/39 and 18/39
+Processed chunks 15/39 and 19/39
+Processed chunks 15/39 and 20/39
+Processed chunks 15/39 and 21/39
+Processed chunks 15/39 and 22/39
+Processed chunks 15/39 and 23/39
+Processed chunks 15/39 and 24/39
+Processed chunks 15/39 and 25/39
+Processed chunks 15/39 and 26/39
+Processed chunks 15/39 and 27/39
+Processed chunks 15/39 and 28/39
+Processed chunks 15/39 and 29/39
+Processed chunks 15/39 and 30/39
+Processed chunks 15/39 and 31/39
+Processed chunks 15/39 and 32/39
+Processed chunks 15/39 and 33/39
+Processed chunks 15/39 and 34/39
+Processed chunks 15/39 and 35/39
+Processed chunks 15/39 and 36/39
+Processed chunks 15/39 and 37/39
+Processed chunks 15/39 and 38/39
+Processed chunks 15/39 and 39/39
+Processed chunks 16/39 and 16/39
+Processed chunks 16/39 and 17/39
+Processed chunks 16/39 and 18/39
+Processed chunks 16/39 and 19/39
+Processed chunks 16/39 and 20/39
+Processed chunks 16/39 and 21/39
+Processed chunks 16/39 and 22/39
+Processed chunks 16/39 and 23/39
+Processed chunks 16/39 and 24/39
+Processed chunks 16/39 and 25/39
+Processed chunks 16/39 and 26/39
+Processed chunks 16/39 and 27/39
+Processed chunks 16/39 and 28/39
+Processed chunks 16/39 and 29/39
+Processed chunks 16/39 and 30/39
+Processed chunks 16/39 and 31/39
+Processed chunks 16/39 and 32/39
+Processed chunks 16/39 and 33/39
+Processed chunks 16/39 and 34/39
+Processed chunks 16/39 and 35/39
+Processed chunks 16/39 and 36/39
+Processed chunks 16/39 and 37/39
+Processed chunks 16/39 and 38/39
+Processed chunks 16/39 and 39/39
+Processed chunks 17/39 and 17/39
+Processed chunks 17/39 and 18/39
+Processed chunks 17/39 and 19/39
+Processed chunks 17/39 and 20/39
+Processed chunks 17/39 and 21/39
+Processed chunks 17/39 and 22/39
+Processed chunks 17/39 and 23/39
+Processed chunks 17/39 and 24/39
+Processed chunks 17/39 and 25/39
+Processed chunks 17/39 and 26/39
+Processed chunks 17/39 and 27/39
+Processed chunks 17/39 and 28/39
+Processed chunks 17/39 and 29/39
+Processed chunks 17/39 and 30/39
+Processed chunks 17/39 and 31/39
+Processed chunks 17/39 and 32/39
+Processed chunks 17/39 and 33/39
+Processed chunks 17/39 and 34/39
+Processed chunks 17/39 and 35/39
+Processed chunks 17/39 and 36/39
+Processed chunks 17/39 and 37/39
+Processed chunks 17/39 and 38/39
+Processed chunks 17/39 and 39/39
+Processed chunks 18/39 and 18/39
+Processed chunks 18/39 and 19/39
+Processed chunks 18/39 and 20/39
+Processed chunks 18/39 and 21/39
+Processed chunks 18/39 and 22/39
+Processed chunks 18/39 and 23/39
+Processed chunks 18/39 and 24/39
+Processed chunks 18/39 and 25/39
+Processed chunks 18/39 and 26/39
+Processed chunks 18/39 and 27/39
+Processed chunks 18/39 and 28/39
+Processed chunks 18/39 and 29/39
+Processed chunks 18/39 and 30/39
+Processed chunks 18/39 and 31/39
+Processed chunks 18/39 and 32/39
+Processed chunks 18/39 and 33/39
+Processed chunks 18/39 and 34/39
+Processed chunks 18/39 and 35/39
+Processed chunks 18/39 and 36/39
+Processed chunks 18/39 and 37/39
+Processed chunks 18/39 and 38/39
+Processed chunks 18/39 and 39/39
+Processed chunks 19/39 and 19/39
+Processed chunks 19/39 and 20/39
+Processed chunks 19/39 and 21/39
+Processed chunks 19/39 and 22/39
+Processed chunks 19/39 and 23/39
+Processed chunks 19/39 and 24/39
+Processed chunks 19/39 and 25/39
+Processed chunks 19/39 and 26/39
+Processed chunks 19/39 and 27/39
+Processed chunks 19/39 and 28/39
+Processed chunks 19/39 and 29/39
+Processed chunks 19/39 and 30/39
+Processed chunks 19/39 and 31/39
+Processed chunks 19/39 and 32/39
+Processed chunks 19/39 and 33/39
+Processed chunks 19/39 and 34/39
+Processed chunks 19/39 and 35/39
+Processed chunks 19/39 and 36/39
+Processed chunks 19/39 and 37/39
+Processed chunks 19/39 and 38/39
+Processed chunks 19/39 and 39/39
+Processed chunks 20/39 and 20/39
+Processed chunks 20/39 and 21/39
+Processed chunks 20/39 and 22/39
+Processed chunks 20/39 and 23/39
+Processed chunks 20/39 and 24/39
+Processed chunks 20/39 and 25/39
+Processed chunks 20/39 and 26/39
+Processed chunks 20/39 and 27/39
+Processed chunks 20/39 and 28/39
+Processed chunks 20/39 and 29/39
+Processed chunks 20/39 and 30/39
+Processed chunks 20/39 and 31/39
+Processed chunks 20/39 and 32/39
+Processed chunks 20/39 and 33/39
+Processed chunks 20/39 and 34/39
+Processed chunks 20/39 and 35/39
+Processed chunks 20/39 and 36/39
+Processed chunks 20/39 and 37/39
+Processed chunks 20/39 and 38/39
+Processed chunks 20/39 and 39/39
+Processed chunks 21/39 and 21/39
+Processed chunks 21/39 and 22/39
+Processed chunks 21/39 and 23/39
+Processed chunks 21/39 and 24/39
+Processed chunks 21/39 and 25/39
+Processed chunks 21/39 and 26/39
+Processed chunks 21/39 and 27/39
+Processed chunks 21/39 and 28/39
+Processed chunks 21/39 and 29/39
+Processed chunks 21/39 and 30/39
+Processed chunks 21/39 and 31/39
+Processed chunks 21/39 and 32/39
+Processed chunks 21/39 and 33/39
+Processed chunks 21/39 and 34/39
+Processed chunks 21/39 and 35/39
+Processed chunks 21/39 and 36/39
+Processed chunks 21/39 and 37/39
+Processed chunks 21/39 and 38/39
+Processed chunks 21/39 and 39/39
+Processed chunks 22/39 and 22/39
+Processed chunks 22/39 and 23/39
+Processed chunks 22/39 and 24/39
+Processed chunks 22/39 and 25/39
+Processed chunks 22/39 and 26/39
+Processed chunks 22/39 and 27/39
+Processed chunks 22/39 and 28/39
+Processed chunks 22/39 and 29/39
+Processed chunks 22/39 and 30/39
+Processed chunks 22/39 and 31/39
+Processed chunks 22/39 and 32/39
+Processed chunks 22/39 and 33/39
+Processed chunks 22/39 and 34/39
+Processed chunks 22/39 and 35/39
+Processed chunks 22/39 and 36/39
+Processed chunks 22/39 and 37/39
+Processed chunks 22/39 and 38/39
+Processed chunks 22/39 and 39/39
+Processed chunks 23/39 and 23/39
+Processed chunks 23/39 and 24/39
+Processed chunks 23/39 and 25/39
+Processed chunks 23/39 and 26/39
+Processed chunks 23/39 and 27/39
+Processed chunks 23/39 and 28/39
+Processed chunks 23/39 and 29/39
+Processed chunks 23/39 and 30/39
+Processed chunks 23/39 and 31/39
+Processed chunks 23/39 and 32/39
+Processed chunks 23/39 and 33/39
+Processed chunks 23/39 and 34/39
+Processed chunks 23/39 and 35/39
+Processed chunks 23/39 and 36/39
+Processed chunks 23/39 and 37/39
+Processed chunks 23/39 and 38/39
+Processed chunks 23/39 and 39/39
+Processed chunks 24/39 and 24/39
+Processed chunks 24/39 and 25/39
+Processed chunks 24/39 and 26/39
+Processed chunks 24/39 and 27/39
+Processed chunks 24/39 and 28/39
+Processed chunks 24/39 and 29/39
+Processed chunks 24/39 and 30/39
+Processed chunks 24/39 and 31/39
+Processed chunks 24/39 and 32/39
+Processed chunks 24/39 and 33/39
+Processed chunks 24/39 and 34/39
+Processed chunks 24/39 and 35/39
+Processed chunks 24/39 and 36/39
+Processed chunks 24/39 and 37/39
+Processed chunks 24/39 and 38/39
+Processed chunks 24/39 and 39/39
+Processed chunks 25/39 and 25/39
+Processed chunks 25/39 and 26/39
+Processed chunks 25/39 and 27/39
+Processed chunks 25/39 and 28/39
+Processed chunks 25/39 and 29/39
+Processed chunks 25/39 and 30/39
+Processed chunks 25/39 and 31/39
+Processed chunks 25/39 and 32/39
+Processed chunks 25/39 and 33/39
+Processed chunks 25/39 and 34/39
+Processed chunks 25/39 and 35/39
+Processed chunks 25/39 and 36/39
+Processed chunks 25/39 and 37/39
+Processed chunks 25/39 and 38/39
+Processed chunks 25/39 and 39/39
+Processed chunks 26/39 and 26/39
+Processed chunks 26/39 and 27/39
+Processed chunks 26/39 and 28/39
+Processed chunks 26/39 and 29/39
+Processed chunks 26/39 and 30/39
+Processed chunks 26/39 and 31/39
+Processed chunks 26/39 and 32/39
+Processed chunks 26/39 and 33/39
+Processed chunks 26/39 and 34/39
+Processed chunks 26/39 and 35/39
+Processed chunks 26/39 and 36/39
+Processed chunks 26/39 and 37/39
+Processed chunks 26/39 and 38/39
+Processed chunks 26/39 and 39/39
+Processed chunks 27/39 and 27/39
+Processed chunks 27/39 and 28/39
+Processed chunks 27/39 and 29/39
+Processed chunks 27/39 and 30/39
+Processed chunks 27/39 and 31/39
+Processed chunks 27/39 and 32/39
+Processed chunks 27/39 and 33/39
+Processed chunks 27/39 and 34/39
+Processed chunks 27/39 and 35/39
+Processed chunks 27/39 and 36/39
+Processed chunks 27/39 and 37/39
+Processed chunks 27/39 and 38/39
+Processed chunks 27/39 and 39/39
+Processed chunks 28/39 and 28/39
+Processed chunks 28/39 and 29/39
+Processed chunks 28/39 and 30/39
+Processed chunks 28/39 and 31/39
+Processed chunks 28/39 and 32/39
+Processed chunks 28/39 and 33/39
+Processed chunks 28/39 and 34/39
+Processed chunks 28/39 and 35/39
+Processed chunks 28/39 and 36/39
+Processed chunks 28/39 and 37/39
+Processed chunks 28/39 and 38/39
+Processed chunks 28/39 and 39/39
+Processed chunks 29/39 and 29/39
+Processed chunks 29/39 and 30/39
+Processed chunks 29/39 and 31/39
+Processed chunks 29/39 and 32/39
+Processed chunks 29/39 and 33/39
+Processed chunks 29/39 and 34/39
+Processed chunks 29/39 and 35/39
+Processed chunks 29/39 and 36/39
+Processed chunks 29/39 and 37/39
+Processed chunks 29/39 and 38/39
+Processed chunks 29/39 and 39/39
+Processed chunks 30/39 and 30/39
+Processed chunks 30/39 and 31/39
+Processed chunks 30/39 and 32/39
+Processed chunks 30/39 and 33/39
+Processed chunks 30/39 and 34/39
+Processed chunks 30/39 and 35/39
+Processed chunks 30/39 and 36/39
+Processed chunks 30/39 and 37/39
+Processed chunks 30/39 and 38/39
+Processed chunks 30/39 and 39/39
+Processed chunks 31/39 and 31/39
+Processed chunks 31/39 and 32/39
+Processed chunks 31/39 and 33/39
+Processed chunks 31/39 and 34/39
+Processed chunks 31/39 and 35/39
+Processed chunks 31/39 and 36/39
+Processed chunks 31/39 and 37/39
+Processed chunks 31/39 and 38/39
+Processed chunks 31/39 and 39/39
+Processed chunks 32/39 and 32/39
+Processed chunks 32/39 and 33/39
+Processed chunks 32/39 and 34/39
+Processed chunks 32/39 and 35/39
+Processed chunks 32/39 and 36/39
+Processed chunks 32/39 and 37/39
+Processed chunks 32/39 and 38/39
+Processed chunks 32/39 and 39/39
+Processed chunks 33/39 and 33/39
+Processed chunks 33/39 and 34/39
+Processed chunks 33/39 and 35/39
+Processed chunks 33/39 and 36/39
+Processed chunks 33/39 and 37/39
+Processed chunks 33/39 and 38/39
+Processed chunks 33/39 and 39/39
+Processed chunks 34/39 and 34/39
+Processed chunks 34/39 and 35/39
+Processed chunks 34/39 and 36/39
+Processed chunks 34/39 and 37/39
+Processed chunks 34/39 and 38/39
+Processed chunks 34/39 and 39/39
+Processed chunks 35/39 and 35/39
+Processed chunks 35/39 and 36/39
+Processed chunks 35/39 and 37/39
+Processed chunks 35/39 and 38/39
+Processed chunks 35/39 and 39/39
+Processed chunks 36/39 and 36/39
+Processed chunks 36/39 and 37/39
+Processed chunks 36/39 and 38/39
+Processed chunks 36/39 and 39/39
+Processed chunks 37/39 and 37/39
+Processed chunks 37/39 and 38/39
+Processed chunks 37/39 and 39/39
+Processed chunks 38/39 and 38/39
+Processed chunks 38/39 and 39/39
+Processed chunks 39/39 and 39/39
+Total time for computing correlation matrix: 2233.87 seconds
+Correlation matrix saved to ./correlation_matrix.csv
+Pipeline completed successfully!

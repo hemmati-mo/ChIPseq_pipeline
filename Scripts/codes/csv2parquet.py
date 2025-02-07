@@ -49,13 +49,14 @@ def csv_to_parquet_large(input_csv, output_parquet, chunksize=1_000_000):
 
         # Initialize a Parquet writer
         parquet_writer = None
+        chunk_idx = 0
 
         try:
-            chunk_idx = 0
             while True:
                 try:
                     batch = csv_reader.read_next_batch()
                     if batch.num_rows == 0:
+                        print("No more data to read.", flush=True)
                         break  # No more data
                 
                     print(f"Processing chunk {chunk_idx + 1}...", flush=True)
@@ -83,6 +84,17 @@ def csv_to_parquet_large(input_csv, output_parquet, chunksize=1_000_000):
 
     total_time = time.time() - start_time
     print(f"\nTotal time for CSV to Parquet conversion: {total_time:.2f} seconds", flush=True)
+
+    # Verify that the Parquet file was created and is not empty
+    if os.path.exists(output_parquet):
+        print(f"Parquet file created at: {output_parquet}", flush=True)
+        try:
+            parquet_file = pq.ParquetFile(output_parquet)
+            print(f"Parquet file metadata: {parquet_file.metadata}", flush=True)
+        except Exception as e:
+            print(f"Error reading Parquet file: {e}", flush=True)
+    else:
+        print(f"Error: Parquet file was not created at {output_parquet}", flush=True)
 
 
 if __name__ == "__main__":
