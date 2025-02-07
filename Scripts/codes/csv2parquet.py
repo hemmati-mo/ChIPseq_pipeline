@@ -53,23 +53,27 @@ def csv_to_parquet_large(input_csv, output_parquet, chunksize=1_000_000):
         try:
             chunk_idx = 0
             while True:
-                # Read the next batch from the CSV
-                batch = csv_reader.read_next_batch()
-                if batch is None:
-                    break  # No more data
+                try:
+                    batch = csv_reader.read_next_batch()
+                    if batch.num_rows == 0:
+                        break  # No more data
                 
-                print(f"Processing chunk {chunk_idx + 1}...", flush=True)
+                    print(f"Processing chunk {chunk_idx + 1}...", flush=True)
 
-                # Initialize the writer on the first batch
-                if parquet_writer is None:
-                    print(f"Initializing Parquet writer with schema from the first batch...", flush=True)
-                    parquet_writer = pq.ParquetWriter(output_parquet, batch.schema)
+                    # Initialize the writer on the first batch
+                    if parquet_writer is None:
+                        print(f"Initializing Parquet writer with schema from the first batch...", flush=True)
+                        parquet_writer = pq.ParquetWriter(output_parquet, batch.schema)
 
-                # Write the current batch to the Parquet file
-                parquet_writer.write_table(pa.Table.from_batches([batch]))
-                print(f"Chunk {chunk_idx + 1} written to Parquet.", flush=True)
+                    # Write the current batch to the Parquet file
+                    parquet_writer.write_table(pa.Table.from_batches([batch]))
+                    print(f"Chunk {chunk_idx + 1} written to Parquet.", flush=True)
 
-                chunk_idx += 1
+                    chunk_idx += 1
+
+                except StopIteration:
+                    print("All CSV data has been processed. No more chunks to read.", flush=True)
+                    break
 
         finally:
             # Close the writer

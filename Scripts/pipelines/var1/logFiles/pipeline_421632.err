@@ -1,0 +1,51 @@
+Traceback (most recent call last):
+  File "/home/mohammad.hemmati001/ChIPseq_pipeline/Scripts/pipelines/var1/../../codes/csv2parquet.py", line 96, in <module>
+    csv_to_parquet_large(args.input, args.output, args.chunksize)
+  File "/home/mohammad.hemmati001/ChIPseq_pipeline/Scripts/pipelines/var1/../../codes/csv2parquet.py", line 30, in csv_to_parquet_large
+    os.makedirs(os.path.dirname(output_parquet), exist_ok=True)
+  File "<frozen os>", line 215, in makedirs
+  File "<frozen os>", line 215, in makedirs
+  File "<frozen os>", line 215, in makedirs
+  [Previous line repeated 1 more time]
+  File "<frozen os>", line 225, in makedirs
+PermissionError: [Errno 13] Permission denied: '/mathbiospace'
+Traceback (most recent call last):
+  File "/home/mohammad.hemmati001/ChIPseq_pipeline/Scripts/pipelines/var1/../../codes/libsize_normalize.py", line 116, in <module>
+    libsize_normalization(
+  File "/home/mohammad.hemmati001/ChIPseq_pipeline/Scripts/pipelines/var1/../../codes/libsize_normalize.py", line 35, in libsize_normalization
+    os.makedirs(output_directory, exist_ok=True)
+  File "<frozen os>", line 215, in makedirs
+  File "<frozen os>", line 215, in makedirs
+  File "<frozen os>", line 215, in makedirs
+  [Previous line repeated 2 more times]
+  File "<frozen os>", line 225, in makedirs
+PermissionError: [Errno 13] Permission denied: '/mathbiospace'
+Traceback (most recent call last):
+  File "/home/mohammad.hemmati001/ChIPseq_pipeline/Scripts/pipelines/var1/../../codes/control_normalize.py", line 129, in <module>
+    control_normalize(
+  File "/home/mohammad.hemmati001/ChIPseq_pipeline/Scripts/pipelines/var1/../../codes/control_normalize.py", line 27, in control_normalize
+    os.makedirs(output_dir, exist_ok=True)
+  File "<frozen os>", line 215, in makedirs
+  File "<frozen os>", line 215, in makedirs
+  File "<frozen os>", line 215, in makedirs
+  [Previous line repeated 2 more times]
+  File "<frozen os>", line 225, in makedirs
+PermissionError: [Errno 13] Permission denied: '/mathbiospace'
+Traceback (most recent call last):
+  File "/home/mohammad.hemmati001/ChIPseq_pipeline/Scripts/pipelines/var1/../../codes/min_max.py", line 109, in <module>
+    min_max_normalize(
+  File "/home/mohammad.hemmati001/ChIPseq_pipeline/Scripts/pipelines/var1/../../codes/min_max.py", line 31, in min_max_normalize
+    os.makedirs(output_dir, exist_ok=True)
+  File "<frozen os>", line 215, in makedirs
+  File "<frozen os>", line 215, in makedirs
+  File "<frozen os>", line 215, in makedirs
+  [Previous line repeated 2 more times]
+  File "<frozen os>", line 225, in makedirs
+PermissionError: [Errno 13] Permission denied: '/mathbiospace'
+Traceback (most recent call last):
+  File "/home/mohammad.hemmati001/ChIPseq_pipeline/Scripts/pipelines/var1/../../codes/compute_correlation.py", line 99, in <module>
+    compute_correlation(
+  File "/home/mohammad.hemmati001/ChIPseq_pipeline/Scripts/pipelines/var1/../../codes/compute_correlation.py", line 26, in compute_correlation
+    parquet_files = sorted([f for f in os.listdir(input_dir) if f.endswith(".parquet")])
+                                       ^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/mathbiospace/data01/mohammad.hemmati001/ChIPseq_pipeline/Analysis/normalized_minmax'

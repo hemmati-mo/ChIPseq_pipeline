@@ -1,0 +1,33 @@
+Thu Feb  6 23:36:39 2025       
++---------------------------------------------------------------------------------------+
+| NVIDIA-SMI 535.216.03             Driver Version: 535.216.03   CUDA Version: 12.2     |
+|-----------------------------------------+----------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |         Memory-Usage | GPU-Util  Compute M. |
+|                                         |                      |               MIG M. |
+|=========================================+======================+======================|
+|   0  NVIDIA A100-SXM4-40GB          Off | 00000000:B7:00.0 Off |                    0 |
+| N/A   41C    P0              55W / 400W |      0MiB / 40960MiB |      0%      Default |
+|                                         |                      |             Disabled |
++-----------------------------------------+----------------------+----------------------+
+                                                                                         
++---------------------------------------------------------------------------------------+
+| Processes:                                                                            |
+|  GPU   GI   CI        PID   Type   Process name                            GPU Memory |
+|        ID   ID                                                             Usage      |
+|=======================================================================================|
+|  No running processes found                                                           |
++---------------------------------------------------------------------------------------+
+Starting CSV to Parquet conversion...
+Input CSV: /mathspace/data01/nachiket.shankar001/tmp_2024-11-13/combined_2024-11-05/cols_as_samples/combined_matrices_2024-12-23.csv
+Output Parquet: /mathbiospace/data01/mohammad.hemmati001/ChIPseq_pipeline/Analysis/combined_matrices_2024-12-23.parquet
+Chunk size: 1000000 rows per batch
+Starting library size normalization...
+Input Parquet: /mathbiospace/data01/mohammad.hemmati001/ChIPseq_pipeline/Analysis/combined_matrices_2024-12-23.parquet
+Labels File: /mathspace/data01/nachiket.shankar001/tmp_2024-11-13/combined_2024-11-05/cols_as_samples/data_labels_with_controls.csv
+Output Directory: /mathbiospace/data01/mohammad.hemmati001/ChIPseq_pipeline/Analysis/normalized_libsize
+Column Name Field: sampleID
+Library Size Field: lib_size
+Output Suffix: (None - using exact column names)
+Chunk Size: 100 columns per batch
+Pipeline completed successfully!
