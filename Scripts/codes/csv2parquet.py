@@ -2,11 +2,13 @@ import pyarrow as pa
 import pyarrow.csv as csv
 import pyarrow.parquet as pq
 import pandas as pd
+import argparse
 import time
+import os
 
 def csv_to_parquet_large(input_csv, output_parquet, chunksize=1_000_000):
     """
-    Converts a large CSV file to a Parquet file in an efficient way by processing in chunks.
+    Converts a large CSV file to a Parquet file efficiently using PyArrow, processing in chunks.
     Forces all columns to be interpreted as float64.
 
     Args:
@@ -24,17 +26,17 @@ def csv_to_parquet_large(input_csv, output_parquet, chunksize=1_000_000):
 
     start_time = time.time()
 
-    # Step 1: Read the header of the CSV to get column names
-    column_names = pd.read_csv(input_csv, nrows=0).columns.tolist()  # Read only the header
+    # Ensure output directory exists
+    os.makedirs(os.path.dirname(output_parquet), exist_ok=True)
+
+    # Read the header of the CSV to get column names
+    column_names = pd.read_csv(input_csv, nrows=0).columns.tolist()
     print(f"Column Names: {column_names}", flush=True)
 
-    # Step 2: Create a dictionary mapping all columns to float64
+    # Define column types (force float64)
     column_types = {col: "float64" for col in column_names}
-
-    # Step 3: Define ConvertOptions with all columns as float64
     convert_options = csv.ConvertOptions(column_types=column_types)
 
-    # Open the input CSV file in binary mode
     with open(input_csv, 'rb') as csv_file:  # Binary mode required
         print(f"Opening input CSV file: {input_csv}...", flush=True)
 
@@ -52,9 +54,9 @@ def csv_to_parquet_large(input_csv, output_parquet, chunksize=1_000_000):
             chunk_idx = 0
             while True:
                 # Read the next batch from the CSV
-                batch = csv_reader.read_next_batch()  # Read the next chunk of rows
+                batch = csv_reader.read_next_batch()
                 if batch is None:
-                    break  # No more data to read
+                    break  # No more data
                 
                 print(f"Processing chunk {chunk_idx + 1}...", flush=True)
 
@@ -76,13 +78,15 @@ def csv_to_parquet_large(input_csv, output_parquet, chunksize=1_000_000):
                 parquet_writer.close()
 
     total_time = time.time() - start_time
-
-    # Print total processing time
     print(f"\nTotal time for CSV to Parquet conversion: {total_time:.2f} seconds", flush=True)
 
-# Example Usage
-input_csv = "../combined_matrices_2024-12-23.csv"
-output_parquet = "combined_matrices_2024-12-23.parquet"
 
-# Convert the CSV to Parquet
-csv_to_parquet_large(input_csv, output_parquet, chunksize=100_000_000)
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="Convert large CSV files to Parquet efficiently.")
+    parser.add_argument("-i", "--input", required=True, help="Path to input CSV file")
+    parser.add_argument("-o", "--output", required=True, help="Path to output Parquet file")
+    parser.add_argument("-c", "--chunksize", type=int, default=1_000_000, help="Number of rows per chunk (default: 1,000,000)")
+
+    args = parser.parse_args()
+
+    csv_to_parquet_large(args.input, args.output, args.chunksize)
